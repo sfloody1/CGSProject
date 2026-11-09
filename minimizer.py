@@ -1,8 +1,9 @@
 from collections import deque
 
-_ENC = {"A": 0, "C": 1, "G": 2, "T": 3}
-_DEC = "ACGT"
- 
+_ENC = {"A": 0, "C": 1, "G": 2, "U": 3}
+_DEC = "ACGU"
+
+# Hash 64 function that minimap2 uses in its minimizer
 def _hash64(x: int, mask: int) -> int:
     """Invertible integer hash (as used in minimap2) -> pseudo-random k-mer order."""
     x = (~x + (x << 21)) & mask
