@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Intermediate MAFFT output from align_to_reference.py (not read by other scripts)
+alignments/
+
+# Raw NCBI download 
+# covid_genomes/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

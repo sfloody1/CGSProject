@@ -101,3 +101,11 @@ lookup. Record `k, s, t, canonical`, achieved density, and alphabet convention
 with every result. Genome downloads, alignments, BPE, mapping evaluation, and
 divergence estimation are separate workstreams; this module implements the
 syncmer selector only.
+
+## Data and evaluation files
+
+- `accessions.txt`: NCBI accession IDs of the genomes used.
+- `covid_genomes/`: The genomes as downloaded from NCBI (FASTA at `ncbi_dataset/data/genomic.fna`).
+- `align_to_reference.py`: Aligns each genome to the reference with MAFFT and writes `maps/` and `divergence.tsv`.
+- `maps/`: one `.npz` per genome mapping its positions to and from the reference.
+- `evaluate.py`: runs any seed-sampling method on the genomes and reports metrics, using `maps/`.
