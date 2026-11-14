@@ -4,36 +4,51 @@ Run any sampling method on the genomes and report metrics.
 Assume that every method follows the same rule as minimizers():
     method(seq) -> list of tuples whose FIRST item is a 0-based position
     e.g. (position, kmer, hash) for minimizers and syncmers,
-         (position, token, token_id) for BPE, where position = token start
+         (position, token) for BPE, where position = token start
 """
 
 from itertools import groupby
 
 import numpy as np
 
+import bpe
 from minimizer import minimizers
-# from syncmers import syncmers        
-# from bpe import tokenize            
+from syncmer import syncmers
 
 FASTA = "covid_genomes/ncbi_dataset/data/genomic.fna"
 REF = "NC_045512.2"
+BPE_MERGES = 512
 
-# name -> function that takes a sequence and returns the list of tuples
-METHODS = {
-    "minimizers k=21 w=10": lambda s: minimizers(s, 21, 10),
-    # "syncmers k=21 s=11": lambda s: syncmers(s, 21, 11),
-    # "BPE vocab=4096": lambda s: tokenize(s),
-}
+
+def build_methods(ref):
+    """name -> function that takes a sequence and returns the list of tuples.
+
+    BPE has to be trained first. It is trained on the reference only, so the
+    variants it is evaluated on are never seen during training.
+    """
+    merges = bpe.train(ref, BPE_MERGES)
+    return {
+        "minimizers k=21 w=10": lambda s: minimizers(s, 21, 10),
+        "syncmers k=21 s=11 t=5": lambda s: syncmers(s, 21, 11, 5),
+        f"BPE merges={len(merges)}": lambda s: bpe.encode(s, merges),
+    }
 
 
 def read_fasta(path):
+    """Read sequences as uppercase RNA (T -> U).
+
+    bpe.py only accepts ACGU; minimizer.py and syncmer.py accept either, and
+    all three return strings in ACGU, so converting here keeps everything
+    in one alphabet.
+    """
     seqs = {}
     with open(path) as f:
         for header, grp in groupby(f, lambda line: line.startswith(">")):
             if header:
                 name = next(grp).split()[0][1:]
             else:
-                seqs[name] = "".join(line.strip() for line in grp).upper()
+                seq = "".join(line.strip() for line in grp).upper()
+                seqs[name] = seq.replace("T", "U")
     return seqs
 
 
@@ -64,7 +79,7 @@ def main():
     ref = seqs[REF]
     variants = [name for name in seqs if name != REF]
 
-    for method_name, method in METHODS.items():
+    for method_name, method in build_methods(ref).items():
         ref_sel = selections_by_position(method(ref))
         ref_pos = sorted(ref_sel)
         cv, max_gap = gap_stats(ref_pos)
