@@ -1,7 +1,7 @@
 """
-Run any sampling method on the genomes and report metrics.
+Run sampling methods on the genomes and report metrics.
 
-Assume that every method follows the same rule as minimizers():
+Assume that:
     method(seq) -> list of tuples whose FIRST item is a 0-based position
     e.g. (position, kmer, hash) for minimizers and syncmers,
          (position, token) for BPE, where position = token start
@@ -26,29 +26,28 @@ def build_methods(ref):
     BPE has to be trained first. It is trained on the reference only, so the
     variants it is evaluated on are never seen during training.
     """
-    merges = bpe.train(ref, BPE_MERGES)
+    merges = bpe.train(to_rna(ref), BPE_MERGES)
     return {
         "minimizers k=21 w=10": lambda s: minimizers(s, 21, 10),
         "syncmers k=21 s=11 t=5": lambda s: syncmers(s, 21, 11, 5),
-        f"BPE merges={len(merges)}": lambda s: bpe.encode(s, merges),
+        "BPE merges={len(merges)}": lambda s: bpe.encode(to_rna(s), merges),
     }
 
 
-def read_fasta(path):
-    """Read sequences as uppercase RNA (T -> U).
+def to_rna(seq):
+    """bpe.py only accepts ACGU; minimizer.py only accepts ACGT."""
+    return seq.replace("T", "U")
 
-    bpe.py only accepts ACGU; minimizer.py and syncmer.py accept either, and
-    all three return strings in ACGU, so converting here keeps everything
-    in one alphabet.
-    """
+
+def read_fasta(path):
+    """Read sequences as uppercase DNA. BPE converts to RNA itself (to_rna)."""
     seqs = {}
     with open(path) as f:
         for header, grp in groupby(f, lambda line: line.startswith(">")):
             if header:
                 name = next(grp).split()[0][1:]
             else:
-                seq = "".join(line.strip() for line in grp).upper()
-                seqs[name] = seq.replace("T", "U")
+                seqs[name] = "".join(line.strip() for line in grp).upper()
     return seqs
 
 

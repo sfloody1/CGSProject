@@ -10,7 +10,7 @@ __pycache__/
 venv/
 env/
 
-# Intermediate MAFFT output from align_to_reference.py (not read by other scripts)
+# Intermediate MAFFT output from align_to_reference.py (not used by other scripts)
 alignments/
 
 # Raw NCBI download 
