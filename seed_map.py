@@ -160,7 +160,7 @@ def main():
         frac = np.divide(lost, total, out=np.zeros(len(lost)), where=total > 0)
         for b, f in enumerate(frac):
             top.add_patch(plt.Rectangle((bins[b], y + 0.1), BIN, 0.8,
-                                        color=cmap(min(1, f / 0.5)), lw=0))
+                                        color=cmap(min(1.0, f / 0.5)), lw=0))
         top.text(-300, y + 0.5, label, ha="right", va="center", fontsize=9)
     top.axvspan(SPIKE[0], SPIKE[1], color="#2a6fb0", alpha=0.06, lw=0)
     top.set_xlim(0, L)
@@ -182,10 +182,11 @@ def main():
     sm = muts[(muts >= SPIKE[0] - 1) & (muts < SPIKE[1])] + 1
     bot.vlines(sm, n + 0.15, n + 0.75, color="#333333", lw=0.8)
     bot.text(SPIKE[0] - 60, n + 0.45, "mutations", ha="right", va="center", fontsize=9)
-    bot.axvspan(*DEL_69_70, color="#f2b705", alpha=0.6, lw=0)
-    bot.annotate("69/70 deletion\n(PCR S-gene dropout)", xy=(DEL_69_70[0], n + 0.8),
-                 xytext=(DEL_69_70[0] + 120, n + 1.0), fontsize=8.5,
-                 arrowprops=dict(arrowstyle="-", color="#555555", lw=0.8))
+    if labels[name] in ("Omicron", "Alpha"):
+        bot.axvspan(*DEL_69_70, color="#f2b705", alpha=0.6, lw=0)
+        bot.annotate("69/70 deletion\n(PCR S-gene dropout)", xy=(DEL_69_70[0], n + 0.8),
+        xytext=(DEL_69_70[0] + 120, n + 1.0), fontsize=8.5,
+        arrowprops=dict(arrowstyle="-", color="#555555", lw=0.8))
     bot.set_xlim(SPIKE[0], SPIKE[1])
     bot.set_ylim(0, n + 1.9)
     bot.set_yticks([])

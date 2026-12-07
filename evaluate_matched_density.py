@@ -40,7 +40,8 @@ K = 21                    # k-mer length for minimizers and syncmers
 TARGETS = [0.21, 0.18, 0.10]    
 TOLERANCE = 0.10          # a setting "matches" if within 10% of the target
 
-ORDER = ["Delta", "Alpha", "Beta", "Omicron", "RaTG13 (bat)", "SARS-CoV-1"]
+ORDER = ["Delta", "Alpha", "Beta", "Omicron", "BANAL-20-52 (bat)", "RaTG13 (bat)",
+         "RpYN06 (bat)", "Pangolin CoV", "ZC45 (bat)", "SARS-CoV-1"]
 
 
 # Methods: Each takes one parameter and returns seq -> list of tuples
@@ -155,7 +156,7 @@ def evaluate(method, seqs, maps, labels):
 
 def plot_matched(chosen, target, divergence, path):
     groups = [g for g in ORDER if g in divergence]
-    fig, ax = plt.subplots(figsize=(9, 5.2), dpi=200)
+    fig, ax = plt.subplots(figsize=(13, 5.2), dpi=200)
     x = range(len(groups))
     for row in chosen:
         c, m, ls = STYLE[row["method"]]
@@ -180,7 +181,7 @@ def plot_matched(chosen, target, divergence, path):
 
 def plot_tradeoff(rows, path):
     panels = [("rob[Omicron]", "Seeds preserved: Omicron"),
-              ("rob[RaTG13 (bat)]", "Seeds preserved: RaTG13 (bat)"),
+              ("rob[Pangolin CoV]", "Seeds preserved: Pangolin CoV"),
               ("specificity", "Specificity (seeds unique in reference)")]
     fig, axes = plt.subplots(1, 3, figsize=(14, 4.4), dpi=200)
     for ax, (key, title) in zip(axes, panels):
