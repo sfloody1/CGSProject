@@ -1,0 +1,133 @@
+{
+  "figure_table_trace": [
+    {
+      "artifact_id": "figure01_retention",
+      "caption_claim": "Exact content and selected-seed retention. Simulation panels show each of five replicate pooled seed fractions, their mean, and minimum\u2013maximum range; real panels show all13 accessions individually. Simulation x uses symlog with a0.5% linear threshold; real x uses log scale. Real retention uses alignment-derived correspondence and common terminal support.",
+      "limitations": [
+        "One achievable calibration budget; full-reference densities and query workloads can drift.",
+        "Five simulation replicates are conditional algorithmic repeats, not independent biological samples.",
+        "Real correspondence is alignment-derived; nearby fragments overlap.",
+        "Full-reference uniqueness is a sufficient single-anchor criterion, not full mapping performance.",
+        "BPE dictionary fitting on reference loci with minimum pair count2 makes retained dictionary strings nonunique in this full-reference setup; length alone cannot explain the informative-anchor endpoint."
+      ],
+      "source_data": {
+        "dataset_id": "frozen-coronavirus-seed-study",
+        "file": "figures/final/figure01_source.csv"
+      },
+      "supported_manuscript_claims": [],
+      "transformation": {
+        "hash": "d5de48045b09911154d49e4aee5a93ee2fb5cfa644a147a47bb7549f3c2809a9",
+        "script": "figures.py"
+      }
+    },
+    {
+      "artifact_id": "figure02_anchor_usefulness",
+      "caption_claim": "Strict informative-anchor recovery, any-correct-anchor recovery, and mean exact occurrence-pair burden. Every eligible query, including failures, contributes to denominators and burden. Simulation shows five replicate values and ranges; each real point is one accession. S/I/D designate substitution/insertion/deletion conditions. Burden axes use symlog, including zero. Distinct candidate positions, no-seed/no-hit fractions, and p95 burdens remain in the source tables. BPE informative recovery is structurally zero in this training/full-reference setup because its dictionary strings are nonunique; this does not demonstrate complete alignment failure.",
+      "limitations": [
+        "One achievable calibration budget; full-reference densities and query workloads can drift.",
+        "Five simulation replicates are conditional algorithmic repeats, not independent biological samples.",
+        "Real correspondence is alignment-derived; nearby fragments overlap.",
+        "Full-reference uniqueness is a sufficient single-anchor criterion, not full mapping performance.",
+        "BPE dictionary fitting on reference loci with minimum pair count2 makes retained dictionary strings nonunique in this full-reference setup; length alone cannot explain the informative-anchor endpoint."
+      ],
+      "source_data": {
+        "dataset_id": "frozen-coronavirus-seed-study",
+        "file": "figures/final/figure02_source.csv"
+      },
+      "supported_manuscript_claims": [],
+      "transformation": {
+        "hash": "d5de48045b09911154d49e4aee5a93ee2fb5cfa644a147a47bb7549f3c2809a9",
+        "script": "figures.py"
+      }
+    },
+    {
+      "artifact_id": "figure03_length_specificity",
+      "caption_claim": "Length, preservation, and ambiguity diagnostics. A: BPE content/selected survival by length under4% and20% substitutions, with theoretical content survival(1-p)^length. B: occurrence-weighted median and10th\u201390th percentiles of full-reference and selected-index frequencies; these intervals describe a distribution, not uncertainty. C: all five replicate retention/burden pairs for each method, circles4% and squares20%. D: recovery from a correct seed of each length, divided by all200 queries per replicate; absent length categories contribute zero. Informative BPE recovery is zero under the measured full-reference dictionary setup, which cannot establish failure of multi-seed alignment.",
+      "limitations": [
+        "One achievable calibration budget; full-reference densities and query workloads can drift.",
+        "Five simulation replicates are conditional algorithmic repeats, not independent biological samples.",
+        "Real correspondence is alignment-derived; nearby fragments overlap.",
+        "Full-reference uniqueness is a sufficient single-anchor criterion, not full mapping performance.",
+        "BPE dictionary fitting on reference loci with minimum pair count2 makes retained dictionary strings nonunique in this full-reference setup; length alone cannot explain the informative-anchor endpoint."
+      ],
+      "source_data": {
+        "dataset_id": "frozen-coronavirus-seed-study",
+        "file": "figures/final/figure03_source.csv"
+      },
+      "supported_manuscript_claims": [],
+      "transformation": {
+        "hash": "d5de48045b09911154d49e4aee5a93ee2fb5cfa644a147a47bb7549f3c2809a9",
+        "script": "figures.py"
+      }
+    },
+    {
+      "artifact_id": "table01_configurations",
+      "caption_claim": "Actual achieved regional/query densities, seed lengths, and serialization costs for the frozen configurations.",
+      "limitations": [
+        "Query-density ranges refer to the specified condition/replicate or accession groups.",
+        "Index bytes are this JSON storage convention, not peak memory."
+      ],
+      "source_data": {
+        "dataset_id": "frozen-coronavirus-seed-study",
+        "file": "figures/final/table01_configurations.csv"
+      },
+      "supported_manuscript_claims": [],
+      "transformation": {
+        "hash": "d5de48045b09911154d49e4aee5a93ee2fb5cfa644a147a47bb7549f3c2809a9",
+        "script": "figures.py"
+      }
+    }
+  ],
+  "figure_width_inches": 6.5,
+  "matplotlib": "3.10.8",
+  "native_workflow_status": "Bounded visualization instructions used; no manuscript phase or independent VLM certificate claimed.",
+  "numpy": "2.4.4",
+  "outputs_sha256": {
+    "alignment_sensitivity.csv": "8b79a1e9c2c2c51fb888b00b7d2a7d4ad22ad600b0af857f07e663e102961f4e",
+    "bpe_length_anchor_recovery.csv": "b2f14c3cc9f778d999b7012decb69fdc1e15ccde77716a48aabeb78b87cbb301",
+    "captions.json": "8245ab8e4914d778d3fe5469b3cc76940721700c5742507fcfb426d337d47709",
+    "endpoint_summary.md": "9c44f1f0338a2e0a0abda7a08e995f4e23e0563615ccd5a78e3d19eddd0ca818",
+    "figure01_retention.pdf": "56e8d63647a1c00efdb45a1e71edce70e48843bf5fec76d160f4c61a8f39f83e",
+    "figure01_retention.png": "b9b7fc937bba440c54f6728e88fd85d7baa84139a1a1bf66bdbe366f7f8d9ad1",
+    "figure01_source.csv": "b41497c2f2430994393a52b2bbd48dd850e789ac6b4aff6bf46cbcbca3b1abb4",
+    "figure02_anchor_usefulness.pdf": "48b29378cbb1fd940e9500fe7753faaf8028e34ff8d6f8ee4489a35892501904",
+    "figure02_anchor_usefulness.png": "bdf5054a1427499b760cd285590dbe770ec7c509e3d1c71f0a67fdb7db27cb14",
+    "figure02_source.csv": "690fd5fe0756ab3de8d42079e1925ff59094a83791e215b13d1d7df73c245e8c",
+    "figure03_length_specificity.pdf": "4c149f8d4fc2c5d385b837b4c43616cf6460d7019b376953e3b5e6a4b2a1979c",
+    "figure03_length_specificity.png": "788809c6fb85757074c1353a8ae43f09da392b6670f032c71e598093b5af30f6",
+    "figure03_source.csv": "40816c52ce38bc3573f651952d36cd1e5c9a84d6b8412bdfd89ef9eb163f5f97",
+    "figure_includes.tex": "954b05e676d99dadfb83f8ec54765d1f6b870ccc58c404d176f1c97e40192975",
+    "real_summary.csv": "e7898d06f8da4e7743bf1caeec3691aa0581b08ce70996587817e6a2cfc55188",
+    "reference_frequency_summary.csv": "8639270d6103557cedea9239a44b3b6b71b39d2c35e72b904c9e5de70718b06c",
+    "render_attempt1.json": "78ae17ef03ac0d1e7633d3ea7ee792f045c56d3dc4c5a2a3347b674f1e90c4bc",
+    "simulation_summary.csv": "90e04fdca81d575e2e64adccca57b08a47ef070f2de7195a9d604152fdd7ead7",
+    "table01_configurations.csv": "1b0b11fe2fd3b2b64f6d8446cd3bdc70e40b386a4c054ef108984b8d9130f218",
+    "table01_configurations.md": "30e95d5117f11c43aa4bc4fa2916cf6d7fca622182759eb668ecf0cdf9114fe3",
+    "table01_datasets.csv": "7eaa06cf5a1ce0b480405318c92deb1a7f7635847d2252c5ee704e39e6078873",
+    "table01_query_density.csv": "690fd5fe0756ab3de8d42079e1925ff59094a83791e215b13d1d7df73c245e8c"
+  },
+  "percentile_method": "numpy.percentile(method='linear')",
+  "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+  "script_sha256": "d5de48045b09911154d49e4aee5a93ee2fb5cfa644a147a47bb7549f3c2809a9",
+  "skill_instructions_loaded": [
+    "/Users/kurtisyoon/.codex/plugins/cache/ars-codex/ars-codex/3.24.5+codex.1/skills/academic-research-suite/ars/academic-paper/WORKFLOW.md (visualization routing sections)",
+    "/Users/kurtisyoon/.codex/plugins/cache/ars-codex/ars-codex/3.24.5+codex.1/skills/academic-research-suite/ars/academic-paper/agents/visualization_agent.md",
+    "/Users/kurtisyoon/.codex/plugins/cache/ars-codex/ars-codex/3.24.5+codex.1/skills/academic-research-suite/ars/academic-paper/references/statistical_visualization_standards.md (relevant figure guidance)"
+  ],
+  "source_scope": "Saved raw CSV aggregation only; no production metric functions imported.",
+  "source_sha256": {
+    "results/final/freeze_manifest.json": "48b78e2a9b4df4f53dfaef89172833c1ced7fa1407f0fd7d6dbf6cf3a1ade15e",
+    "results/final/real/coverage.csv": "7eaa06cf5a1ce0b480405318c92deb1a7f7635847d2252c5ee704e39e6078873",
+    "results/final/real/per_query_metrics.csv": "c54ae90afc1842d9a12f04174a3660116fbe8f223e75d04d0cd7e7f5ef520cb3",
+    "results/final/real/retention.csv": "6ceb2123e81501882bf45e06df2b4c6b9f9ae8c9900edd989e2ce4d4d97affc2",
+    "results/final/real_receipt.json": "6602591e4399f864b6764a3ea5f7e9a63a86fd807a0b2c794805f83fdfa4052b",
+    "results/final/reference_frequency.csv": "63737ed6e1e8dece3845ef3727099a9767f0f6aed63b82445ca1dfda3d7291b6",
+    "results/final/reference_metrics.csv": "e0367b879710dcac01b3d221adf44e321e964272f01e80d7b0301911746b05ad",
+    "results/final/simulation/per_query_metrics.csv": "571db13c7d841ec6511177b539198476c48bf21faa02ba376076af8252b911fb",
+    "results/final/simulation/query_lengths.csv": "ffe8ee61a67ce210a4e4b8ad288982a7b40ae219eafdb0275cc10a9aecbfc11d",
+    "results/final/simulation/survival_lengths.csv": "55a0ab5d7840e25e78060b1f24b09d6551da5228bedf30316595193b7714da89",
+    "results/final/simulation_receipt.json": "f684ebd77f0871c12978c3c560c01caf33a4ba0c846ca6d972aa48ab99bb86e2"
+  },
+  "uncertainty": "Five replicate values and min-max range; no population CI. Real genomes descriptive.",
+  "visual_inspection_status": "PENDING render inspection; recorded separately in research/figure_notes.md"
+}

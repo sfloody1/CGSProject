@@ -1,0 +1,16 @@
+{
+  "command": [
+    "exploratory_offsets.py",
+    "run"
+  ],
+  "elapsed_seconds": 239.53272999997716,
+  "outputs": {
+    "results/exploratory_offsets/per_query.csv": "3d20cc28c254e9b8e60ebb27a7fad277ec1e313845ab0fdab3ef221fba6f80c9",
+    "results/exploratory_offsets/per_replicate.csv": "dc012e16c042fa0928328a4f938cd180173aff70ba110a6364061b2144454ed8"
+  },
+  "primary_lookup_exactly_reproduced": true,
+  "protocol_sha256": "9017afc3c19839681daf4acd7dafc040c243c16b2cd15ed0b72863e86339d8a1",
+  "query_config_rows": 16000,
+  "query_count": 4000,
+  "status": "completed; exploratory only"
+}

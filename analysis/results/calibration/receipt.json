@@ -1,0 +1,33 @@
+{
+  "calibration_interval": [
+    10000,
+    15000
+  ],
+  "calibration_sha256": "73bbb7627bb2b2b40228020b89cca1b009c0733f48c39bbbbfdffc48f0c179f4",
+  "command": [
+    "research/calibrate_existing.py",
+    "--output",
+    "results/calibration"
+  ],
+  "input_sha256": {
+    "accessions.txt": "6e49a7ae38383beb924c7aa2254a9048d292dd1315d8ad1bfbde6de1e83f042d",
+    "bpe.py": "f2e5657441d6880320210468f338c157188290458434b97e65bd6a813200884c",
+    "covid_genomes/ncbi_dataset/data/genomic.fna": "d619a9390b43114d65d9b9e5b5b13b70155059df4ccfad7d3ae7fdd78115a2e8",
+    "minimizer.py": "cde4faf903044301d48a4f40c7ca3f72465671ef0352fc8fa43bf6e8dbe49c75",
+    "research/calibrate_existing.py": "1e1a5f08475a96f0bfb7c214fbd535e9036567e24661ee5ea21cae9ab313735f",
+    "study.py": "6de94694bbe5a64fdcc29eac42a7a73969d9cfe3856e0556a246731d646cc256",
+    "syncmer.py": "a958ac2806e76b53ef162ba654d883ab805fc3834c10c03dd5833b91449aa12e"
+  },
+  "output_sha256": {
+    "calibration.csv": "d4eeada0549148747b4035ef6f80cfe4e1a8ad95ff1b46833bbe40324719b56e",
+    "candidate_configurations.json": "0a61f806129d2fb85d46c38a824f56dbd2f2b8ad6dc04d148fc09e2f730ec6f1",
+    "training_merges.json": "a88b65e3352f5813468c0ab496bdfb2febf57ad932c84c042975710763684a08"
+  },
+  "reference": "NC_045512.2",
+  "seconds": 0.8727679252624512,
+  "training_interval": [
+    0,
+    10000
+  ],
+  "training_sha256": "aef84d7e34360e0d144cd8e490248b49ad0e1ea1bf095a8f069eca3c9cd60d5e"
+}

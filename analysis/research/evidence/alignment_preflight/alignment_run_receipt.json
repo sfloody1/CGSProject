@@ -1,0 +1,171 @@
+{
+  "status": "outputs_recovered_after_monitor_failure",
+  "wrapper_exit_code": 1,
+  "child_exit_code": null,
+  "failure": "PermissionError [Errno1] executing ps; wrapper exited after child launch; child continued and wrote all13 maps/divergence/table.",
+  "automatic_retries": 0,
+  "original_script_unchanged": true,
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "-B",
+    "-u",
+    "align_to_reference.py"
+  ],
+  "working_directory": "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/research/evidence/alignment_preflight/regenerated",
+  "mafft_version": "v7.525 (2024/Mar/13)",
+  "mafft_executable": "/tmp/cgs-mafft-7.525/bin/mafft",
+  "mafft_command_template": [
+    "mafft",
+    "--auto",
+    "--preservecase",
+    "--quiet",
+    "alignments/{accession}.pair.fasta"
+  ],
+  "monitoring_status": "NOT VERIFIED: resource-probe exception interrupted monitoring; no child exit status recovered",
+  "completion_evidence": "All13 maps, all13 aligned FASTAs, completed final stdout table, new divergence.tsv; content validation separate",
+  "output_sha256": {
+    "accessions.txt": "6e49a7ae38383beb924c7aa2254a9048d292dd1315d8ad1bfbde6de1e83f042d",
+    "align_to_reference.py": "50af6d568bae20ba878fa275acb3c4d9cf50962167a460addab430bcc6c3ba14",
+    "alignments/BS016086.1.aln.fasta": "e771f17cac7f6fb4f07aafc0f623afd7a9b032289d474f643ff8d8953324d4bd",
+    "alignments/BS016086.1.pair.fasta": "04386a8b32b14b7e1473a2b2ff271270eeacd13c188489fb707342610220739f",
+    "alignments/BS016095.1.aln.fasta": "9cc6913722993af62b01ee639194a82b57d0e6d5612f14af9687795c0cde17b8",
+    "alignments/BS016095.1.pair.fasta": "1474c900a6b982c33c2a69a311810759c815ee95c7748f7c33c3d36beab53de2",
+    "alignments/BS016099.1.aln.fasta": "80f8946a7e332bc3921f9e7aa389519907847d38168435164c9aa68cc21eff93",
+    "alignments/BS016099.1.pair.fasta": "f26a586af60b9e11b46c37fb400160a8d19c442873c973da73032b650fc059e6",
+    "alignments/MN996532.2.aln.fasta": "9a4d624176bf4d6f417eb29b6554efb2f92246695ef3b1ffd3c6a1b0371ca29b",
+    "alignments/MN996532.2.pair.fasta": "21876760a40ad38bb517b2f7a128a970fbb89caa2723a2574d40edf48afe35c2",
+    "alignments/NC_004718.3.aln.fasta": "75d82f2913d26d42e9bcac82a628928c5a501f01466261fd1f05ae9e0a20ccf4",
+    "alignments/NC_004718.3.pair.fasta": "c31cab90f2cb9cc018e64f4fa30c027896ae5c7be052bfe68ac46f1b77d32150",
+    "alignments/OR363635.1.aln.fasta": "eb9ee26c8a2fbc425d20c511bcfd6cb02f90d81f3e644932e5c986407c98129c",
+    "alignments/OR363635.1.pair.fasta": "bab5f8c2333fde5c32d194a86d3df5402bf42215c1d7b87de6ebb9dc2cb3b5a9",
+    "alignments/OR363637.1.aln.fasta": "c9edc7605014a7a5f2dc2d3979cd2604d0aac3ed1a91c4bac1720ee19e6bab7d",
+    "alignments/OR363637.1.pair.fasta": "8cd43bc867342b02a493b27333c043b4f3a8da1d844928aad536527fcfdb3270",
+    "alignments/OR363638.1.aln.fasta": "e2fab2716fe0b958f367d21cb198bb07aab15cf121a8d6a0b074a6e04e459c7a",
+    "alignments/OR363638.1.pair.fasta": "7304658e1b3c035456cea74b65bc38951b617c6b161295f4278f7002e7d1fe9a",
+    "alignments/PP708573.1.aln.fasta": "6c591bfffbd2a3fd9a2e89d1f7087a92c8d4b56ae1b40ee402c43446686582a4",
+    "alignments/PP708573.1.pair.fasta": "1c57b21aaa0ceee35031fbc7bfe4211aed1fcda371f4e8915d76af1edf787394",
+    "alignments/PQ964503.1.aln.fasta": "501246ff054d664ac29a36ed47c273a4d81f92f568d6742f4b37c85b3eba2253",
+    "alignments/PQ964503.1.pair.fasta": "85df784258793b429566396434e1fafde52fa7c98b28732ba92e653769e4a5aa",
+    "alignments/PQ966789.1.aln.fasta": "4524d11db4c8d755b8039db4e7e19a8bfd68e34ac9f53378bbcfb752512ae480",
+    "alignments/PQ966789.1.pair.fasta": "89750e21a9c404b26c965b76715192f85675d111dd8fa80ec3c95acf7e131cce",
+    "alignments/PZ765866.1.aln.fasta": "10a7c321104058788f5f5565c68d017d30b2692b2a7aea045aaa934ad2c129c2",
+    "alignments/PZ765866.1.pair.fasta": "4f7584189f99619e85f0998ff329c0925f615aa2c135a7808eb79b2aaa1c9b1a",
+    "alignments/PZ765867.1.aln.fasta": "624baee4692cfb6728f8868abf9776d2cd2ebc75f98e2595118b9f349bcbd473",
+    "alignments/PZ765867.1.pair.fasta": "24ca5db16b7ca5746bfea2086bd95267fed07188b900ec5990af1ad9112d5818",
+    "covid_genomes/ncbi_dataset/data/genomic.fna": "d619a9390b43114d65d9b9e5b5b13b70155059df4ccfad7d3ae7fdd78115a2e8",
+    "divergence.tsv": "a40d7a51b599191cb367fcbeaf2bb14675e487ef347803d1b634a7cfaed28853",
+    "maps/BS016086.1.npz": "5dac69335ab483b9954d079ffc4200021770848dc7a2e7a1ec756f0e39d6142f",
+    "maps/BS016095.1.npz": "5dac69335ab483b9954d079ffc4200021770848dc7a2e7a1ec756f0e39d6142f",
+    "maps/BS016099.1.npz": "5dac69335ab483b9954d079ffc4200021770848dc7a2e7a1ec756f0e39d6142f",
+    "maps/MN996532.2.npz": "df5a6303a2ed9ad8a865cb5c5144d115e743ba8cfed9a5ed2d53e8989c13ee32",
+    "maps/NC_004718.3.npz": "0d8b5a12d7b057a8f0459f9ce23de6cb2a443eb048fbf3127b71e8f39161e0d5",
+    "maps/OR363635.1.npz": "9b595f156cf98443d2dccaf36ee41eeb6958e13de4c01a190b578aaf7fcc50e1",
+    "maps/OR363637.1.npz": "a3d6c82b7b8b6aee4ab34b1d63df5f0f738047791745ef6c22b61a11e3dcc829",
+    "maps/OR363638.1.npz": "74e7fd2c688e88c952d63f9838f3be717b376f91e88de087b14efec3fb2037a2",
+    "maps/PP708573.1.npz": "05b0405ac0dc50331f66f12bfb4e5ebac979d9f670cfe2eaee0d5dcdc36ccf34",
+    "maps/PQ964503.1.npz": "254a9a8fe03ccb847401998b0f1ffd6b6b00785ca15f0fe73e7a720049eba0dc",
+    "maps/PQ966789.1.npz": "39253c3d8ea02d777d13feaf9bfa2b756777b406628aac9f21f3dfd9f9669c60",
+    "maps/PZ765866.1.npz": "ce4efb2e5169e2f5a721387daecfe80dac3f752920e5bb5a8cf01c6ac196d132",
+    "maps/PZ765867.1.npz": "ce4efb2e5169e2f5a721387daecfe80dac3f752920e5bb5a8cf01c6ac196d132",
+    "study.py": "6de94694bbe5a64fdcc29eac42a7a73969d9cfe3856e0556a246731d646cc256"
+  },
+  "input_sha256": {
+    "align_to_reference.py": "50af6d568bae20ba878fa275acb3c4d9cf50962167a460addab430bcc6c3ba14",
+    "study.py": "6de94694bbe5a64fdcc29eac42a7a73969d9cfe3856e0556a246731d646cc256",
+    "accessions.txt": "6e49a7ae38383beb924c7aa2254a9048d292dd1315d8ad1bfbde6de1e83f042d",
+    "covid_genomes/ncbi_dataset/data/genomic.fna": "d619a9390b43114d65d9b9e5b5b13b70155059df4ccfad7d3ae7fdd78115a2e8"
+  },
+  "individual_commands": [
+    [
+      "mafft",
+      "--auto",
+      "--preservecase",
+      "--quiet",
+      "alignments/BS016086.1.pair.fasta"
+    ],
+    [
+      "mafft",
+      "--auto",
+      "--preservecase",
+      "--quiet",
+      "alignments/BS016095.1.pair.fasta"
+    ],
+    [
+      "mafft",
+      "--auto",
+      "--preservecase",
+      "--quiet",
+      "alignments/BS016099.1.pair.fasta"
+    ],
+    [
+      "mafft",
+      "--auto",
+      "--preservecase",
+      "--quiet",
+      "alignments/MN996532.2.pair.fasta"
+    ],
+    [
+      "mafft",
+      "--auto",
+      "--preservecase",
+      "--quiet",
+      "alignments/NC_004718.3.pair.fasta"
+    ],
+    [
+      "mafft",
+      "--auto",
+      "--preservecase",
+      "--quiet",
+      "alignments/OR363635.1.pair.fasta"
+    ],
+    [
+      "mafft",
+      "--auto",
+      "--preservecase",
+      "--quiet",
+      "alignments/OR363637.1.pair.fasta"
+    ],
+    [
+      "mafft",
+      "--auto",
+      "--preservecase",
+      "--quiet",
+      "alignments/OR363638.1.pair.fasta"
+    ],
+    [
+      "mafft",
+      "--auto",
+      "--preservecase",
+      "--quiet",
+      "alignments/PP708573.1.pair.fasta"
+    ],
+    [
+      "mafft",
+      "--auto",
+      "--preservecase",
+      "--quiet",
+      "alignments/PQ964503.1.pair.fasta"
+    ],
+    [
+      "mafft",
+      "--auto",
+      "--preservecase",
+      "--quiet",
+      "alignments/PQ966789.1.pair.fasta"
+    ],
+    [
+      "mafft",
+      "--auto",
+      "--preservecase",
+      "--quiet",
+      "alignments/PZ765866.1.pair.fasta"
+    ],
+    [
+      "mafft",
+      "--auto",
+      "--preservecase",
+      "--quiet",
+      "alignments/PZ765867.1.pair.fasta"
+    ]
+  ]
+}

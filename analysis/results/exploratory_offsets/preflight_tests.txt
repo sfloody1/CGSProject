@@ -1,0 +1,19 @@
+test_duplicate_occurrence_pair_rows_do_not_inflate_votes (test_offsets.OffsetVoteFixtures.test_duplicate_occurrence_pair_rows_do_not_inflate_votes) ... ok
+test_empty_hits_preserve_explicit_no_hit_class (test_offsets.OffsetVoteFixtures.test_empty_hits_preserve_explicit_no_hit_class) ... ok
+test_generator_and_input_permutation_do_not_change_votes (test_offsets.OffsetVoteFixtures.test_generator_and_input_permutation_do_not_change_votes) ... ok
+test_incorrect_unique_maximum (test_offsets.OffsetVoteFixtures.test_incorrect_unique_maximum) ... ok
+test_jointly_informative_nonunique_seeds (test_offsets.OffsetVoteFixtures.test_jointly_informative_nonunique_seeds) ... ok
+test_negative_implied_offset_is_retained (test_offsets.OffsetVoteFixtures.test_negative_implied_offset_is_retained) ... ok
+test_nonpositive_vote_counts_are_rejected (test_offsets.OffsetVoteFixtures.test_nonpositive_vote_counts_are_rejected) ... ok
+test_occurrence_identity_includes_length_and_content (test_offsets.OffsetVoteFixtures.test_occurrence_identity_includes_length_and_content) ... ok
+test_repeated_query_string_at_distinct_starts_votes_separately (test_offsets.OffsetVoteFixtures.test_repeated_query_string_at_distinct_starts_votes_separately) ... ok
+test_single_vote_is_sufficient_for_unique_maximum (test_offsets.OffsetVoteFixtures.test_single_vote_is_sufficient_for_unique_maximum) ... ok
+test_three_way_maximum_remains_a_tie (test_offsets.OffsetVoteFixtures.test_three_way_maximum_remains_a_tie) ... ok
+test_tie_with_truth_is_inclusion_but_not_unique_success (test_offsets.OffsetVoteFixtures.test_tie_with_truth_is_inclusion_but_not_unique_success) ... ok
+test_tie_without_truth_is_not_recovery (test_offsets.OffsetVoteFixtures.test_tie_without_truth_is_not_recovery) ... ok
+test_truth_changes_scoring_not_the_candidate_ranking (test_offsets.OffsetVoteFixtures.test_truth_changes_scoring_not_the_candidate_ranking) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.000s
+
+OK

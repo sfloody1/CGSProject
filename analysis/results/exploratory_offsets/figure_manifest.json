@@ -1,0 +1,21 @@
+{
+  "caption": "Exploratory substitution-only offset voting with frozen primary queries and indexes. Each distinct query seed occurrence contributes one vote to each observed reference-start minus query-start offset. A shows a correct sole maximum; B also includes tied maxima containing truth. C and D show distinct candidate offsets and exact occurrence-pair burden, including zero-hit queries. Five replicate values, their mean, and min\u2013max range are displayed; all200 queries per replicate enter each denominator. No minimum-vote threshold, truth-informed tie break, coordinate pruning, new parameters, or indels are used. This post-hoc diagnostic tests combination of nonunique seeds and is not an alignment accuracy benchmark. Real genomes and indels remain outside its scope.",
+  "matplotlib": "3.10.8",
+  "numpy": "2.4.4",
+  "outputs_sha256": {
+    "results/exploratory_offsets/figure_s1_caption.txt": "1f331f6055ae3750ba67a5831ea1695b53cfa5e80efdef218fb9e9943a198320",
+    "results/exploratory_offsets/figure_s1_offsets.pdf": "789fe30a81e73ec1ee710cde2abd6dece8c585141501f5857a887675996ddade",
+    "results/exploratory_offsets/figure_s1_offsets.png": "2cdb72ce7002272238372279bc9b012b1b30b9ae4680480d4ea8a2d9d1ed19a2",
+    "results/exploratory_offsets/figure_s1_source.csv": "dc012e16c042fa0928328a4f938cd180173aff70ba110a6364061b2144454ed8",
+    "results/exploratory_offsets/table_s1_offsets.csv": "3bfcf925e25f26cb92a921d3facc78021a53c2eff32b361d6bb34820519e03d0",
+    "results/exploratory_offsets/table_s1_offsets.md": "dc6b462ef4b04b07357c739874dfefa2489af24cfd401f4ed30d75e3cbe5d3d7"
+  },
+  "protocol_sha256": "9017afc3c19839681daf4acd7dafc040c243c16b2cd15ed0b72863e86339d8a1",
+  "script_sha256": "773bc325b24f9c02dc27c410f5ff41bba71440f77cd63f1c712d00bc83435bf5",
+  "source_sha256": {
+    "results/exploratory_offsets/per_query.csv": "3d20cc28c254e9b8e60ebb27a7fad277ec1e313845ab0fdab3ef221fba6f80c9",
+    "results/exploratory_offsets/per_replicate.csv": "dc012e16c042fa0928328a4f938cd180173aff70ba110a6364061b2144454ed8"
+  },
+  "status": "generated; visual inspection recorded separately",
+  "width_inches": 6.5
+}

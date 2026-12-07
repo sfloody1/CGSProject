@@ -1,0 +1,19 @@
+{
+  "command": [
+    "experiment.py",
+    "smoke",
+    "--output",
+    "results/final"
+  ],
+  "elapsed_seconds": 0.9339439868927002,
+  "freeze_sha256": "48b78e2a9b4df4f53dfaef89172833c1ced7fa1407f0fd7d6dbf6cf3a1ade15e",
+  "numpy": "2.4.4",
+  "outputs": {
+    "results/final/smoke/per_query_metrics.csv": "5f431bb5a80fc30809285e327fa8f4a5a316cd48f3230c4061631dba29acd06d",
+    "results/final/smoke/queries.jsonl": "ceb72c702183e3735157b4c6676f670d66fe283db97d2740c14a43789f9bdc8e",
+    "results/final/smoke/query_lengths.csv": "99cc9187bab43e6bd9c27008f1bfa66cd8ca57c5bafac07080595bc77e0bd5e4",
+    "results/final/smoke/survival_lengths.csv": "79766765733b475a309248494c513288693dba005e85633187839b97f5fb5215"
+  },
+  "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+  "status": "completed"
+}

@@ -1,0 +1,56 @@
+{
+  "commit": "a9685cb",
+  "source_sha256": "683483ba7c0144bb4de42c8372ea0d351dda235bb7b6186f6cc8ae3da1cf9822",
+  "figure_sha256": "fe6389d3a1b3af84e3808de7ece4fa7185094c8845e982f056ad4618fd8f887c",
+  "review_scope": "Source and saved image inspection; isolated AST-extracted function fixture only. No BPE retraining or seed-map benchmark execution.",
+  "deletion_fixture": {
+    "reference": "AAAA",
+    "query": "AAA",
+    "map": [
+      0,
+      1,
+      3
+    ],
+    "selected_reference_seed": [
+      0,
+      "AAA"
+    ],
+    "selected_query_seed": [
+      0,
+      "AAA"
+    ],
+    "reported_preserved": [
+      true
+    ],
+    "full_span_valid": false
+  },
+  "density_from_existing_csv": [
+    {
+      "method": "Minimizers",
+      "density": "0.1819",
+      "within_tolerance": "True",
+      "value": "10"
+    },
+    {
+      "method": "Closed syncmers",
+      "density": "0.1805",
+      "within_tolerance": "True",
+      "value": "11"
+    },
+    {
+      "method": "Open syncmers",
+      "density": "0.1704",
+      "within_tolerance": "True",
+      "value": "16"
+    },
+    {
+      "method": "BPE",
+      "density": "0.2110",
+      "within_tolerance": "False",
+      "value": "1024"
+    }
+  ],
+  "max_min_density_ratio": 1.238262910798122,
+  "biological_annotation": "PCR consequence and accession-specific attribution not verified in this review",
+  "status": "Useful exploratory visualization; not cleared as a frozen matched-density or mapping-failure result"
+}

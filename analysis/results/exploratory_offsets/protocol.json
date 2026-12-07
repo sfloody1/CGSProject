@@ -1,0 +1,133 @@
+{
+  "burden": [
+    "exact occurrence-pair hits",
+    "distinct reference seed positions",
+    "distinct candidate offsets"
+  ],
+  "conditions": [
+    {
+      "id": 0,
+      "kind": "none",
+      "p": 0
+    },
+    {
+      "id": 1,
+      "kind": "substitution",
+      "p": 0.005
+    },
+    {
+      "id": 2,
+      "kind": "substitution",
+      "p": 0.04
+    },
+    {
+      "id": 3,
+      "kind": "substitution",
+      "p": 0.2
+    }
+  ],
+  "configs": [
+    {
+      "budget": "low",
+      "diagnostic": false,
+      "id": "bpe_low",
+      "merges": 128,
+      "method": "bpe"
+    },
+    {
+      "budget": "low",
+      "diagnostic": false,
+      "id": "minimizer_low",
+      "k": 21,
+      "method": "minimizer",
+      "w": 5
+    },
+    {
+      "budget": "low",
+      "diagnostic": false,
+      "id": "syncmer_low",
+      "k": 21,
+      "method": "syncmer",
+      "s": 19,
+      "t": 1
+    },
+    {
+      "budget": "low",
+      "diagnostic": true,
+      "id": "minimizer_short",
+      "k": 3,
+      "matched": true,
+      "method": "short_k_minimizer",
+      "w": 6
+    }
+  ],
+  "expected_queries": 4000,
+  "expected_query_config_rows": 16000,
+  "figure": "Unique-correct/top-inclusion recovery and mean candidate-offset burden versus substitution probability",
+  "git_commit": "c6a31e64f01aae30275a2cbb59554517478294bb",
+  "git_status": " M README.md\n M accessions.txt\n M align_to_reference.py\n M bpe.py\n M evaluate.py\n M minimizer.py\n M syncmer.py\n M test_syncmer.py\n?? \"6f_proposal (1).pdf\"\n?? \"CGS Midterm Presentation (4).pdf\"\n?? experiment.py\n?? experiment_core.py\n?? exploratory_offsets.py\n?? feedback.md\n?? figures.py\n?? figures/\n?? \"final_combined (1).pdf\"\n?? legacy/\n?? requirements.txt\n?? research/\n?? results/\n?? study.py\n?? test_evaluation.py\n?? test_experiment.py\n?? test_offsets.py\n",
+  "inputs": {
+    "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/exploratory_offsets.py": "773bc325b24f9c02dc27c410f5ff41bba71440f77cd63f1c712d00bc83435bf5",
+    "bpe.py": "f2e5657441d6880320210468f338c157188290458434b97e65bd6a813200884c",
+    "experiment_core.py": "4edd74d66fbe118752be625a2792621201c1d12246354c9325553d5989998ec3",
+    "minimizer.py": "cde4faf903044301d48a4f40c7ca3f72465671ef0352fc8fa43bf6e8dbe49c75",
+    "results/final/bpe_merges.json": "a88b65e3352f5813468c0ab496bdfb2febf57ad932c84c042975710763684a08",
+    "results/final/freeze_manifest.json": "48b78e2a9b4df4f53dfaef89172833c1ced7fa1407f0fd7d6dbf6cf3a1ade15e",
+    "results/final/indexes/bpe_low.json": "2c29ff2f9070712a7de887b264392aad88abff72e0d537b367b9d7351f97fe5a",
+    "results/final/indexes/minimizer_low.json": "2446043c736addb84cd763a6dca37749df08e05cd829cec192e96b8cfb470c3c",
+    "results/final/indexes/minimizer_short.json": "4499ddea00518474af089a2fa2f8a9c94faa47aadce8991aef9efce529526431",
+    "results/final/indexes/syncmer_low.json": "b703fb20333eff1cd15aa0ee6adf143f14a41ab9080af8ba638da1b074a61e44",
+    "results/final/models/bpe_low.json": "85839cd6583f304f6d74afb31fc99f33ec76c1ca7c4c697f0b3a78a1196f5664",
+    "results/final/protocol.json": "8d17a53acb22d99fd87a856d60f513cf4698fa51e0440ac789d917985f08a653",
+    "results/final/protocol_notes_at_freeze.md": "29623883154f08acd2e96da2087dd33bd6d99bb8cfa32f6cf417784c25e7ae74",
+    "results/final/real/coverage.csv": "7eaa06cf5a1ce0b480405318c92deb1a7f7635847d2252c5ee704e39e6078873",
+    "results/final/real/per_query_metrics.csv": "c54ae90afc1842d9a12f04174a3660116fbe8f223e75d04d0cd7e7f5ef520cb3",
+    "results/final/real/queries.jsonl": "d1389209efa2d1c746b13b101fca47470a9a81a623f3c6947dc4e0866f66645e",
+    "results/final/real/query_lengths.csv": "194c92b9fb347537ba0b1bab411c8cb1411aa4801d10e6764df5268ebd451854",
+    "results/final/real/retention.csv": "6ceb2123e81501882bf45e06df2b4c6b9f9ae8c9900edd989e2ce4d4d97affc2",
+    "results/final/real/survival_lengths.csv": "89fd2e5d887902cbb0775abde110172a5d0dc89fa69eaed15f6d7787ea5c1a54",
+    "results/final/real_receipt.json": "6602591e4399f864b6764a3ea5f7e9a63a86fd807a0b2c794805f83fdfa4052b",
+    "results/final/reference_frequency.csv": "63737ed6e1e8dece3845ef3727099a9767f0f6aed63b82445ca1dfda3d7291b6",
+    "results/final/reference_metrics.csv": "e0367b879710dcac01b3d221adf44e321e964272f01e80d7b0301911746b05ad",
+    "results/final/selection_commitment.json": "dd5c52b3adc210c3774b31bb6c93a82ca8b7c6b788f34e313eb603f7acc11a73",
+    "results/final/simulation/per_query_metrics.csv": "571db13c7d841ec6511177b539198476c48bf21faa02ba376076af8252b911fb",
+    "results/final/simulation/queries.jsonl": "7885b351df973c3cc626acf7f919ecf612b1fd04525cdd7fc375b5f24db3136b",
+    "results/final/simulation/query_lengths.csv": "ffe8ee61a67ce210a4e4b8ad288982a7b40ae219eafdb0275cc10a9aecbfc11d",
+    "results/final/simulation/survival_lengths.csv": "55a0ab5d7840e25e78060b1f24b09d6551da5228bedf30316595193b7714da89",
+    "results/final/simulation_receipt.json": "f684ebd77f0871c12978c3c560c01caf33a4ba0c846ca6d972aa48ab99bb86e2",
+    "results/final/smoke/per_query_metrics.csv": "5f431bb5a80fc30809285e327fa8f4a5a316cd48f3230c4061631dba29acd06d",
+    "results/final/smoke/queries.jsonl": "ceb72c702183e3735157b4c6676f670d66fe283db97d2740c14a43789f9bdc8e",
+    "results/final/smoke/query_lengths.csv": "99cc9187bab43e6bd9c27008f1bfa66cd8ca57c5bafac07080595bc77e0bd5e4",
+    "results/final/smoke/survival_lengths.csv": "79766765733b475a309248494c513288693dba005e85633187839b97f5fb5215",
+    "results/final/smoke_receipt.json": "98e2d2963c71f53ea709c7df3af251498fdb00a683ab0a38f8e06aa1b10e2ae6",
+    "study.py": "6de94694bbe5a64fdcc29eac42a7a73969d9cfe3856e0556a246731d646cc256",
+    "syncmer.py": "a958ac2806e76b53ef162ba654d883ab805fc3834c10c03dd5833b91449aa12e",
+    "test_offsets.py": "7d97901426895a4d6de40d8b586231d826e412f029a4b229d6e64c3b662b7805"
+  },
+  "numpy": "2.4.4",
+  "outcomes": [
+    "unique_correct",
+    "correct_among_top",
+    "tied",
+    "incorrect_unique",
+    "no_hit"
+  ],
+  "partition": "unique_correct + incorrect_unique + tied + no_hit = 1 per query",
+  "preflight_test_sha256": "18de9c5d34187fb553b957abc470835bada5c054292bc021dd7bb2d3c82ebfae",
+  "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+  "ranking": "All maximum positive-vote offsets; deterministic complete ties, no truth-informed tie break",
+  "rationale": "User approved this diagnostic after the primary structural BPE uniqueness limitation was identified",
+  "replicate_seeds": [
+    2026120701,
+    2026120702,
+    2026120703,
+    2026120704,
+    2026120705
+  ],
+  "search": "All offsets from frozen selected-index hits, including negative/out-of-bound whole-fragment offsets; no thresholds",
+  "status": "FROZEN before exploratory outcomes; post-hoc relative to primary results",
+  "summaries": "All200 queries per replicate/condition/config; mean of5 replicates and minimum-maximum range; no CI",
+  "time_utc": "2026-12-07T19:18:50Z",
+  "truth": "source_start supplied only to scoring after votes; no insertions/deletions or real-genome offsets",
+  "vote": "For each observed exact pair (q,r,length,text), offset r-q receives one vote from distinct (q,length,text)"
+}

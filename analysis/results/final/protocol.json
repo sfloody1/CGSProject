@@ -1,0 +1,135 @@
+{
+  "accessions": [
+    "NC_045512.2",
+    "MN996532.2",
+    "NC_004718.3",
+    "BS016086.1",
+    "BS016095.1",
+    "BS016099.1",
+    "PQ964503.1",
+    "PQ966789.1",
+    "PP708573.1",
+    "OR363635.1",
+    "OR363637.1",
+    "OR363638.1",
+    "PZ765866.1",
+    "PZ765867.1"
+  ],
+  "always_report": [
+    "any_correct",
+    "no_seed",
+    "no_hit"
+  ],
+  "calibration": [
+    10000,
+    15000
+  ],
+  "calibration_source": "results/calibration",
+  "conditions": [
+    {
+      "id": 0,
+      "kind": "none",
+      "p": 0
+    },
+    {
+      "id": 1,
+      "kind": "substitution",
+      "p": 0.005
+    },
+    {
+      "id": 2,
+      "kind": "substitution",
+      "p": 0.04
+    },
+    {
+      "id": 3,
+      "kind": "substitution",
+      "p": 0.2
+    },
+    {
+      "id": 4,
+      "kind": "insertion",
+      "p": 0.01
+    },
+    {
+      "id": 5,
+      "kind": "deletion",
+      "p": 0.01
+    }
+  ],
+  "configs": [
+    {
+      "budget": "low",
+      "diagnostic": false,
+      "id": "bpe_low",
+      "merges": 128,
+      "method": "bpe"
+    },
+    {
+      "budget": "low",
+      "diagnostic": false,
+      "id": "minimizer_low",
+      "k": 21,
+      "method": "minimizer",
+      "w": 5
+    },
+    {
+      "budget": "low",
+      "diagnostic": false,
+      "id": "syncmer_low",
+      "k": 21,
+      "method": "syncmer",
+      "s": 19,
+      "t": 1
+    },
+    {
+      "budget": "low",
+      "diagnostic": true,
+      "id": "minimizer_short",
+      "k": 3,
+      "matched": true,
+      "method": "short_k_minimizer",
+      "w": 6
+    }
+  ],
+  "density_drift_flag": "full-index max/min >1.10 within each calibrated triple; no retuning",
+  "evaluation": [
+    15000,
+    29903
+  ],
+  "fragment_length": 150,
+  "fragment_sensitivity": "exclude entire fragment if any mapped base touches mask or any inserted base is present",
+  "gap_mask": "[gap_ref_start-32,gap_ref_end+32), internal gaps; insertion start=end",
+  "gap_radius": 32,
+  "insertion_sites": "all L+1 interbase sites including both ends",
+  "maps": "research/evidence/alignment_preflight/regenerated/maps",
+  "numpy": "2.4.4",
+  "orientation": "forward",
+  "per_replicate": 200,
+  "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+  "primary": [
+    "informative",
+    "hit_pairs",
+    "candidate_positions"
+  ],
+  "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+  "real_stride": 75,
+  "reference": "NC_045512.2",
+  "retention_sensitivity": "exclude baseline seeds whose whole interval intersects mask; internal deletion elsewhere remains loss",
+  "rng": "numpy.Generator(PCG64(SeedSequence([replicate_seed,condition_id,fragment_id])))",
+  "seeds": [
+    2026120701,
+    2026120702,
+    2026120703,
+    2026120704,
+    2026120705
+  ],
+  "smoke_seed": 2026120799,
+  "source_sampling": "PCG64(replicate_seed), with replacement; same starts across conditions",
+  "status": "FROZEN before smoke and final recovery/conservation outcomes",
+  "training": [
+    0,
+    10000
+  ],
+  "version": 1
+}

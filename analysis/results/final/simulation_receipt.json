@@ -1,0 +1,19 @@
+{
+  "command": [
+    "experiment.py",
+    "simulate",
+    "--output",
+    "results/final"
+  ],
+  "elapsed_seconds": 24.08594799041748,
+  "freeze_sha256": "48b78e2a9b4df4f53dfaef89172833c1ced7fa1407f0fd7d6dbf6cf3a1ade15e",
+  "numpy": "2.4.4",
+  "outputs": {
+    "results/final/simulation/per_query_metrics.csv": "571db13c7d841ec6511177b539198476c48bf21faa02ba376076af8252b911fb",
+    "results/final/simulation/queries.jsonl": "7885b351df973c3cc626acf7f919ecf612b1fd04525cdd7fc375b5f24db3136b",
+    "results/final/simulation/query_lengths.csv": "ffe8ee61a67ce210a4e4b8ad288982a7b40ae219eafdb0275cc10a9aecbfc11d",
+    "results/final/simulation/survival_lengths.csv": "55a0ab5d7840e25e78060b1f24b09d6551da5228bedf30316595193b7714da89"
+  },
+  "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+  "status": "completed"
+}

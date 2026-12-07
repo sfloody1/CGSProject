@@ -1,0 +1,758 @@
+[
+  {
+    "method": "minimizers k=21 w=10",
+    "accession": "NC_004718.3",
+    "ref_start": 28273,
+    "ref_end": 28294,
+    "query_start": 28119,
+    "query_end": 28140,
+    "length": 21,
+    "selected_key": "ATGTCTGATAATGGACCCCAA",
+    "reference_forward": "ATGTCTGATAATGGACCCCAA",
+    "query_forward": "ATGTCTGATAATGGACCCCAA",
+    "query_to_ref": [
+      28273,
+      28274,
+      28275,
+      28276,
+      28277,
+      28278,
+      28279,
+      28280,
+      28281,
+      28282,
+      28283,
+      28284,
+      28285,
+      28286,
+      28287,
+      28288,
+      28289,
+      28290,
+      28291,
+      28292,
+      -1
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      20
+    ]
+  },
+  {
+    "method": "minimizers k=21 w=10",
+    "accession": "BS016086.1",
+    "ref_start": 28250,
+    "ref_end": 28271,
+    "query_start": 28178,
+    "query_end": 28199,
+    "length": 21,
+    "selected_key": "TAGTTTGTTCGTTTAGATGAA",
+    "reference_forward": "TTCATCTAAACGAACAAACTA",
+    "query_forward": "TTCATCTAAACGAACAAACTA",
+    "query_to_ref": [
+      28250,
+      28251,
+      28252,
+      28253,
+      28254,
+      28255,
+      28256,
+      28257,
+      28258,
+      28259,
+      28260,
+      28261,
+      28262,
+      28263,
+      28264,
+      28265,
+      28266,
+      28267,
+      28268,
+      28269,
+      28271
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      20
+    ]
+  },
+  {
+    "method": "minimizers k=21 w=10",
+    "accession": "BS016095.1",
+    "ref_start": 28250,
+    "ref_end": 28271,
+    "query_start": 28178,
+    "query_end": 28199,
+    "length": 21,
+    "selected_key": "TAGTTTGTTCGTTTAGATGAA",
+    "reference_forward": "TTCATCTAAACGAACAAACTA",
+    "query_forward": "TTCATCTAAACGAACAAACTA",
+    "query_to_ref": [
+      28250,
+      28251,
+      28252,
+      28253,
+      28254,
+      28255,
+      28256,
+      28257,
+      28258,
+      28259,
+      28260,
+      28261,
+      28262,
+      28263,
+      28264,
+      28265,
+      28266,
+      28267,
+      28268,
+      28269,
+      28271
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      20
+    ]
+  },
+  {
+    "method": "minimizers k=21 w=10",
+    "accession": "BS016099.1",
+    "ref_start": 28250,
+    "ref_end": 28271,
+    "query_start": 28178,
+    "query_end": 28199,
+    "length": 21,
+    "selected_key": "TAGTTTGTTCGTTTAGATGAA",
+    "reference_forward": "TTCATCTAAACGAACAAACTA",
+    "query_forward": "TTCATCTAAACGAACAAACTA",
+    "query_to_ref": [
+      28250,
+      28251,
+      28252,
+      28253,
+      28254,
+      28255,
+      28256,
+      28257,
+      28258,
+      28259,
+      28260,
+      28261,
+      28262,
+      28263,
+      28264,
+      28265,
+      28266,
+      28267,
+      28268,
+      28269,
+      28271
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      20
+    ]
+  },
+  {
+    "method": "minimizers k=21 w=10",
+    "accession": "PQ964503.1",
+    "ref_start": 22262,
+    "ref_end": 22283,
+    "query_start": 22209,
+    "query_end": 22230,
+    "length": 21,
+    "selected_key": "AAGTTTGAAACCTAGTGATGT",
+    "reference_forward": "ACATCACTAGGTTTCAAACTT",
+    "query_forward": "ACATCACTAGGTTTCAAACTT",
+    "query_to_ref": [
+      22262,
+      22263,
+      22264,
+      22265,
+      22266,
+      22267,
+      22268,
+      22269,
+      22270,
+      22271,
+      22272,
+      22273,
+      22274,
+      22275,
+      22276,
+      22277,
+      22278,
+      22279,
+      22289,
+      22290,
+      22291
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      18,
+      19,
+      20
+    ]
+  },
+  {
+    "method": "minimizers k=21 w=10",
+    "accession": "PQ966789.1",
+    "ref_start": 22262,
+    "ref_end": 22283,
+    "query_start": 22195,
+    "query_end": 22216,
+    "length": 21,
+    "selected_key": "AAGTTTGAAACCTAGTGATGT",
+    "reference_forward": "ACATCACTAGGTTTCAAACTT",
+    "query_forward": "ACATCACTAGGTTTCAAACTT",
+    "query_to_ref": [
+      22262,
+      22263,
+      22264,
+      22265,
+      22266,
+      22267,
+      22268,
+      22269,
+      22270,
+      22271,
+      22272,
+      22273,
+      22274,
+      22275,
+      22276,
+      22277,
+      22278,
+      22279,
+      22289,
+      22290,
+      22291
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      18,
+      19,
+      20
+    ]
+  },
+  {
+    "method": "minimizers k=21 w=10",
+    "accession": "PP708573.1",
+    "ref_start": 22262,
+    "ref_end": 22283,
+    "query_start": 22199,
+    "query_end": 22220,
+    "length": 21,
+    "selected_key": "AAGTTTGAAACCTAGTGATGT",
+    "reference_forward": "ACATCACTAGGTTTCAAACTT",
+    "query_forward": "ACATCACTAGGTTTCAAACTT",
+    "query_to_ref": [
+      22262,
+      22263,
+      22264,
+      22265,
+      22266,
+      22267,
+      22268,
+      22269,
+      22270,
+      22271,
+      22272,
+      22273,
+      22274,
+      22275,
+      22276,
+      22277,
+      22278,
+      22279,
+      22289,
+      22290,
+      22291
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      18,
+      19,
+      20
+    ]
+  },
+  {
+    "method": "syncmers k=21 s=11 t=5",
+    "accession": "BS016086.1",
+    "ref_start": 28251,
+    "ref_end": 28272,
+    "query_start": 28179,
+    "query_end": 28200,
+    "length": 21,
+    "selected_key": "TCATCTAAACGAACAAACTAA",
+    "reference_forward": "TCATCTAAACGAACAAACTAA",
+    "query_forward": "TCATCTAAACGAACAAACTAA",
+    "query_to_ref": [
+      28251,
+      28252,
+      28253,
+      28254,
+      28255,
+      28256,
+      28257,
+      28258,
+      28259,
+      28260,
+      28261,
+      28262,
+      28263,
+      28264,
+      28265,
+      28266,
+      28267,
+      28268,
+      28269,
+      28271,
+      28272
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      19,
+      20
+    ]
+  },
+  {
+    "method": "syncmers k=21 s=11 t=5",
+    "accession": "BS016095.1",
+    "ref_start": 28251,
+    "ref_end": 28272,
+    "query_start": 28179,
+    "query_end": 28200,
+    "length": 21,
+    "selected_key": "TCATCTAAACGAACAAACTAA",
+    "reference_forward": "TCATCTAAACGAACAAACTAA",
+    "query_forward": "TCATCTAAACGAACAAACTAA",
+    "query_to_ref": [
+      28251,
+      28252,
+      28253,
+      28254,
+      28255,
+      28256,
+      28257,
+      28258,
+      28259,
+      28260,
+      28261,
+      28262,
+      28263,
+      28264,
+      28265,
+      28266,
+      28267,
+      28268,
+      28269,
+      28271,
+      28272
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      19,
+      20
+    ]
+  },
+  {
+    "method": "syncmers k=21 s=11 t=5",
+    "accession": "BS016099.1",
+    "ref_start": 28251,
+    "ref_end": 28272,
+    "query_start": 28179,
+    "query_end": 28200,
+    "length": 21,
+    "selected_key": "TCATCTAAACGAACAAACTAA",
+    "reference_forward": "TCATCTAAACGAACAAACTAA",
+    "query_forward": "TCATCTAAACGAACAAACTAA",
+    "query_to_ref": [
+      28251,
+      28252,
+      28253,
+      28254,
+      28255,
+      28256,
+      28257,
+      28258,
+      28259,
+      28260,
+      28261,
+      28262,
+      28263,
+      28264,
+      28265,
+      28266,
+      28267,
+      28268,
+      28269,
+      28271,
+      28272
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      19,
+      20
+    ]
+  },
+  {
+    "method": "BPE merges=512",
+    "accession": "MN996532.2",
+    "ref_start": 23598,
+    "ref_end": 23601,
+    "query_start": 23595,
+    "query_end": 23598,
+    "length": 3,
+    "selected_key": "TTC",
+    "reference_forward": "TTC",
+    "query_forward": "TTC",
+    "query_to_ref": [
+      23598,
+      23599,
+      23612
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      2
+    ]
+  },
+  {
+    "method": "BPE merges=512",
+    "accession": "MN996532.2",
+    "ref_start": 29831,
+    "ref_end": 29835,
+    "query_start": 29812,
+    "query_end": 29816,
+    "length": 4,
+    "selected_key": "TATC",
+    "reference_forward": "TATC",
+    "query_forward": "TATC",
+    "query_to_ref": [
+      29831,
+      29832,
+      29833,
+      29835
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      3
+    ]
+  },
+  {
+    "method": "BPE merges=512",
+    "accession": "BS016086.1",
+    "ref_start": 21986,
+    "ref_end": 21991,
+    "query_start": 21917,
+    "query_end": 21922,
+    "length": 5,
+    "selected_key": "GTGTT",
+    "reference_forward": "GTGTT",
+    "query_forward": "GTGTT",
+    "query_to_ref": [
+      21986,
+      21987,
+      21988,
+      21989,
+      21993
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      4
+    ]
+  },
+  {
+    "method": "BPE merges=512",
+    "accession": "BS016086.1",
+    "ref_start": 28269,
+    "ref_end": 28272,
+    "query_start": 28197,
+    "query_end": 28200,
+    "length": 3,
+    "selected_key": "TAA",
+    "reference_forward": "TAA",
+    "query_forward": "TAA",
+    "query_to_ref": [
+      28269,
+      28271,
+      28272
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      1,
+      2
+    ]
+  },
+  {
+    "method": "BPE merges=512",
+    "accession": "BS016095.1",
+    "ref_start": 21986,
+    "ref_end": 21991,
+    "query_start": 21917,
+    "query_end": 21922,
+    "length": 5,
+    "selected_key": "GTGTT",
+    "reference_forward": "GTGTT",
+    "query_forward": "GTGTT",
+    "query_to_ref": [
+      21986,
+      21987,
+      21988,
+      21989,
+      21993
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      4
+    ]
+  },
+  {
+    "method": "BPE merges=512",
+    "accession": "BS016095.1",
+    "ref_start": 28269,
+    "ref_end": 28272,
+    "query_start": 28197,
+    "query_end": 28200,
+    "length": 3,
+    "selected_key": "TAA",
+    "reference_forward": "TAA",
+    "query_forward": "TAA",
+    "query_to_ref": [
+      28269,
+      28271,
+      28272
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      1,
+      2
+    ]
+  },
+  {
+    "method": "BPE merges=512",
+    "accession": "BS016099.1",
+    "ref_start": 21986,
+    "ref_end": 21991,
+    "query_start": 21917,
+    "query_end": 21922,
+    "length": 5,
+    "selected_key": "GTGTT",
+    "reference_forward": "GTGTT",
+    "query_forward": "GTGTT",
+    "query_to_ref": [
+      21986,
+      21987,
+      21988,
+      21989,
+      21993
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      4
+    ]
+  },
+  {
+    "method": "BPE merges=512",
+    "accession": "BS016099.1",
+    "ref_start": 28269,
+    "ref_end": 28272,
+    "query_start": 28197,
+    "query_end": 28200,
+    "length": 3,
+    "selected_key": "TAA",
+    "reference_forward": "TAA",
+    "query_forward": "TAA",
+    "query_to_ref": [
+      28269,
+      28271,
+      28272
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      1,
+      2
+    ]
+  },
+  {
+    "method": "BPE merges=512",
+    "accession": "PQ964503.1",
+    "ref_start": 22277,
+    "ref_end": 22281,
+    "query_start": 22224,
+    "query_end": 22228,
+    "length": 4,
+    "selected_key": "AAAC",
+    "reference_forward": "AAAC",
+    "query_forward": "AAAC",
+    "query_to_ref": [
+      22277,
+      22278,
+      22279,
+      22289
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      3
+    ]
+  },
+  {
+    "method": "BPE merges=512",
+    "accession": "PQ966789.1",
+    "ref_start": 22277,
+    "ref_end": 22281,
+    "query_start": 22210,
+    "query_end": 22214,
+    "length": 4,
+    "selected_key": "AAAC",
+    "reference_forward": "AAAC",
+    "query_forward": "AAAC",
+    "query_to_ref": [
+      22277,
+      22278,
+      22279,
+      22289
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      3
+    ]
+  },
+  {
+    "method": "BPE merges=512",
+    "accession": "PP708573.1",
+    "ref_start": 22277,
+    "ref_end": 22281,
+    "query_start": 22214,
+    "query_end": 22218,
+    "length": 4,
+    "selected_key": "AAAC",
+    "reference_forward": "AAAC",
+    "query_forward": "AAAC",
+    "query_to_ref": [
+      22277,
+      22278,
+      22279,
+      22289
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      3
+    ]
+  },
+  {
+    "method": "BPE merges=512",
+    "accession": "PZ765866.1",
+    "ref_start": 22202,
+    "ref_end": 22205,
+    "query_start": 22122,
+    "query_end": 22125,
+    "length": 3,
+    "selected_key": "GTG",
+    "reference_forward": "GTG",
+    "query_forward": "GTG",
+    "query_to_ref": [
+      22202,
+      22203,
+      -1
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      2
+    ]
+  },
+  {
+    "method": "BPE merges=512",
+    "accession": "PZ765866.1",
+    "ref_start": 28357,
+    "ref_end": 28362,
+    "query_start": 28286,
+    "query_end": 28291,
+    "length": 5,
+    "selected_key": "AATGG",
+    "reference_forward": "AATGG",
+    "query_forward": "AATGG",
+    "query_to_ref": [
+      28357,
+      28358,
+      28359,
+      28360,
+      28370
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      4
+    ]
+  },
+  {
+    "method": "BPE merges=512",
+    "accession": "PZ765867.1",
+    "ref_start": 22202,
+    "ref_end": 22205,
+    "query_start": 22122,
+    "query_end": 22125,
+    "length": 3,
+    "selected_key": "GTG",
+    "reference_forward": "GTG",
+    "query_forward": "GTG",
+    "query_to_ref": [
+      22202,
+      22203,
+      -1
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      2
+    ]
+  },
+  {
+    "method": "BPE merges=512",
+    "accession": "PZ765867.1",
+    "ref_start": 28357,
+    "ref_end": 28362,
+    "query_start": 28286,
+    "query_end": 28291,
+    "length": 5,
+    "selected_key": "AATGG",
+    "reference_forward": "AATGG",
+    "query_forward": "AATGG",
+    "query_to_ref": [
+      28357,
+      28358,
+      28359,
+      28360,
+      28370
+    ],
+    "continuous": false,
+    "forward_same": true,
+    "failed_offsets": [
+      4
+    ]
+  }
+]

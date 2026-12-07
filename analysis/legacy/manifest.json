@@ -1,0 +1,19 @@
+{
+  "description": "Preserved working evaluator before bounded phase2 corrections; includes preexisting working changes, not identical to Git HEAD. Run from repository root.",
+  "source_head": "c6a31e64f01aae30275a2cbb59554517478294bb",
+  "files": {
+    "evaluate.py": "382efe48ae0e9159284d9bcc3a0544ff462eb42be40b6a259cb07dad70cb5571",
+    "minimizer.py": "cde4faf903044301d48a4f40c7ca3f72465671ef0352fc8fa43bf6e8dbe49c75",
+    "syncmer.py": "a958ac2806e76b53ef162ba654d883ab805fc3834c10c03dd5833b91449aa12e",
+    "bpe.py": "f2e5657441d6880320210468f338c157188290458434b97e65bd6a813200884c",
+    "study.py": "9a32afb48e05a07f1cede8a086441d3a889d5113eea40826e7115c4dfa8f234a",
+    "accessions.txt": "6e49a7ae38383beb924c7aa2254a9048d292dd1315d8ad1bfbde6de1e83f042d"
+  },
+  "historical_outputs": "research/evidence/evaluate_restored_cohort.txt and reproduced_legacy_metrics.csv",
+  "known_limitations": [
+    "mixed canonical/forward methods",
+    "full-reference BPE fitting",
+    "start-only coordinate retention",
+    "undefined empty cases"
+  ]
+}

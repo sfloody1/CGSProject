@@ -1,0 +1,21 @@
+{
+  "command": [
+    "experiment.py",
+    "real",
+    "--output",
+    "results/final"
+  ],
+  "elapsed_seconds": 12.657329082489014,
+  "freeze_sha256": "48b78e2a9b4df4f53dfaef89172833c1ced7fa1407f0fd7d6dbf6cf3a1ade15e",
+  "numpy": "2.4.4",
+  "outputs": {
+    "results/final/real/coverage.csv": "7eaa06cf5a1ce0b480405318c92deb1a7f7635847d2252c5ee704e39e6078873",
+    "results/final/real/per_query_metrics.csv": "c54ae90afc1842d9a12f04174a3660116fbe8f223e75d04d0cd7e7f5ef520cb3",
+    "results/final/real/queries.jsonl": "d1389209efa2d1c746b13b101fca47470a9a81a623f3c6947dc4e0866f66645e",
+    "results/final/real/query_lengths.csv": "194c92b9fb347537ba0b1bab411c8cb1411aa4801d10e6764df5268ebd451854",
+    "results/final/real/retention.csv": "6ceb2123e81501882bf45e06df2b4c6b9f9ae8c9900edd989e2ce4d4d97affc2",
+    "results/final/real/survival_lengths.csv": "89fd2e5d887902cbb0775abde110172a5d0dc89fa69eaed15f6d7787ea5c1a54"
+  },
+  "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+  "status": "completed"
+}

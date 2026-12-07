@@ -1,0 +1,23 @@
+{
+  "artifact_sha256": {
+    "figure01_retention.pdf": "56e8d63647a1c00efdb45a1e71edce70e48843bf5fec76d160f4c61a8f39f83e",
+    "figure01_retention.png": "b9b7fc937bba440c54f6728e88fd85d7baa84139a1a1bf66bdbe366f7f8d9ad1",
+    "figure02_anchor_usefulness.pdf": "48b29378cbb1fd940e9500fe7753faaf8028e34ff8d6f8ee4489a35892501904",
+    "figure02_anchor_usefulness.png": "bdf5054a1427499b760cd285590dbe770ec7c509e3d1c71f0a67fdb7db27cb14",
+    "figure03_length_specificity.pdf": "4c149f8d4fc2c5d385b837b4c43616cf6460d7019b376953e3b5e6a4b2a1979c",
+    "figure03_length_specificity.png": "788809c6fb85757074c1353a8ae43f09da392b6670f032c71e598093b5af30f6"
+  },
+  "checks": [
+    "labels and margins inside canvas",
+    "method and condition legends readable",
+    "nonnegative burden axis limits",
+    "all13 real points remain in raw sources",
+    "vector PDFs and300dpi PNGs"
+  ],
+  "correction_iterations": 2,
+  "independent_review": "separate; no certificate claimed",
+  "manifest_sha256": "57e0e86994a945a9befcbc762dbec5f33f5f9f81703d59eece3916cfdb71ed17",
+  "notes_sha256": "4c11f90860bc7c9fb058a290c425709be9c58b75fb30da845fe21151cad589d5",
+  "script_sha256": "d5de48045b09911154d49e4aee5a93ee2fb5cfa644a147a47bb7549f3c2809a9",
+  "status": "VISUALLY_INSPECTED_BY_GENERATING_AGENT"
+}

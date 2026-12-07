@@ -1,0 +1,159 @@
+{
+  "actual_merge_counts": [
+    128,
+    388
+  ],
+  "all_triples": [
+    {
+      "accepted": true,
+      "configurations": [
+        {
+          "callable_bases": 5000,
+          "count": 1623,
+          "density": 0.3246,
+          "max_length": 6,
+          "mean_length": 3.0807147258163896,
+          "merges": 128,
+          "method": "bpe",
+          "min_length": 1
+        },
+        {
+          "callable_bases": 5000,
+          "count": 1671,
+          "density": 0.3342,
+          "k": 21,
+          "max_length": 21,
+          "mean_length": 21.0,
+          "method": "minimizer",
+          "min_length": 21,
+          "w": 5
+        },
+        {
+          "callable_bases": 5000,
+          "count": 1660,
+          "density": 0.332,
+          "k": 21,
+          "max_length": 21,
+          "mean_length": 21.0,
+          "method": "syncmer",
+          "min_length": 21,
+          "s": 19,
+          "t": 1
+        }
+      ],
+      "density_ratio": 1.0295748613678373
+    },
+    {
+      "accepted": false,
+      "configurations": [
+        {
+          "callable_bases": 5000,
+          "count": 1386,
+          "density": 0.2772,
+          "max_length": 7,
+          "mean_length": 3.6075036075036073,
+          "merges": 388,
+          "method": "bpe",
+          "min_length": 1
+        },
+        {
+          "callable_bases": 5000,
+          "count": 1436,
+          "density": 0.2872,
+          "k": 21,
+          "max_length": 21,
+          "mean_length": 21.0,
+          "method": "minimizer",
+          "min_length": 21,
+          "w": 6
+        },
+        {
+          "callable_bases": 5000,
+          "count": 1249,
+          "density": 0.2498,
+          "k": 21,
+          "max_length": 21,
+          "mean_length": 21.0,
+          "method": "syncmer",
+          "min_length": 21,
+          "s": 18,
+          "t": 0
+        }
+      ],
+      "density_ratio": 1.1497197758206565
+    }
+  ],
+  "requested_merge_counts": [
+    128,
+    512,
+    2048
+  ],
+  "selected_candidates": [
+    {
+      "accepted": true,
+      "configurations": [
+        {
+          "callable_bases": 5000,
+          "count": 1623,
+          "density": 0.3246,
+          "max_length": 6,
+          "mean_length": 3.0807147258163896,
+          "merges": 128,
+          "method": "bpe",
+          "min_length": 1
+        },
+        {
+          "callable_bases": 5000,
+          "count": 1671,
+          "density": 0.3342,
+          "k": 21,
+          "max_length": 21,
+          "mean_length": 21.0,
+          "method": "minimizer",
+          "min_length": 21,
+          "w": 5
+        },
+        {
+          "callable_bases": 5000,
+          "count": 1660,
+          "density": 0.332,
+          "k": 21,
+          "max_length": 21,
+          "mean_length": 21.0,
+          "method": "syncmer",
+          "min_length": 21,
+          "s": 19,
+          "t": 1
+        }
+      ],
+      "density_ratio": 1.0295748613678373
+    }
+  ],
+  "short_k": {
+    "configuration": {
+      "callable_bases": 5000,
+      "count": 1526,
+      "density": 0.3052,
+      "k": 3,
+      "max_length": 3,
+      "mean_length": 3.0,
+      "method": "short_k_minimizer",
+      "min_length": 3,
+      "w": 6
+    },
+    "density_ratio": 1.0635648754914808,
+    "matched": true,
+    "rule": "lower-density budget; floor(mean+0.5); nearest density, lexicographic ties",
+    "target_bpe": {
+      "callable_bases": 5000,
+      "count": 1623,
+      "density": 0.3246,
+      "max_length": 6,
+      "mean_length": 3.0807147258163896,
+      "merges": 128,
+      "method": "bpe",
+      "min_length": 1
+    }
+  },
+  "status": "CALIBRATION CANDIDATES ONLY; not frozen for final outcomes"
+}

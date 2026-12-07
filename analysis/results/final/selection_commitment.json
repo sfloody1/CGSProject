@@ -1,0 +1,128 @@
+{
+  "assertion": "Written before held-out specificity summaries or any recovery/conservation outcomes",
+  "conditions": [
+    [
+      "none",
+      0
+    ],
+    [
+      "substitution",
+      0.005
+    ],
+    [
+      "substitution",
+      0.04
+    ],
+    [
+      "substitution",
+      0.2
+    ],
+    [
+      "insertion",
+      0.01
+    ],
+    [
+      "deletion",
+      0.01
+    ]
+  ],
+  "configs": [
+    {
+      "budget": "low",
+      "diagnostic": false,
+      "id": "bpe_low",
+      "merges": 128,
+      "method": "bpe"
+    },
+    {
+      "budget": "low",
+      "diagnostic": false,
+      "id": "minimizer_low",
+      "k": 21,
+      "method": "minimizer",
+      "w": 5
+    },
+    {
+      "budget": "low",
+      "diagnostic": false,
+      "id": "syncmer_low",
+      "k": 21,
+      "method": "syncmer",
+      "s": 19,
+      "t": 1
+    },
+    {
+      "budget": "low",
+      "diagnostic": true,
+      "id": "minimizer_short",
+      "k": 3,
+      "matched": true,
+      "method": "short_k_minimizer",
+      "w": 6
+    }
+  ],
+  "gap_radius": 32,
+  "inputs": {
+    "accessions.txt": "6e49a7ae38383beb924c7aa2254a9048d292dd1315d8ad1bfbde6de1e83f042d",
+    "bpe.py": "f2e5657441d6880320210468f338c157188290458434b97e65bd6a813200884c",
+    "covid_genomes/ncbi_dataset/data/genomic.fna": "d619a9390b43114d65d9b9e5b5b13b70155059df4ccfad7d3ae7fdd78115a2e8",
+    "experiment.py": "2cd1a49c3d78dbf64012b0bb28b08a2b7dadc26fb528d007d6aa7191d3aaef09",
+    "experiment_core.py": "4edd74d66fbe118752be625a2792621201c1d12246354c9325553d5989998ec3",
+    "minimizer.py": "cde4faf903044301d48a4f40c7ca3f72465671ef0352fc8fa43bf6e8dbe49c75",
+    "research/evidence/alignment_preflight/regenerated/maps/BS016086.1.npz": "5dac69335ab483b9954d079ffc4200021770848dc7a2e7a1ec756f0e39d6142f",
+    "research/evidence/alignment_preflight/regenerated/maps/BS016095.1.npz": "5dac69335ab483b9954d079ffc4200021770848dc7a2e7a1ec756f0e39d6142f",
+    "research/evidence/alignment_preflight/regenerated/maps/BS016099.1.npz": "5dac69335ab483b9954d079ffc4200021770848dc7a2e7a1ec756f0e39d6142f",
+    "research/evidence/alignment_preflight/regenerated/maps/MN996532.2.npz": "df5a6303a2ed9ad8a865cb5c5144d115e743ba8cfed9a5ed2d53e8989c13ee32",
+    "research/evidence/alignment_preflight/regenerated/maps/NC_004718.3.npz": "0d8b5a12d7b057a8f0459f9ce23de6cb2a443eb048fbf3127b71e8f39161e0d5",
+    "research/evidence/alignment_preflight/regenerated/maps/OR363635.1.npz": "9b595f156cf98443d2dccaf36ee41eeb6958e13de4c01a190b578aaf7fcc50e1",
+    "research/evidence/alignment_preflight/regenerated/maps/OR363637.1.npz": "a3d6c82b7b8b6aee4ab34b1d63df5f0f738047791745ef6c22b61a11e3dcc829",
+    "research/evidence/alignment_preflight/regenerated/maps/OR363638.1.npz": "74e7fd2c688e88c952d63f9838f3be717b376f91e88de087b14efec3fb2037a2",
+    "research/evidence/alignment_preflight/regenerated/maps/PP708573.1.npz": "05b0405ac0dc50331f66f12bfb4e5ebac979d9f670cfe2eaee0d5dcdc36ccf34",
+    "research/evidence/alignment_preflight/regenerated/maps/PQ964503.1.npz": "254a9a8fe03ccb847401998b0f1ffd6b6b00785ca15f0fe73e7a720049eba0dc",
+    "research/evidence/alignment_preflight/regenerated/maps/PQ966789.1.npz": "39253c3d8ea02d777d13feaf9bfa2b756777b406628aac9f21f3dfd9f9669c60",
+    "research/evidence/alignment_preflight/regenerated/maps/PZ765866.1.npz": "ce4efb2e5169e2f5a721387daecfe80dac3f752920e5bb5a8cf01c6ac196d132",
+    "research/evidence/alignment_preflight/regenerated/maps/PZ765867.1.npz": "ce4efb2e5169e2f5a721387daecfe80dac3f752920e5bb5a8cf01c6ac196d132",
+    "research/protocol_amendments.md": "29623883154f08acd2e96da2087dd33bd6d99bb8cfa32f6cf417784c25e7ae74",
+    "research/research_plan.md": "ba1401fca2c76f7e429b721bba7ee4c2e649a4315bf8db766cf8dc924c3d4977",
+    "results/final/bpe_merges.json": "a88b65e3352f5813468c0ab496bdfb2febf57ad932c84c042975710763684a08",
+    "study.py": "6de94694bbe5a64fdcc29eac42a7a73969d9cfe3856e0556a246731d646cc256",
+    "syncmer.py": "a958ac2806e76b53ef162ba654d883ab805fc3834c10c03dd5833b91449aa12e"
+  },
+  "orientation": "forward",
+  "per_replicate": 200,
+  "primary": [
+    "informative",
+    "hit_pairs",
+    "candidate_positions"
+  ],
+  "secondary": [
+    "any_correct",
+    "no_seed",
+    "no_hit",
+    "content_retention",
+    "selected_retention"
+  ],
+  "seeds": [
+    2026120701,
+    2026120702,
+    2026120703,
+    2026120704,
+    2026120705
+  ],
+  "source_length": 150,
+  "split": {
+    "calibration": [
+      10000,
+      15000
+    ],
+    "evaluation": [
+      15000,
+      29903
+    ],
+    "training": [
+      0,
+      10000
+    ]
+  },
+  "time_utc": "2026-12-07T19:06:58Z"
+}

@@ -1,0 +1,319 @@
+{
+  "status": "HAND_SPECIFIED_EXPECTATIONS_NOT_PRODUCTION_TEST_PASSES",
+  "coordinate_convention": "zero-based half-open; phi query-to-reference",
+  "cases": [
+    {
+      "id": "C1_deletion",
+      "reference": "AAAA",
+      "query": "AAA",
+      "phi": [
+        0,
+        2,
+        3
+      ],
+      "reference_seeds": [
+        [
+          0,
+          "AAA"
+        ]
+      ],
+      "query_seeds": [
+        [
+          0,
+          "AAA"
+        ]
+      ],
+      "expected": {
+        "occurrence_pair_hits": 1,
+        "distinct_reference_positions": 1,
+        "correct_hits": 0,
+        "informative_hits": 0,
+        "no_seed": false,
+        "no_hit": false
+      }
+    },
+    {
+      "id": "C2_insertion",
+      "reference": "AAA",
+      "query": "AAAA",
+      "phi": [
+        0,
+        -1,
+        1,
+        2
+      ],
+      "reference_seeds": [
+        [
+          0,
+          "AAA"
+        ]
+      ],
+      "query_seeds": [
+        [
+          0,
+          "AAA"
+        ]
+      ],
+      "expected": {
+        "occurrence_pair_hits": 1,
+        "distinct_reference_positions": 1,
+        "correct_hits": 0,
+        "informative_hits": 0,
+        "no_seed": false,
+        "no_hit": false
+      }
+    },
+    {
+      "id": "C5_unique",
+      "reference": "AACGT",
+      "query": "CGT",
+      "phi": [
+        2,
+        3,
+        4
+      ],
+      "reference_seeds": [
+        [
+          2,
+          "CGT"
+        ]
+      ],
+      "query_seeds": [
+        [
+          0,
+          "CGT"
+        ]
+      ],
+      "expected": {
+        "occurrence_pair_hits": 1,
+        "distinct_reference_positions": 1,
+        "correct_hits": 1,
+        "informative_hits": 1,
+        "no_seed": false,
+        "no_hit": false
+      }
+    },
+    {
+      "id": "C6_ambiguous",
+      "reference": "ACGTAC",
+      "query": "AC",
+      "phi": [
+        4,
+        5
+      ],
+      "reference_seeds": [
+        [
+          0,
+          "AC"
+        ],
+        [
+          4,
+          "AC"
+        ]
+      ],
+      "query_seeds": [
+        [
+          0,
+          "AC"
+        ]
+      ],
+      "expected": {
+        "occurrence_pair_hits": 2,
+        "distinct_reference_positions": 2,
+        "correct_hits": 1,
+        "informative_hits": 0,
+        "no_seed": false,
+        "no_hit": false
+      }
+    },
+    {
+      "id": "C7_sparse_index_not_unique",
+      "reference": "ACGTAC",
+      "query": "AC",
+      "phi": [
+        4,
+        5
+      ],
+      "reference_seeds": [
+        [
+          4,
+          "AC"
+        ]
+      ],
+      "query_seeds": [
+        [
+          0,
+          "AC"
+        ]
+      ],
+      "expected": {
+        "occurrence_pair_hits": 1,
+        "distinct_reference_positions": 1,
+        "correct_hits": 1,
+        "informative_hits": 0,
+        "no_seed": false,
+        "no_hit": false
+      }
+    },
+    {
+      "id": "C8_wrong_location_only",
+      "reference": "ACGTAC",
+      "query": "AC",
+      "phi": [
+        4,
+        5
+      ],
+      "reference_seeds": [
+        [
+          0,
+          "AC"
+        ]
+      ],
+      "query_seeds": [
+        [
+          0,
+          "AC"
+        ]
+      ],
+      "expected": {
+        "occurrence_pair_hits": 1,
+        "distinct_reference_positions": 1,
+        "correct_hits": 0,
+        "informative_hits": 0,
+        "no_seed": false,
+        "no_hit": false
+      }
+    },
+    {
+      "id": "C9_pair_count_and_overlapping_frequency",
+      "reference": "AAAA",
+      "query": "AAA",
+      "phi": [
+        0,
+        1,
+        2
+      ],
+      "reference_seeds": [
+        [
+          0,
+          "AA"
+        ],
+        [
+          2,
+          "AA"
+        ]
+      ],
+      "query_seeds": [
+        [
+          0,
+          "AA"
+        ],
+        [
+          1,
+          "AA"
+        ]
+      ],
+      "expected": {
+        "occurrence_pair_hits": 4,
+        "distinct_reference_positions": 2,
+        "correct_hits": 1,
+        "informative_hits": 0,
+        "no_seed": false,
+        "no_hit": false,
+        "full_frequency_AA": 3,
+        "index_frequency_AA": 2
+      }
+    },
+    {
+      "id": "C10_clipped_bpe_no_mutation",
+      "reference": "AAAA",
+      "query": "AAA",
+      "phi": [
+        1,
+        2,
+        3
+      ],
+      "reference_seeds": [
+        [
+          0,
+          "AA"
+        ],
+        [
+          2,
+          "AA"
+        ]
+      ],
+      "query_seeds": [
+        [
+          0,
+          "AA"
+        ],
+        [
+          2,
+          "A"
+        ]
+      ],
+      "expected": {
+        "occurrence_pair_hits": 2,
+        "distinct_reference_positions": 2,
+        "correct_hits": 0,
+        "informative_hits": 0,
+        "no_seed": false,
+        "no_hit": false
+      }
+    },
+    {
+      "id": "C11_no_hit",
+      "reference": "ACGT",
+      "query": "TC",
+      "phi": [
+        0,
+        1
+      ],
+      "reference_seeds": [
+        [
+          0,
+          "AC"
+        ]
+      ],
+      "query_seeds": [
+        [
+          0,
+          "TC"
+        ]
+      ],
+      "expected": {
+        "occurrence_pair_hits": 0,
+        "distinct_reference_positions": 0,
+        "correct_hits": 0,
+        "informative_hits": 0,
+        "no_seed": false,
+        "no_hit": true
+      }
+    },
+    {
+      "id": "C12_no_seed",
+      "reference": "ACGT",
+      "query": "AC",
+      "phi": [
+        0,
+        1
+      ],
+      "reference_seeds": [
+        [
+          0,
+          "AC"
+        ]
+      ],
+      "query_seeds": [],
+      "expected": {
+        "occurrence_pair_hits": 0,
+        "distinct_reference_positions": 0,
+        "correct_hits": 0,
+        "informative_hits": 0,
+        "no_seed": true,
+        "no_hit": true
+      }
+    }
+  ]
+}

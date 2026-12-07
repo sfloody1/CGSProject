@@ -1,0 +1,3 @@
+# Versions used for the recorded local experiments and figure generation.
+numpy==2.4.4
+matplotlib==3.10.8

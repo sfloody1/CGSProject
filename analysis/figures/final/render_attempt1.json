@@ -1,0 +1,15 @@
+{
+  "kind": "Initial render inspection before layout correction",
+  "outputs_sha256": {
+    "figure03_length_specificity.png": "0f4e436bf7d3a757dc7cb27cc5c69e353e2c74890503ba646abf539b56aeaf49",
+    "figure01_retention.png": "f7ce6b41bb69767b80897139eccbb868946fe8897a2ead8eb276c5425bfbb83a",
+    "figures.py": "dcae9b8ede3980c673592b92c96df9d5e62d163b0acb55d3afd92c0e544d9faf",
+    "figure02_anchor_usefulness.png": "8e8a3482cea30b1d4dd6d51abdf9302473a4fe266477cbd49e8eb73cce98f259"
+  },
+  "findings": [
+    "Figure2 bottom xlabel partly clipped; long burden ylabel extends beyond available panel height",
+    "Figure3C autoscaling on symlog introduces impossible negative burden axis",
+    "Figure3A/D legends overlap some data or extend too far; move outside plotting areas"
+  ],
+  "numeric_data_change": false
+}

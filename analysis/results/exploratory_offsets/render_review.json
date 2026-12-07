@@ -1,0 +1,19 @@
+{
+  "artifact_sha256": {
+    "results/exploratory_offsets/figure_s1_offsets.pdf": "789fe30a81e73ec1ee710cde2abd6dece8c585141501f5857a887675996ddade",
+    "results/exploratory_offsets/figure_s1_offsets.png": "2cdb72ce7002272238372279bc9b012b1b30b9ae4680480d4ea8a2d9d1ed19a2"
+  },
+  "checks": [
+    "labels inside canvas",
+    "legends and markers visible",
+    "nonnegative burden axes",
+    "zero to one endpoint axes with padding",
+    "all-query denominator explained in caption"
+  ],
+  "correction_iterations": 0,
+  "figure_manifest_sha256": "f6ebbd2abf38f17b66817f2d8b9fb93a1d294f76d4fb66af69382e820413950e",
+  "independent_review": "separate receipt under research/evidence/exploratory_review",
+  "readme_sha256": "981e26de6e94f9e25d054a6f542f52c75ebe224285231794396fbebed1fd16ec",
+  "script_sha256": "773bc325b24f9c02dc27c410f5ff41bba71440f77cd63f1c712d00bc83435bf5",
+  "status": "VISUALLY_INSPECTED_BY_GENERATING_AGENT"
+}
