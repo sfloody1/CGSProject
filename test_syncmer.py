@@ -9,13 +9,13 @@ from syncmer import select_positions, syncmers
 
 
 def reverse_complement(seq):
-    return seq.upper().replace("T", "U").translate(str.maketrans("ACGU", "UGCA"))[::-1]
+    return seq.upper().replace("U", "T").translate(str.maketrans("ACGT", "TGCA"))[::-1]
 
 
 def encode(seq):
     value = 0
     for base in seq:
-        value = value * 4 + "ACGU".index(base)
+        value = value * 4 + "ACGT".index(base.replace("U", "T"))
     return value
 
 
@@ -23,8 +23,8 @@ def direct_syncmers(seq, k, s, t, canonical):
     """Slow oracle: inspect each k-mer independently, without rolling state."""
     out = []
     for pos in range(len(seq) - k + 1):
-        kmer = seq[pos:pos + k].upper().replace("T", "U")
-        if any(base not in "ACGU" for base in kmer):
+        kmer = seq[pos:pos + k].upper().replace("U", "T")
+        if any(base not in "ACGT" for base in kmer):
             continue
         if canonical:
             kmer = min(kmer, reverse_complement(kmer))
@@ -39,8 +39,8 @@ def direct_syncmers(seq, k, s, t, canonical):
 
 class SyncmerTests(unittest.TestCase):
     def test_known_minimum_and_zero_based_offset(self):
-        # For s=1, Wang hashes for A,C,G,U are 3,2,1,0 respectively.
-        self.assertEqual(syncmers("ACGU", 4, 1, 3, False), [(0, "ACGU", 84)])
+        # For s=1, Wang hashes for A,C,G,T are 3,2,1,0 respectively.
+        self.assertEqual(syncmers("ACGU", 4, 1, 3, False), [(0, "ACGT", 84)])
         self.assertEqual(syncmers("ACGU", 4, 1, 0, False), [])
 
     def test_leftmost_ties_in_both_orientations(self):
@@ -51,8 +51,8 @@ class SyncmerTests(unittest.TestCase):
                 self.assertEqual(select_positions(seq, 4, 2, 2, canonical), [])
 
     def test_selection_uses_canonical_orientation(self):
-        # UUAC canonicalizes to GUAA, whose lowest-hash letter is at offset 1.
-        self.assertEqual([seed[:2] for seed in syncmers("UUAC", 4, 1, 1)], [(0, "GUAA")])
+        # UUAC canonicalizes to GTAA, whose lowest-hash letter is at offset 1.
+        self.assertEqual([seed[:2] for seed in syncmers("UUAC", 4, 1, 1)], [(0, "GTAA")])
         self.assertEqual(syncmers("UUAC", 4, 1, 1, False), [])
 
     def test_exhaustive_small_kmers(self):
@@ -114,7 +114,7 @@ class SyncmerTests(unittest.TestCase):
 
     def test_s_equal_k_agrees_with_all_kmer_minimizers(self):
         rng = random.Random(8)
-        seq = "".join(rng.choice("ACGU") for _ in range(100)) + "NACGU"
+        seq = "".join(rng.choice("ACGT") for _ in range(100)) + "NACGT"
         for k in (1, 4, 17, 32):
             for canonical in (False, True):
                 self.assertEqual(syncmers(seq, k, k, 0, canonical), minimizers(seq, k, 1, canonical))

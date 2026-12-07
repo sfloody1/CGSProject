@@ -11,6 +11,7 @@ Position maps (load with np.load("maps/<accession>.npz")):
 """
 
 import os
+import shutil
 import subprocess
 
 import numpy as np
@@ -56,16 +57,24 @@ def write_fasta(path, records):
                 f.write(seq[i:i + 80] + "\n")
 
 
+def mafft_command(pair_file):
+    """Build the MAFFT command. Windows builds are mafft.bat, which CreateProcess cannot run."""
+    args = ["--auto", "--preservecase", "--quiet", pair_file]
+    exe = shutil.which("mafft")
+    if exe is None:
+        raise FileNotFoundError("mafft was not found on PATH")
+    if os.name == "nt" and exe.lower().endswith((".bat", ".cmd")):
+        return ["cmd", "/c", exe, *args]
+    return [exe, *args]
+
+
 def align_pair(ref_seq, query_seq, query_name):
     """Align one genome to the reference; return (aligned_ref, aligned_query)."""
     pair_file = f"alignments/{query_name}.pair.fasta"
     aln_file = f"alignments/{query_name}.aln.fasta"
     write_fasta(pair_file, [(REF, ref_seq), (query_name, query_seq)])
     with open(aln_file, "w") as out:
-        subprocess.run(
-            ["mafft", "--auto", "--preservecase", "--quiet", pair_file],
-            check=True, stdout=out,
-        )
+        subprocess.run(mafft_command(pair_file), check=True, stdout=out)
     aln = read_fasta(aln_file)
     return aln[REF], aln[query_name]
 

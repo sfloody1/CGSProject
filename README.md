@@ -1,111 +1,79 @@
 # CGSProject
 
-Genomic seed selection for the minimizer, syncmer, and BPE comparison project.
+Compare three ways of picking seeds from a genome: minimizers, syncmers, and byte-pair encoding (BPE). Every method returns a list of tuples whose first item is a 0-based start position. Minimizers and syncmers also return the k-mer and its hash; BPE returns the token.
 
-## Open syncmers
+The sequences are SARS-CoV-2 and related coronaviruses. The reference is Wuhan-Hu-1 (`NC_045512.2`).
 
-`syncmer.py` implements open syncmers with parameters `k` (seed length), `s`
-(internal submer length), and `t` (**zero-based** selection offset). Each k-mer
-contains `k-s+1` overlapping s-mers. Hash these s-mers and keep the k-mer exactly
-when the leftmost minimum starts at offset `t`. For example, `k=17, s=8, t=4`
-tests the fifth of ten internal 8-mers. This follows the positional-minimum rule
-described in [Edgar (2021)](https://doi.org/10.7717/peerj.10805); that paper uses
-one-based offsets, so its `t=5` corresponds to this API's `t=4`.
+## Minimizers
+
+`minimizer.py` implements the windowed minimum of Roberts et al. (2004), with the invertible hash used by [minimap2](https://github.com/lh3/minimap2/blob/master/sketch.c).
 
 ```python
-from functools import partial
-from syncmer import syncmers, select_positions
-
-sequence = "ACGTTGCAACGATTTAGCGACCTTACGTTGCAACGATTTAGCGACCTT"
-seeds = syncmers(sequence, k=17, s=8, t=4)
-for position, kmer, hash_value in seeds:
-    print(position, kmer, hash_value)
-
-# Adapter for an evaluator expecting select_positions(sequence, k).
-selector = partial(select_positions, s=8, t=4, canonical=True)
-positions = selector(sequence, k=17)
+from minimizer import minimizers
+minimizers(seq, k=21, w=10)   # (position, kmer, hash)
 ```
 
-### Interface and reproducibility
+`k` is the k-mer length (1–32). `w` is the window in k-mers, covering `w + k - 1` bases. Each full window contributes its lowest-hash k-mer; ties go to the leftmost k-mer, and each position is reported once. With `canonical=True` (the default), the k-mer is replaced by the smaller of itself and its reverse complement before hashing. Input is DNA (`ACGT`). `U`, `N`, and other non-ACGT characters break a window.
 
-- Returns `(position, kmer, hash)` tuples in increasing input position, matching
-  the existing `minimizers` interface. Positions are zero-based k-mer starts;
-  repeated seed strings at different positions are retained.
-- Accepts uppercase/lowercase DNA (`T`) and RNA (`U`) as equivalent. Returned
-  seed strings use **U**, matching the current minimizer. `N`, other ambiguity
-  codes, gaps, and whitespace break valid runs; coordinates are never removed.
-  Pass a sequence string, not raw FASTA text; remove FASTA headers and join its
-  sequence lines before calling.
-- Reuses `_hash64` and `_decode` from `minimizer.py`. Selection hashes use a
-  `2s`-bit mask; returned seed hashes use a `2k`-bit mask. The implementation of
-  Wang's integer hash matches [minimap2's hash routine](https://github.com/lh3/minimap2/blob/master/sketch.c).
-- With `canonical=True` (the default), select the lexicographically smaller of
-  the complete k-mer and its reverse complement **before** applying the rule.
-  Internal s-mers are hashed in that orientation without separately
-  canonicalizing them. Both the offset and leftmost tie rule refer to this
-  chosen orientation. Selection and seed hashes then agree across reverse
-  complements; returned positions still refer to the original input. The
-  tuple does not contain a strand flag, which a future bidirectional mapper
-  must derive or add separately.
-- With `canonical=False`, selection and output use the forward strand. Record
-  this setting in experiments: canonicalization affects the selected set and
-  its spacing properties, as studied by [Marçais et al. (2024)](https://doi.org/10.1093/bioinformatics/btae629).
-- Requires integer `1 <= k <= 32`, `1 <= s <= k`, and `0 <= t <= k-s`.
-  `s=k, t=0` intentionally selects every valid k-mer and is useful for checks.
-  An input shorter than `k` returns no seeds.
+## Syncmers
 
-The existing minimizer currently treats `T` as invalid. Until its owner adds
-DNA support, normalize its input with `sequence.upper().replace("T", "U")`
-when comparing methods. Both methods then return strings in the same alphabet.
+`syncmer.py` implements open syncmers (Edgar, 2021, [PeerJ](https://doi.org/10.7717/peerj.10805)). A k-mer is kept when its lowest-hash interior s-mer starts at offset `t`. Selection depends only on that k-mer. The offset is **zero-based**; Edgar’s paper counts from one, so the paper’s `t = 5` is this function’s `t = 4`.
 
-### How it works
+```python
+from syncmer import syncmers
+syncmers(seq, k=21, s=11, t=5)   # (position, kmer, hash)
+```
 
-The implementation rolls forward and reverse-complement integer encodings and
-maintains queues of candidate minimum s-mer hashes, following the same general
-sliding-minimum approach as the existing minimizer. The forward queue keeps the
-oldest tied minimum. The reverse queue keeps the newest tied minimum because
-that occurrence is leftmost in reverse-complement coordinates. Once a full
-k-mer is available, its chosen orientation determines which queue to inspect.
+`s` is the interior submer length (`1 <= s <= k`) and `t` is its start inside the k-mer (`0 <= t <= k - s`). The default experiment uses the middle offset, `t = (k - s) // 2`. Hashing and canonical strand handling match the minimizer. DNA and RNA (`T` or `U`) are accepted; returned k-mers use `ACGT`. `test_syncmer.py` checks the rolling implementation against a direct definition.
 
-Each s-mer enters and leaves each queue at most once. Selection takes `O(n)`
-work and `O(k-s+1)` auxiliary space; decoding and storing `m` returned k-mer
-strings adds `O(m*k)` work and output space. No third-party packages are needed
-(Python 3.9+).
+Closed syncmers, used only in the matched-density comparison, are the union of open syncmers at `t = 0` and `t = k - s` (the minimum s-mer at either end).
 
-### Tests and experiment handoff
+## BPE
+
+`bpe.py` learns a vocabulary with byte-pair encoding (Sennrich et al., 2016): repeatedly merge the most frequent adjacent pair. Rules are trained on the reference only, then applied to every genome.
+
+```python
+import bpe
+merges = bpe.train(seq.replace("T", "U"), num_merges=512)
+bpe.encode(seq.replace("T", "U"), merges)   # (position, token)
+```
+
+The alphabet is `ACGU`. `T` is not rewritten, so callers convert DNA to RNA first. Ambiguous bases are never merged across. There is no reverse-complement canonicalization. Tokens do not overlap, and joining them reproduces the sequence.
+
+## Data
+
+| Path | Contents |
+|---|---|
+| `accessions.txt` | NCBI accessions in `genomic.fna` |
+| `covid_genomes/ncbi_dataset/data/genomic.fna` | The genomes |
+| `align_to_reference.py` | MAFFT alignment of each genome to Wuhan-Hu-1 |
+| `maps/<accession>.npz` | `query_to_ref` and `ref_to_query`; `-1` is an insertion or deletion |
+| `divergence.tsv` | Substitutions, indels, and percent divergence, with a group label |
+
+Group labels (Alpha, Beta, Delta, Omicron, and the more distant coronaviruses) are set in `align_to_reference.py`.
+
+## Evaluation
+
+Robustness is the fraction of reference seeds that reappear at the aligned position with the same k-mer or token. Density is seeds per reference base.
+
+- `evaluate.py` runs one setting of each method: minimizers `k=21 w=10`, open syncmers `k=21 s=11 t=5`, and BPE with 512 merges. It prints density, gap coefficient of variation, maximum gap, and robustness on every other genome.
+- `plot_results.py` reruns that comparison and writes one robustness bar chart per method to `plots/`.
+- `evaluate_matched_density.py` sweeps the density parameter of each method (window `w`, syncmer `s`, or merge count), including closed syncmers and `k=5` minimizers. For target densities 0.21, 0.18, and 0.10 it keeps the setting whose reference density is closest, within 10%. It also records specificity, the fraction of reference seeds whose sequence occurs once. Outputs in `results/`: `calibration.csv`, `matched.csv`, `matched_robustness_<density>.png`, and `tradeoff.png`.
+- `seed_map.py` uses the matched-density settings and plots where seeds are lost along the genome, by default on the first Omicron genome. `python seed_map.py --genome MN996532.2` selects another accession. The figure is `results/seed_map.png`.
+
+## Reproduce
+
+Python 3.9 or newer, plus `numpy` and `matplotlib`. Rebuilding the alignments also requires [MAFFT](https://mafft.cbrc.jp/alignment/software/) on `PATH`. From the repository root:
 
 ```bash
-python3 -m unittest -v
+pip install numpy matplotlib
+
+python align_to_reference.py          # writes maps/ and divergence.tsv; needs MAFFT
+python evaluate.py                    # fixed-parameter metrics
+python plot_results.py                # plots/
+python evaluate_matched_density.py    # results/ tables and matched-density figures
+python seed_map.py                    # results/seed_map.png
+python -m unittest -v                 # syncmer checks
 ```
 
-Tests compare the rolling algorithm with a direct per-k-mer definition,
-exhaustively check small k-mers, and cover ties, reverse-complement coordinates,
-DNA/RNA equivalence, ambiguity boundaries, 64-bit limits, and invalid settings.
-They also verify that mutations outside a k-mer cannot change its selection,
-the context-independence property that motivates the syncmer comparison.
-This property does not establish superior downstream mapping accuracy; that
-requires the shared experiment.
-
-For calibration, `k=17, s=8, t=4` is an initial candidate. The usual random-order,
-rare-tie approximation for open-syncmer density is `1/(k-s+1)` (about 0.1 here),
-not a promise about a particular genome or canonical setting. Measure achieved
-density on the calibration split. At `k=17`, that approximation cannot reach
-1/20 by varying `s` alone: the largest possible `k-s+1` is 17, and small `s`
-also produces many ties. Do not claim a matched 1/20 density without measuring
-it or explicitly defining an additional sampling rule. The density and tie
-assumptions are discussed by [Shaw and Yu (2022)](https://doi.org/10.1093/bioinformatics/btab790).
-
-The shared evaluator can use returned positions for density, gap distributions,
-and aligned seed conservation, and returned seed strings/hashes for reference
-lookup. Record `k, s, t, canonical`, achieved density, and alphabet convention
-with every result. Genome downloads, alignments, BPE, mapping evaluation, and
-divergence estimation are separate workstreams; this module implements the
-syncmer selector only.
-
-## Data and evaluation files
-
-- `accessions.txt`: NCBI accession IDs of the genomes used.
-- `covid_genomes/`: The genomes as downloaded from NCBI (FASTA at `ncbi_dataset/data/genomic.fna`).
-- `align_to_reference.py`: Aligns each genome to the reference with MAFFT and writes `maps/` and `divergence.tsv`.
-- `maps/`: one `.npz` per genome mapping its positions to and from the reference.
-- `evaluate.py`: runs any seed-sampling method on the genomes and reports metrics, using `maps/`.
+`maps/` and `divergence.tsv` are already in the repository, so the MAFFT step is only needed to rebuild them. The matched-density sweep is the long step: it trains BPE once (up to 4096 merges) and reruns every method across the parameter grid.

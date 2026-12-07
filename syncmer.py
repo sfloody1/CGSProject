@@ -21,7 +21,7 @@ def syncmers(
        Both t and tie-breaking refer to that orientation. If False, apply the
        rule to the forward k-mer. Internal s-mers are not canonicalized.
 
-    Input accepts DNA (T), RNA (U), and lowercase. Output uses ACGU to match
+    Input accepts DNA (T), RNA (U), and lowercase. Output uses ACGT, matching
     minimizer.py. Other characters break valid runs; no seed spans them.
     Positions always refer to zero-based starts in the original input, even
     when the returned k-mer is reverse complemented. Repeated occurrences

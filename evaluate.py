@@ -30,7 +30,7 @@ def build_methods(ref):
     return {
         "minimizers k=21 w=10": lambda s: minimizers(s, 21, 10),
         "syncmers k=21 s=11 t=5": lambda s: syncmers(s, 21, 11, 5),
-        "BPE merges={len(merges)}": lambda s: bpe.encode(to_rna(s), merges),
+        f"BPE merges={len(merges)}": lambda s: bpe.encode(to_rna(s), merges),
     }
 
 
