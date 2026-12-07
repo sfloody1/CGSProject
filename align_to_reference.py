@@ -25,6 +25,10 @@ LABELS = {
     "PZ765866.1": "Omicron", "PZ765867.1": "Omicron",
     "MN996532.2": "RaTG13 (bat)",
     "NC_004718.3": "SARS-CoV-1",
+    "MZ937000.1": "BANAL-20-52 (bat)",
+    "MZ081381.1": "RpYN06 (bat)",
+    "MT121216.1": "Pangolin CoV",
+    "MG772933.1": "ZC45 (bat)",
 }
 
 

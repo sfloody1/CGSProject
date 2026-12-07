@@ -6,12 +6,12 @@
     {
       "filePath": "data_report.jsonl",
       "fileType": "DATA_REPORT",
-      "uncompressedLengthBytes": "38815"
+      "uncompressedLengthBytes": "48859"
     },
     {
       "filePath": "genomic.fna",
       "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
-      "uncompressedLengthBytes": "424506"
+      "uncompressedLengthBytes": "545464"
     }
   ]
 }]}
