@@ -33,6 +33,4 @@ __pycache__/
 /tools/package_draft.py
 /tools/validate_layout.py
 /tools/check_compact_claims.py
-/documentation/*
-!/documentation/reproduction.md
-!/documentation/attribution.md
+/documentation/

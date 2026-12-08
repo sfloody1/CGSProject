@@ -1,6 +1,6 @@
 # Scientific code, inputs, and results
 
-Run the commands in [reproduction.md](../documentation/reproduction.md) from the specified directory. This folder is the portable root expected by the existing experiment modules. Its module and input paths match the supplied configuration manifests.
+Run the commands in [root README](../README.md#reproducing-the-results) from the specified directory. This folder is the portable root expected by the existing experiment modules. Its module and input paths match the supplied configuration manifests.
 
 | Location here | Purpose |
 |---|---|
