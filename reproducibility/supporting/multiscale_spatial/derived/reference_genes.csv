@@ -1,0 +1,12 @@
+accession,gene,reference_start,reference_end,genbank_location_1based_inclusive,source
+NC_045512.2,ORF1ab,265,21555,266..21555,NCBI exact-version GenBank gene feature
+NC_045512.2,S,21562,25384,21563..25384,NCBI exact-version GenBank gene feature
+NC_045512.2,ORF3a,25392,26220,25393..26220,NCBI exact-version GenBank gene feature
+NC_045512.2,E,26244,26472,26245..26472,NCBI exact-version GenBank gene feature
+NC_045512.2,M,26522,27191,26523..27191,NCBI exact-version GenBank gene feature
+NC_045512.2,ORF6,27201,27387,27202..27387,NCBI exact-version GenBank gene feature
+NC_045512.2,ORF7a,27393,27759,27394..27759,NCBI exact-version GenBank gene feature
+NC_045512.2,ORF7b,27755,27887,27756..27887,NCBI exact-version GenBank gene feature
+NC_045512.2,ORF8,27893,28259,27894..28259,NCBI exact-version GenBank gene feature
+NC_045512.2,N,28273,29533,28274..29533,NCBI exact-version GenBank gene feature
+NC_045512.2,ORF10,29557,29674,29558..29674,NCBI exact-version GenBank gene feature

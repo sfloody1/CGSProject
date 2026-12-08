@@ -1,0 +1,89 @@
+{
+  "status": "completed",
+  "mafft_version": "v7.525 (2024/Mar/13)",
+  "mafft_executable_sha256": "9a405c6e7eba32b9ac214c760cc574eaeef00185b4ddb135e586c277aea1a82a",
+  "automatic_retries": 0,
+  "correspondence": "alignment-derived, not independent biological ground truth",
+  "runs": [
+    {
+      "accession": "MZ937000.1",
+      "command": [
+        "/tmp/cgs-mafft-7.525/bin/mafft",
+        "--auto",
+        "--preservecase",
+        "--quiet",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/v3-worktree/outputs/v3/alignment/MZ937000.1.pair.fasta"
+      ],
+      "elapsed_seconds": 1.822572946548462,
+      "exit_code": 0,
+      "pair_sha256": "3df77c94769be3a65b96bb8e7acc93c935a86d35fbb936b2cf71b62f901fb5a6",
+      "alignment_sha256": "bed13d60d4c1a230fd9e36b53c4515b48744362e1b01c6bc6ba51ec471ab16e4",
+      "reference_sequence_sha256": "7d5621cd3b3e498d0c27fcca9d3d3c5168c7f3d3f9776f3005c7011bd90068ca",
+      "query_sequence_sha256": "1f15cb16bd3cdd00980ff46e88edddc45d2a6561a986fca7fe79de4f1d2009ef",
+      "map_sha256": "a78178409725b999f5c57c233a66c05f6b8930b380dd3c2b2df818234bc78a90",
+      "validation": "PASS",
+      "historical_ref_map_differences": 0,
+      "historical_query_map_differences": 0
+    },
+    {
+      "accession": "MZ081381.1",
+      "command": [
+        "/tmp/cgs-mafft-7.525/bin/mafft",
+        "--auto",
+        "--preservecase",
+        "--quiet",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/v3-worktree/outputs/v3/alignment/MZ081381.1.pair.fasta"
+      ],
+      "elapsed_seconds": 1.5496621131896973,
+      "exit_code": 0,
+      "pair_sha256": "8d2778e419e04346e6c8e64035bd9305436731fc5b40d8b72b86f381a46a66ef",
+      "alignment_sha256": "89f4aa40c1dc289b5747d6c3176457265c80f4ec0fc8e0bc53e275459bbd439f",
+      "reference_sequence_sha256": "7d5621cd3b3e498d0c27fcca9d3d3c5168c7f3d3f9776f3005c7011bd90068ca",
+      "query_sequence_sha256": "6b609010a79d5bec534b40078689a525c4db8030032f2632dbc0e37e86e8e034",
+      "map_sha256": "df5b24226a0f7b1b3127bfec06cb7d1ca848c1e77d05c8f8cb44df0caf4c07c1",
+      "validation": "PASS",
+      "historical_ref_map_differences": 0,
+      "historical_query_map_differences": 0
+    },
+    {
+      "accession": "MT121216.1",
+      "command": [
+        "/tmp/cgs-mafft-7.525/bin/mafft",
+        "--auto",
+        "--preservecase",
+        "--quiet",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/v3-worktree/outputs/v3/alignment/MT121216.1.pair.fasta"
+      ],
+      "elapsed_seconds": 1.194727897644043,
+      "exit_code": 0,
+      "pair_sha256": "4a712001b6763e164ec059216349be63893589d5c992c65d75d70534869575a4",
+      "alignment_sha256": "67592de6d01bc1f6990133e321b75e732c55a39fb31c10892efbbea135be2c14",
+      "reference_sequence_sha256": "7d5621cd3b3e498d0c27fcca9d3d3c5168c7f3d3f9776f3005c7011bd90068ca",
+      "query_sequence_sha256": "21f18adcfa7120e7492b5b1fddae21521694a1010f4cfa4bed0f899ab1b7983b",
+      "map_sha256": "c1db19ae3a837504b48675aec1cd15b066f355c4daa4d7a2b8037784c02d405b",
+      "validation": "PASS",
+      "historical_ref_map_differences": 0,
+      "historical_query_map_differences": 0
+    },
+    {
+      "accession": "MG772933.1",
+      "command": [
+        "/tmp/cgs-mafft-7.525/bin/mafft",
+        "--auto",
+        "--preservecase",
+        "--quiet",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/v3-worktree/outputs/v3/alignment/MG772933.1.pair.fasta"
+      ],
+      "elapsed_seconds": 0.9330530166625977,
+      "exit_code": 0,
+      "pair_sha256": "c4020dfb955d7a8eb7e617d96bb595107312ffdf2051797074cfb6570486bcbc",
+      "alignment_sha256": "51e1d50b85425b97e80a3e314c8f561a36372dec48dc2064b6ee120fcdfce9df",
+      "reference_sequence_sha256": "7d5621cd3b3e498d0c27fcca9d3d3c5168c7f3d3f9776f3005c7011bd90068ca",
+      "query_sequence_sha256": "28f7246b16780de87d85a5491bda4628e0cc0e0405dae0a9d5e942330effb6e0",
+      "map_sha256": "58de1cd1f56719035091ae88ee94a2e5fa6cd721ac3409194cf017a30df590eb",
+      "validation": "PASS",
+      "historical_ref_map_differences": 0,
+      "historical_query_map_differences": 0
+    }
+  ]
+}

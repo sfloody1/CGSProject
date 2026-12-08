@@ -1,0 +1,71 @@
+{
+  "status": "COMPLETE",
+  "scope": "descriptive analysis of completed corrected sweep",
+  "input_hashes": {
+    "reference_metrics.csv": "4a8a08a83eaa62fc3d7f4b10dd75589a1fabe84a3fd997cba50703319e0ee611",
+    "retention.csv": "65fdc0b127279c0f3fa21a290f53e1f84d519332012c50d3f0c367b510936fd8",
+    "receipt.json": "3321fd22069b0c1dfa39205c243034bbd529dff2451ed9e49195eab9c3c5752d"
+  },
+  "source_sha256": "afbe39fc13b5e17dc75b03fdf72d626db3263bb284438cee6d089a60f767df21",
+  "nonmonotonic_target_family_pairs": [
+    [
+      "Omicron PZ765866.1",
+      "minimizer_k21"
+    ],
+    [
+      "Omicron PZ765866.1",
+      "closed_syncmer"
+    ],
+    [
+      "Omicron PZ765866.1",
+      "open_syncmer"
+    ],
+    [
+      "Omicron PZ765866.1",
+      "minimizer_k5"
+    ],
+    [
+      "RaTG13 MN996532.2",
+      "closed_syncmer"
+    ],
+    [
+      "RaTG13 MN996532.2",
+      "open_syncmer"
+    ],
+    [
+      "Omicron mean (2 accessions)",
+      "closed_syncmer"
+    ],
+    [
+      "Omicron mean (2 accessions)",
+      "open_syncmer"
+    ],
+    [
+      "Omicron mean (2 accessions)",
+      "minimizer_k5"
+    ]
+  ],
+  "figure_y_limits": {
+    "PZ765866.1": [
+      0.9463912168957426,
+      1.001
+    ],
+    "group_omicron": [
+      0.9459548611111112,
+      1.001
+    ]
+  },
+  "output_hashes": {
+    "adjacent_density_changes.csv": "aea6be1b9e19e102b19a9a2edc615e0e9f1026f0d89ea259744340a69c7dc1fe",
+    "content_reselection.pdf": "4f8be7bf9c2638f35297747dd73f2032454a80f254748dcbc0d5f82158d6092c",
+    "content_reselection.png": "31b8500102c4b547b65dd9bd5deb1af7665cdd5ffd4e9fa6739f302060f48e10",
+    "findings.md": "5d50fb28d1bf6550c5a174e23763332ea42eb8a9132dcb381429f15a22188c69",
+    "full_grid_diagnostics.pdf": "7645a179955f581a9ed7d0a3c2940746d28d52a815947b61e88baff1eb7bdb80",
+    "full_grid_diagnostics.png": "994a5c09ddc6ea70baa04265c6c425da22412e61ca0d120816789c84c98010ac",
+    "full_grid_group_tradeoff.pdf": "92659b7462998a0395d6b914052aab2ed9ddbec251187b3dc469e804c72f7f61",
+    "full_grid_group_tradeoff.png": "978b30430e3af14f431a9b278a348419c2f8e656ab6e1d6d9bb1447b78dc8eb9",
+    "full_grid_tradeoff.pdf": "d48cdf294a2196959485f4fd4a3d8cdb69c9ed7090471f78ba3bb0f10cc1d680",
+    "full_grid_tradeoff.png": "de720fba726c02c6ebdfc626af7395091c285788b9123582bff559dfd1bec0c6",
+    "group_retention.csv": "6399e9e7b95385a7e94036307d85ca9d7c7a666cce179dd7123d581860734c67"
+  }
+}

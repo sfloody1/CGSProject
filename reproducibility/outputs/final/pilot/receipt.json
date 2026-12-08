@@ -1,0 +1,17 @@
+{
+  "calibration_only": true,
+  "configs": [
+    "near021_minimizer_k5",
+    "near021_minimizer_k7",
+    "near021_minimizer_k9",
+    "near021_minimizer_k11",
+    "near021_minimizer_k21",
+    "near021_open_syncmer",
+    "near021_closed_syncmer",
+    "near021_bpe"
+  ],
+  "context": "wuhan",
+  "n_families": 5,
+  "rows": 120,
+  "status": "completed"
+}

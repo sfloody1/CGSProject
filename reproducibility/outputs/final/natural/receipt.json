@@ -1,0 +1,167 @@
+{
+  "alignment_provenance": [
+    {
+      "accession": "PQ964503.1",
+      "map_path": "legacy_v2/research/evidence/alignment_preflight/regenerated/maps/PQ964503.1.npz",
+      "map_sha256": "254a9a8fe03ccb847401998b0f1ffd6b6b00785ca15f0fe73e7a720049eba0dc",
+      "provenance_receipt": "legacy_v2/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "PP708573.1",
+      "map_path": "legacy_v2/research/evidence/alignment_preflight/regenerated/maps/PP708573.1.npz",
+      "map_sha256": "05b0405ac0dc50331f66f12bfb4e5ebac979d9f670cfe2eaee0d5dcdc36ccf34",
+      "provenance_receipt": "legacy_v2/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "OR363635.1",
+      "map_path": "legacy_v2/research/evidence/alignment_preflight/regenerated/maps/OR363635.1.npz",
+      "map_sha256": "9b595f156cf98443d2dccaf36ee41eeb6958e13de4c01a190b578aaf7fcc50e1",
+      "provenance_receipt": "legacy_v2/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "BS016086.1",
+      "map_path": "legacy_v2/research/evidence/alignment_preflight/regenerated/maps/BS016086.1.npz",
+      "map_sha256": "5dac69335ab483b9954d079ffc4200021770848dc7a2e7a1ec756f0e39d6142f",
+      "provenance_receipt": "legacy_v2/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "OR363637.1",
+      "map_path": "legacy_v2/research/evidence/alignment_preflight/regenerated/maps/OR363637.1.npz",
+      "map_sha256": "a3d6c82b7b8b6aee4ab34b1d63df5f0f738047791745ef6c22b61a11e3dcc829",
+      "provenance_receipt": "legacy_v2/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "OR363638.1",
+      "map_path": "legacy_v2/research/evidence/alignment_preflight/regenerated/maps/OR363638.1.npz",
+      "map_sha256": "74e7fd2c688e88c952d63f9838f3be717b376f91e88de087b14efec3fb2037a2",
+      "provenance_receipt": "legacy_v2/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "BS016095.1",
+      "map_path": "legacy_v2/research/evidence/alignment_preflight/regenerated/maps/BS016095.1.npz",
+      "map_sha256": "5dac69335ab483b9954d079ffc4200021770848dc7a2e7a1ec756f0e39d6142f",
+      "provenance_receipt": "legacy_v2/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "BS016099.1",
+      "map_path": "legacy_v2/research/evidence/alignment_preflight/regenerated/maps/BS016099.1.npz",
+      "map_sha256": "5dac69335ab483b9954d079ffc4200021770848dc7a2e7a1ec756f0e39d6142f",
+      "provenance_receipt": "legacy_v2/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "PQ966789.1",
+      "map_path": "legacy_v2/research/evidence/alignment_preflight/regenerated/maps/PQ966789.1.npz",
+      "map_sha256": "39253c3d8ea02d777d13feaf9bfa2b756777b406628aac9f21f3dfd9f9669c60",
+      "provenance_receipt": "legacy_v2/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "PZ765866.1",
+      "map_path": "legacy_v2/research/evidence/alignment_preflight/regenerated/maps/PZ765866.1.npz",
+      "map_sha256": "ce4efb2e5169e2f5a721387daecfe80dac3f752920e5bb5a8cf01c6ac196d132",
+      "provenance_receipt": "legacy_v2/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "PZ765867.1",
+      "map_path": "legacy_v2/research/evidence/alignment_preflight/regenerated/maps/PZ765867.1.npz",
+      "map_sha256": "ce4efb2e5169e2f5a721387daecfe80dac3f752920e5bb5a8cf01c6ac196d132",
+      "provenance_receipt": "legacy_v2/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "MZ937000.1",
+      "map_path": "outputs/final/alignment/MZ937000.1.npz",
+      "map_sha256": "a78178409725b999f5c57c233a66c05f6b8930b380dd3c2b2df818234bc78a90",
+      "provenance_receipt": "outputs/final/alignment/receipt.json",
+      "provenance_receipt_sha256": "86061846e61c9f72d39b80ffceaa05edfb41eac547e358fa1b7f192b53dc46f6",
+      "validation": "artifact validation PASS; completed native run"
+    },
+    {
+      "accession": "MN996532.2",
+      "map_path": "legacy_v2/research/evidence/alignment_preflight/regenerated/maps/MN996532.2.npz",
+      "map_sha256": "df5a6303a2ed9ad8a865cb5c5144d115e743ba8cfed9a5ed2d53e8989c13ee32",
+      "provenance_receipt": "legacy_v2/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "MZ081381.1",
+      "map_path": "outputs/final/alignment/MZ081381.1.npz",
+      "map_sha256": "df5b24226a0f7b1b3127bfec06cb7d1ca848c1e77d05c8f8cb44df0caf4c07c1",
+      "provenance_receipt": "outputs/final/alignment/receipt.json",
+      "provenance_receipt_sha256": "86061846e61c9f72d39b80ffceaa05edfb41eac547e358fa1b7f192b53dc46f6",
+      "validation": "artifact validation PASS; completed native run"
+    },
+    {
+      "accession": "MT121216.1",
+      "map_path": "outputs/final/alignment/MT121216.1.npz",
+      "map_sha256": "c1db19ae3a837504b48675aec1cd15b066f355c4daa4d7a2b8037784c02d405b",
+      "provenance_receipt": "outputs/final/alignment/receipt.json",
+      "provenance_receipt_sha256": "86061846e61c9f72d39b80ffceaa05edfb41eac547e358fa1b7f192b53dc46f6",
+      "validation": "artifact validation PASS; completed native run"
+    },
+    {
+      "accession": "MG772933.1",
+      "map_path": "outputs/final/alignment/MG772933.1.npz",
+      "map_sha256": "58de1cd1f56719035091ae88ee94a2e5fa6cd721ac3409194cf017a30df590eb",
+      "provenance_receipt": "outputs/final/alignment/receipt.json",
+      "provenance_receipt_sha256": "86061846e61c9f72d39b80ffceaa05edfb41eac547e358fa1b7f192b53dc46f6",
+      "validation": "artifact validation PASS; completed native run"
+    },
+    {
+      "accession": "NC_004718.3",
+      "map_path": "legacy_v2/research/evidence/alignment_preflight/regenerated/maps/NC_004718.3.npz",
+      "map_sha256": "0d8b5a12d7b057a8f0459f9ce23de6cb2a443eb048fbf3127b71e8f39161e0d5",
+      "provenance_receipt": "legacy_v2/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    }
+  ],
+  "configs": 14,
+  "conventions": {
+    "conditional": "selected_surviving/content_surviving; empty denominators NaN",
+    "coordinates": "0-based half-open; insertion start=end at right reference flank",
+    "denominator": "whole reference seeds entirely within eligible support; bins by seed start",
+    "frequencies": "f_R all overlapping forward substrings; f_I selected index occurrences",
+    "gap32": "union internal gap [a-32,b+32), clipped to aligned support; every seed base eligible",
+    "limitations": "alignment-derived correspondence; no independent homology truth, clinical inference, or fragment placement",
+    "survival": "every base maps consecutively and forward strings agree"
+  },
+  "elapsed_seconds": 93.59377595910337,
+  "natural_targets": 17,
+  "output_hashes": {
+    "coverage.csv": "04fd43101f7e02994753c775ec3412f2c9712fd6da16a3e5b1daf17e2976b9b8",
+    "map_bins.csv": "c35fbf8053acfea75c8e325d2b521e0f249f6729d29bd97b7aae175b9165f720",
+    "map_seed_status.csv.gz": "adbbd56afe54fcec9bbbf7d00d1baa89e82574f5ed1e0b2a48f65174e4032c58",
+    "mutation_tracks.csv": "8e2dd9e916c1fce0f3bc0ad8e9bc6e4a5ce1a66a189a16fa27a243e1d0557b50",
+    "paired_map.pdf": "500d3b13bf92805617dc168c17e316c6521e2f80b216ffcd33b70ee375fc0dc4",
+    "paired_map.png": "70c16658a8d836ca517c683ca32207e4b3ed8cd3b2c62fc0a1fa2a14b68f188c",
+    "retention.csv": "0ce24e72fe6f9280ee18a30f70835d9329233dcc45720877b687dc68d1822d11",
+    "survival_lengths.csv": "5ac0efdc16a7e194ddcaa3296900f0f49116c0a4f16b5f42d6af9544a8e0d54a"
+  },
+  "primary_view": "aligned_support",
+  "protocol_sha256": "7a8c18b6bfb5efcf3d466fa2917c34f60ca34c5ecad5ae21a4ae41a4f469ab0b",
+  "reference_accession": "NC_045512.2",
+  "source_sha256": "8193a6ada9c442cbd65b3e676823cbac23239ecc2f8603c31eaaf1e44ba8b926",
+  "status": "completed"
+}

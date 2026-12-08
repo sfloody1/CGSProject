@@ -1,0 +1,5 @@
+# Exact Python package versions used for the final group experiment.
+numpy==2.4.4
+scipy==1.17.1
+matplotlib==3.10.8
+

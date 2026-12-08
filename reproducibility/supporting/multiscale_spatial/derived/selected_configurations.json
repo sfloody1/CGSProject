@@ -1,0 +1,71 @@
+[
+  {
+    "budget": "near021",
+    "density": 0.21104905862288065,
+    "id": "near021_bpe",
+    "matched": true,
+    "mean_length": 4.738234828077959,
+    "merges": 950,
+    "method": "bpe",
+    "model_hash": "f7dfc0dcf90f21e56509b38087a745b11850daffffd8aa3e2c3481212c2aae8a",
+    "primary": true,
+    "requested_merges": 1024,
+    "seed_count": 6311,
+    "target": 0.21,
+    "training": "reference_adapted"
+  },
+  {
+    "budget": "near021",
+    "density": 0.1999130522021202,
+    "id": "near021_minimizer_k5",
+    "k": 5,
+    "matched": true,
+    "mean_length": 5,
+    "method": "minimizer",
+    "primary": true,
+    "seed_count": 5978,
+    "target": 0.21,
+    "w": 9
+  },
+  {
+    "budget": "near021",
+    "density": 0.19877604253753803,
+    "id": "near021_minimizer_k21",
+    "k": 21,
+    "matched": true,
+    "mean_length": 21,
+    "method": "minimizer",
+    "primary": true,
+    "seed_count": 5944,
+    "target": 0.21,
+    "w": 9
+  },
+  {
+    "budget": "near021",
+    "density": 0.19977928635922818,
+    "id": "near021_open_syncmer",
+    "k": 21,
+    "matched": true,
+    "mean_length": 21,
+    "method": "syncmer",
+    "primary": true,
+    "s": 17,
+    "seed_count": 5974,
+    "t": 2,
+    "target": 0.21
+  },
+  {
+    "budget": "near021",
+    "density": 0.20492927131057084,
+    "id": "near021_closed_syncmer",
+    "k": 21,
+    "matched": true,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "primary": true,
+    "s": 12,
+    "seed_count": 6128,
+    "t": 0,
+    "target": 0.21
+  }
+]

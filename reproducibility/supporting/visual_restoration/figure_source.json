@@ -1,0 +1,25 @@
+{
+  "input_sha256": "8fe5433d6e4312ada2f066bb257d568dfb04db3618b0dbd11ce9e366c486cbde",
+  "order": [
+    "PQ964503.1",
+    "PP708573.1",
+    "OR363635.1",
+    "BS016086.1",
+    "OR363637.1",
+    "OR363638.1",
+    "BS016095.1",
+    "BS016099.1",
+    "PQ966789.1",
+    "PZ765866.1",
+    "PZ765867.1",
+    "MZ937000.1",
+    "MN996532.2",
+    "MZ081381.1",
+    "MT121216.1",
+    "MG772933.1",
+    "NC_004718.3"
+  ],
+  "all_accessions": 17,
+  "aggregation": "none",
+  "lines": "guides only, not fitted curves"
+}

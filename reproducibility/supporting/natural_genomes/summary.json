@@ -1,0 +1,182 @@
+{
+  "variant_divergence_pct": [
+    0.1477997984548203,
+    0.36930101389914727
+  ],
+  "variant_selected_spread_pp": [
+    0.09941817770998673,
+    0.6009239511856279
+  ],
+  "variants": [
+    {
+      "method": "minimizer_k21",
+      "accessions": 11,
+      "content_min": 95.72201555630707,
+      "content_max": 97.98986486486487,
+      "selected_min": 95.35001690902942,
+      "selected_max": 97.90363482671175
+    },
+    {
+      "method": "open_syncmer",
+      "accessions": 11,
+      "content_min": 95.95094086021506,
+      "content_max": 98.11859566605074,
+      "selected_min": 95.95094086021506,
+      "selected_max": 98.11859566605074
+    },
+    {
+      "method": "closed_syncmer",
+      "accessions": 11,
+      "content_min": 95.79707765555737,
+      "content_max": 97.998687664042,
+      "selected_min": 95.79707765555737,
+      "selected_max": 97.998687664042
+    },
+    {
+      "method": "bpe",
+      "accessions": 11,
+      "content_min": 98.85496183206106,
+      "content_max": 99.50691903928742,
+      "selected_min": 98.23473282442748,
+      "selected_max": 99.20470812788294
+    },
+    {
+      "method": "minimizer_k5",
+      "accessions": 11,
+      "content_min": 98.61883105945763,
+      "content_max": 99.44397641112047,
+      "selected_min": 98.29880410981977,
+      "selected_max": 99.30964808890386
+    }
+  ],
+  "spatial": [
+    {
+      "accession": "PZ765866.1",
+      "method": "minimizer_k21",
+      "bin_start": 22500,
+      "bin_end": 23000,
+      "baseline": 103,
+      "lost": 34,
+      "loss_pct": 33.00970873786408,
+      "genome_loss_pct": 4.4470747379100395,
+      "bins_over_20pct_loss": 4,
+      "evaluated_bins": 60
+    },
+    {
+      "accession": "PZ765866.1",
+      "method": "open_syncmer",
+      "bin_start": 22500,
+      "bin_end": 23000,
+      "baseline": 100,
+      "lost": 35,
+      "loss_pct": 35.0,
+      "genome_loss_pct": 3.914650537634412,
+      "bins_over_20pct_loss": 2,
+      "evaluated_bins": 60
+    },
+    {
+      "accession": "PZ765866.1",
+      "method": "closed_syncmer",
+      "bin_start": 22500,
+      "bin_end": 23000,
+      "baseline": 111,
+      "lost": 34,
+      "loss_pct": 30.63063063063063,
+      "genome_loss_pct": 4.0059103595468715,
+      "bins_over_20pct_loss": 2,
+      "evaluated_bins": 60
+    },
+    {
+      "accession": "PZ765866.1",
+      "method": "bpe",
+      "bin_start": 22500,
+      "bin_end": 23000,
+      "baseline": 102,
+      "lost": 13,
+      "loss_pct": 12.745098039215685,
+      "genome_loss_pct": 1.6857506361323105,
+      "bins_over_20pct_loss": 0,
+      "evaluated_bins": 60
+    },
+    {
+      "accession": "PZ765866.1",
+      "method": "minimizer_k5",
+      "bin_start": 22500,
+      "bin_end": 23000,
+      "baseline": 100,
+      "lost": 16,
+      "loss_pct": 16.0,
+      "genome_loss_pct": 1.6506653191847742,
+      "bins_over_20pct_loss": 0,
+      "evaluated_bins": 60
+    },
+    {
+      "accession": "MN996532.2",
+      "method": "minimizer_k21",
+      "bin_start": 22500,
+      "bin_end": 23000,
+      "baseline": 103,
+      "lost": 95,
+      "loss_pct": 92.23300970873787,
+      "genome_loss_pct": 53.83319292333615,
+      "bins_over_20pct_loss": 58,
+      "evaluated_bins": 60
+    },
+    {
+      "accession": "MN996532.2",
+      "method": "open_syncmer",
+      "bin_start": 22500,
+      "bin_end": 23000,
+      "baseline": 100,
+      "lost": 89,
+      "loss_pct": 89.0,
+      "genome_loss_pct": 51.289782244556115,
+      "bins_over_20pct_loss": 59,
+      "evaluated_bins": 60
+    },
+    {
+      "accession": "MN996532.2",
+      "method": "closed_syncmer",
+      "bin_start": 22500,
+      "bin_end": 23000,
+      "baseline": 111,
+      "lost": 102,
+      "loss_pct": 91.89189189189189,
+      "genome_loss_pct": 51.76701570680628,
+      "bins_over_20pct_loss": 58,
+      "evaluated_bins": 60
+    },
+    {
+      "accession": "MN996532.2",
+      "method": "bpe",
+      "bin_start": 22500,
+      "bin_end": 23000,
+      "baseline": 102,
+      "lost": 61,
+      "loss_pct": 59.80392156862745,
+      "genome_loss_pct": 25.523145212428666,
+      "bins_over_20pct_loss": 38,
+      "evaluated_bins": 60
+    },
+    {
+      "accession": "MN996532.2",
+      "method": "minimizer_k5",
+      "bin_start": 22500,
+      "bin_end": 23000,
+      "baseline": 100,
+      "lost": 52,
+      "loss_pct": 52.0,
+      "genome_loss_pct": 21.668345082242368,
+      "bins_over_20pct_loss": 30,
+      "evaluated_bins": 60
+    }
+  ],
+  "input_sha256": {
+    "outputs/final/natural/retention.csv": "0ce24e72fe6f9280ee18a30f70835d9329233dcc45720877b687dc68d1822d11",
+    "outputs/final/natural/coverage.csv": "04fd43101f7e02994753c775ec3412f2c9712fd6da16a3e5b1daf17e2976b9b8",
+    "outputs/final/natural/map_bins.csv": "c35fbf8053acfea75c8e325d2b521e0f249f6729d29bd97b7aae175b9165f720",
+    "outputs/final/calibration/configs.json": "296b436b7bd8c3cb02fc5063af29d4ec3be6d7fa901e53c53ad186f8a0d63f23"
+  },
+  "source_rows": 238,
+  "status": "saved-data summaries; not new experiments"
+}

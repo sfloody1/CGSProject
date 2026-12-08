@@ -1,0 +1,31 @@
+{
+  "frozen_at_utc": "2026-12-08T04:06:36.594268+00:00",
+  "analysis_type": "new descriptive regional aggregation of frozen saved outcomes; no training or alignment rerun",
+  "eligibility": "aligned_support == 1 (whole seed lies within nonterminal alignment support; internal gaps remain eligible)",
+  "reference_accession": "NC_045512.2",
+  "S_annotation_source": "verification_round/data/source_records/ncbi_exact_versions.gb",
+  "annotation_file_sha256": "925700e4873f6c22cf5d9e8b459a24369e36bf5f43e0547ae2134a15c29bf5eb",
+  "coordinate_system": "0-based half-open",
+  "S_interval": [
+    21562,
+    25384
+  ],
+  "region_assignment": "S iff 21562 <= baseline reference_start < 25384; rest is its exact complement among eligible occurrences",
+  "boundary_spanning_seeds": "Assigned by start, even when full seed crosses S boundary",
+  "status": "N baseline; C whole-span exact content survives; S selected_surviving; content_lost=N-C; content_survives_not_reselected=C-S; selected_survives=S",
+  "rates": "C/N, S/N, S/C; undefined denominators blank; descriptive finite-genome values, no inference",
+  "deletion_overlap_rule": "Separate from region assignment: seed_start < deletion_end and seed_start+seed_length > deletion_start; no selection by observed outcome",
+  "methods": [
+    "near021_bpe",
+    "near021_minimizer_k5",
+    "near021_minimizer_k21",
+    "near021_open_syncmer",
+    "near021_closed_syncmer"
+  ],
+  "accessions": [
+    "PZ765866.1",
+    "MN996532.2"
+  ],
+  "posthoc_focus": "[22500,23000) is a previously selected minimizer-k21 maximum-loss bin; not prespecified and not a causal test",
+  "controls": "S plus rest must exactly reconcile genome N/C/S; saved bins must reconcile occurrence aggregation"
+}

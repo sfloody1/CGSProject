@@ -1,0 +1,67 @@
+{
+  "scope": "Presentation of frozen results only",
+  "input_hashes": {
+    "supporting/natural_genomes/all_accessions_retention.csv": "8fe5433d6e4312ada2f066bb257d568dfb04db3618b0dbd11ce9e366c486cbde",
+    "supporting/parameter_sweep/results/reference_metrics.csv": "4a8a08a83eaa62fc3d7f4b10dd75589a1fabe84a3fd997cba50703319e0ee611",
+    "supporting/parameter_sweep/results/retention.csv": "65fdc0b127279c0f3fa21a290f53e1f84d519332012c50d3f0c367b510936fd8",
+    "supporting/multiscale_spatial/derived/whole_genome_bins.csv": "1ddb38491c657f1c328c7d9a7b50991d92531f3bd7adcbf79117b9f1d3c4dec8",
+    "supporting/multiscale_spatial/derived/mutation_tracks.csv": "d70bba356df23b3be6d587a5eb84da1434cd3392348b738c16c906d53f270061",
+    "supporting/multiscale_spatial/derived/reference_genes.csv": "d73c05790533568f1a879e2560b715785bb0ced1aee2585ba60edc8b8b1112bf",
+    "supporting/multiscale_spatial/derived/individual_spike_status.csv": "3c700f6ae0141b463a5d4e69fd4fd75834f014f442dd53355be326a06e49c2a6",
+    "outputs/final/figures_revision1/source_figure02_recovery_150.csv": "bc52c5cc96b39f525a63ea4b2f403fec16bf21d437084f95d07ff053420de918",
+    "supporting/natural_genomes/robustness_relatives.csv": "5f106d9e9788204573098122238a1bea4757979491d916e93815289f56795332"
+  },
+  "layout": {
+    "coronavirus_conservation": {
+      "size_inches": [
+        6.5,
+        2.25
+      ],
+      "minimum_text_pt": 8.0,
+      "outside_canvas": []
+    },
+    "density_sweep": {
+      "size_inches": [
+        6.5,
+        1.85
+      ],
+      "minimum_text_pt": 8.0,
+      "outside_canvas": []
+    },
+    "spatial_conservation": {
+      "size_inches": [
+        6.5,
+        2.65
+      ],
+      "minimum_text_pt": 8.0,
+      "outside_canvas": []
+    },
+    "fragment_recovery": {
+      "size_inches": [
+        6.5,
+        2.05
+      ],
+      "minimum_text_pt": 8.0,
+      "outside_canvas": []
+    }
+  },
+  "source_sha256": "106c5455a7a791362d1b2b28b10618b64c402536203cd4733894b1275c281572",
+  "natural_aggregation": "Equal-accession mean and min/max range for each of four variant groups; all six relatives individually; all17 accessions included",
+  "outputs": {
+    "spatial_bins_display.csv": "431193374bf9ed5969b7858c85b5e57e574082dcee313735a6295d30c81808c0",
+    "robustness_display.csv": "8755ff81ee445755bbf296c297e1bb005d7a7b305b90ac9104500957ccf1dc1b",
+    "spatial_conservation.pdf": "b2286fa0c29fa584e197a8b665f9fb5835fb6de1a1ab94ddfd6eddeb28199c46",
+    "fragment_recovery.pdf": "a85467bd775871f2b6d1c3b316d1f32275553325cf5cf24110ace293ce4ecb41",
+    "fragment_recovery.png": "5d482c983db826042e3c7433c14311aa53dfd147efdd3a02ebe57c4e8bec68cf",
+    "spatial_conservation.png": "4c6f0a67b6c1b495ee18de23dcb63311800cd9f98068405049bf0f1adde93386",
+    "sweep_display.csv": "5d53f7c0e308e704f56001cde4a1a32aec31207038c291d42dbee1fc25a9f545",
+    "density_sweep.png": "2787b0bdf2ea05affdf49be970ef4aee216bb0c3387031c7e1da2286d7b856e5",
+    "coronavirus_conservation.png": "7cb25ace992484469821decbd53df9e4310013e6b74f71bdb961ece323020a1a",
+    "coronavirus_conservation.pdf": "95d2d7fbd2ebf567cbd8ae6835005c516e0371b24ad09d787e9ce443bb8bfb05",
+    "density_sweep.pdf": "c99510a612153a26582e55d97873a47b92acda083879366c30bac11fe9f8c97d",
+    "coronavirus_robustness.tex": "d071ab8b744abe43fda23908fbfdd6425d3b6019461fb975fda7c53992bbe906",
+    "natural_display.csv": "02b1b2d80699d54249af95918f78cb8556662c48d9c83e21b78de6c0a00ba5bc",
+    "recovery_display.csv": "bc52c5cc96b39f525a63ea4b2f403fec16bf21d437084f95d07ff053420de918",
+    "spatial_seed_display.csv": "25f87b085cc0ff607eb733a744c2669f28cff32aa0ecb0bc15726714d93f392e"
+  }
+}

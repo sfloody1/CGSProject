@@ -1,0 +1,168 @@
+{
+  "completed": true,
+  "context": "wuhan",
+  "jobs": 3,
+  "protocol_sha256": "7a8c18b6bfb5efcf3d466fa2917c34f60ca34c5ecad5ae21a4ae41a4f469ab0b",
+  "runs": [
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-m",
+        "final_study.run",
+        "run",
+        "--protocol",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/final-group-worktree/outputs/final/protocol.json",
+        "--context",
+        "wuhan",
+        "--config",
+        "near021_minimizer_k5",
+        "--output",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/final-group-worktree/outputs/final/recovery/wuhan"
+      ],
+      "config_id": "near021_minimizer_k5",
+      "elapsed_seconds": 27.942349541001022,
+      "exit_code": 0,
+      "started_utc": "2026-12-08T00:26:48.694450+00:00"
+    },
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-m",
+        "final_study.run",
+        "run",
+        "--protocol",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/final-group-worktree/outputs/final/protocol.json",
+        "--context",
+        "wuhan",
+        "--config",
+        "near021_minimizer_k7",
+        "--output",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/final-group-worktree/outputs/final/recovery/wuhan"
+      ],
+      "config_id": "near021_minimizer_k7",
+      "elapsed_seconds": 17.406128917005844,
+      "exit_code": 0,
+      "started_utc": "2026-12-08T00:26:48.694642+00:00"
+    },
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-m",
+        "final_study.run",
+        "run",
+        "--protocol",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/final-group-worktree/outputs/final/protocol.json",
+        "--context",
+        "wuhan",
+        "--config",
+        "near021_minimizer_k9",
+        "--output",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/final-group-worktree/outputs/final/recovery/wuhan"
+      ],
+      "config_id": "near021_minimizer_k9",
+      "elapsed_seconds": 17.07265854103025,
+      "exit_code": 0,
+      "started_utc": "2026-12-08T00:26:48.694693+00:00"
+    },
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-m",
+        "final_study.run",
+        "run",
+        "--protocol",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/final-group-worktree/outputs/final/protocol.json",
+        "--context",
+        "wuhan",
+        "--config",
+        "near021_minimizer_k11",
+        "--output",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/final-group-worktree/outputs/final/recovery/wuhan"
+      ],
+      "config_id": "near021_minimizer_k11",
+      "elapsed_seconds": 18.836536540999077,
+      "exit_code": 0,
+      "started_utc": "2026-12-08T00:27:05.767605+00:00"
+    },
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-m",
+        "final_study.run",
+        "run",
+        "--protocol",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/final-group-worktree/outputs/final/protocol.json",
+        "--context",
+        "wuhan",
+        "--config",
+        "near021_minimizer_k21",
+        "--output",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/final-group-worktree/outputs/final/recovery/wuhan"
+      ],
+      "config_id": "near021_minimizer_k21",
+      "elapsed_seconds": 21.72146808297839,
+      "exit_code": 0,
+      "started_utc": "2026-12-08T00:27:06.100651+00:00"
+    },
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-m",
+        "final_study.run",
+        "run",
+        "--protocol",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/final-group-worktree/outputs/final/protocol.json",
+        "--context",
+        "wuhan",
+        "--config",
+        "near021_open_syncmer",
+        "--output",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/final-group-worktree/outputs/final/recovery/wuhan"
+      ],
+      "config_id": "near021_open_syncmer",
+      "elapsed_seconds": 22.024407167104073,
+      "exit_code": 0,
+      "started_utc": "2026-12-08T00:27:16.636606+00:00"
+    },
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-m",
+        "final_study.run",
+        "run",
+        "--protocol",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/final-group-worktree/outputs/final/protocol.json",
+        "--context",
+        "wuhan",
+        "--config",
+        "near021_closed_syncmer",
+        "--output",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/final-group-worktree/outputs/final/recovery/wuhan"
+      ],
+      "config_id": "near021_closed_syncmer",
+      "elapsed_seconds": 25.4394275409868,
+      "exit_code": 0,
+      "started_utc": "2026-12-08T00:27:24.604155+00:00"
+    },
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-m",
+        "final_study.run",
+        "run",
+        "--protocol",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/final-group-worktree/outputs/final/protocol.json",
+        "--context",
+        "wuhan",
+        "--config",
+        "near021_bpe",
+        "--output",
+        "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/archive/final-group-worktree/outputs/final/recovery/wuhan"
+      ],
+      "config_id": "near021_bpe",
+      "elapsed_seconds": 43.08418408303987,
+      "exit_code": 0,
+      "started_utc": "2026-12-08T00:27:27.822330+00:00"
+    }
+  ]
+}

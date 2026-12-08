@@ -1,0 +1,87 @@
+{
+  "inspected_utc": "2026-12-08T00:45:45.340296+00:00",
+  "scope": "publication assets only; final manuscript pagination/rendering belongs to parent task",
+  "generation_receipt_sha256": "d55d17b8f17ac43c7af8083c3384996dfe0af899778f7875dcc97ce0c0371b65",
+  "source_code_sha256": "3f7e25a9ccd6afb64c8943200557f432ecc80e8ec8db22e109fbc3f9df4fee13",
+  "assets": {
+    "figure01_natural_retention": {
+      "pdf_sha256": "e095d836174a07519db4bdce6d54f1fafb0ef90a28aca04c65640e5e19201a5c",
+      "png_sha256": "02d2e5842648351c2df3ac84343478f3d6dd677a85190f282b71121855061552",
+      "pdf_render_sha256": "e78d7459b47aa012c7bf8611e9a935abcd253d1ea1cf45163fc1d43795dd4135",
+      "pdfinfo": [
+        "Pages:           1",
+        "Page size:       468 x 158.4 pts",
+        "Page rot:        0"
+      ],
+      "visual_result": "PASS: page inspected; labels, legends, axes and colors agree with the saved source and no clipping observed."
+    },
+    "figure02_recovery_workload": {
+      "pdf_sha256": "33e7ee3f5452f44728ff9dc6b92172a7865b7ebfb094146f5b26d028d8195607",
+      "png_sha256": "805bd5161416962c32aa6fb792efc2b920e1723b55c582f00656f1ab71442cd3",
+      "pdf_render_sha256": "6cf67aada7f5c520a3bce3c760f65e69417602d6a07b86b6b975d58b67492a8b",
+      "pdfinfo": [
+        "Pages:           1",
+        "Page size:       468 x 158.4 pts",
+        "Page rot:        0"
+      ],
+      "visual_result": "PASS: page inspected; labels, legends, axes and colors agree with the saved source and no clipping observed."
+    },
+    "figure03_paired_map": {
+      "pdf_sha256": "41e0de982d37fb1fdba46f1dd208368c71621df9e37ce8dc48abb881e05a9917",
+      "png_sha256": "698111588ce8d6b2fb2961799d78fe90b0518c8121397fa3454f57285660483b",
+      "pdf_render_sha256": "05cf0f6511788793e15a046617864f993da7cdbb349c35c12455b87f56716613",
+      "pdfinfo": [
+        "Pages:           1",
+        "Page size:       468 x 169.2 pts",
+        "Page rot:        0"
+      ],
+      "visual_result": "PASS: page inspected; labels, legends, axes and colors agree with the saved source and no clipping observed."
+    },
+    "figureS1_length_mechanism": {
+      "pdf_sha256": "25b8591d5e7c383345c143b7ae5a484997327d3d49e394d57bddd83a75caf946",
+      "png_sha256": "d048a95787c58fb3f8185c1eefdd6c3d621f013dc0d2d2ccfbed767bd6e1f3e3",
+      "pdf_render_sha256": "79507e6f6eb34bcaaabc1a504dea14e85e910767e83804d6f37e202b5ae153a5",
+      "pdfinfo": [
+        "Pages:           1",
+        "Page size:       468 x 338.4 pts",
+        "Page rot:        0"
+      ],
+      "visual_result": "PASS: page inspected; labels, legends, axes and colors agree with the saved source and no clipping observed."
+    },
+    "figureS2_query_length": {
+      "pdf_sha256": "62d3122bb296785d8d7810a0cbee3721d35c47191f1483f26d37e6af66ba7040",
+      "png_sha256": "0bb3f58927517d5e235e61e42e8e3f62e506d2401abcfb770d411f388a20ec54",
+      "pdf_render_sha256": "792c929cbee481804caa2c5e2230fccba9955162e76a67b880246f44c55a7a51",
+      "pdfinfo": [
+        "Pages:           1",
+        "Page size:       468 x 190.8 pts",
+        "Page rot:        0"
+      ],
+      "visual_result": "PASS: page inspected; labels, legends, axes and colors agree with the saved source and no clipping observed."
+    },
+    "figureS3_full_paired_map": {
+      "pdf_sha256": "500d3b13bf92805617dc168c17e316c6521e2f80b216ffcd33b70ee375fc0dc4",
+      "png_sha256": "70c16658a8d836ca517c683ca32207e4b3ed8cd3b2c62fc0a1fa2a14b68f188c",
+      "pdf_render_sha256": "39aafb99dd004177f00c11284c093b43cf06a2b3778488781d7ca4e30b0a8317",
+      "pdfinfo": [
+        "Pages:           1",
+        "Page size:       777.6 x 410.4 pts",
+        "Page rot:        0"
+      ],
+      "visual_result": "PASS: page inspected; labels, legends, axes and colors agree with the saved source and no clipping observed."
+    }
+  },
+  "table": {
+    "source_sha256": "ebff8336280122795602139a34291e643db0a9b9de09fc51d50c212a79c5917b",
+    "probe_pdf_sha256": "0f748264b3930ccf3044e771e8c6b34cc574922ac2426776bb74fb4703138614",
+    "probe_log_sha256": "3e1d224cb88eda84e994595cbb7c827f8b16182d90892ced81edf8259dbca70d",
+    "compiler": "/Library/TeX/texbin/pdflatex",
+    "class": "11pt letter article; 1in margins; lmodern/booktabs/amsmath",
+    "exit_code": 0,
+    "overfull_boxes": 0,
+    "visual_result": "PASS: full table inside text width at normal 11-point size",
+    "preserved_failed_attempt": "table_width_probe/first_attempt_missing_cwd.log (compiler invoked from wrong working directory; corrected invocation succeeded)"
+  },
+  "data_checks": "Upstream identities and frozen scoring inputs verified; 120 length-bin/per-query totals agree; 600 spatial-bin losses agree with saved counts.",
+  "result": "PASS at artifact scope; does not certify a final manuscript or submission."
+}

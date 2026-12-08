@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "cells": 120,
+  "inputs": {
+    "outputs/final/recovery/wuhan/perquery_near021_bpe.csv": "16d7a33ecf022c343fa4133fbc50e17afecc4bca69b21b44630a138bfaa76c83",
+    "outputs/final/recovery/wuhan/perquery_near021_closed_syncmer.csv": "99b4d2595d026b0d833504b9753340a9e6c74bc67630f2950626d90772ee34ae",
+    "outputs/final/recovery/wuhan/perquery_near021_minimizer_k11.csv": "c595ef2935f12f8ff03bf05405c937dff1d48cd4239fa8a5c205c41e44b27ee7",
+    "outputs/final/recovery/wuhan/perquery_near021_minimizer_k21.csv": "373cd63105bb5310cc258d2e3d781ab7f7891bba00a7404f9f7e2b871e1a8fdb",
+    "outputs/final/recovery/wuhan/perquery_near021_minimizer_k5.csv": "b82a5db27fdb551b9f48c86b053c0b40e18701a99c872470fb0b607474e49efc",
+    "outputs/final/recovery/wuhan/perquery_near021_minimizer_k7.csv": "ddbb47edf5a797d04c202bdf22876ae7ef279bebd6a847a25877386a2dc2edd5",
+    "outputs/final/recovery/wuhan/perquery_near021_minimizer_k9.csv": "98fe662a0280161939fbad07ed518fc6f3bf7a4ab3dec0f166c0d5068ee4964f",
+    "outputs/final/recovery/wuhan/perquery_near021_open_syncmer.csv": "5dc944a3153f0bcee3ba9b5cbb450fb0f4eeb7e4f920082eaaf3fc08096d1384"
+  },
+  "output_sha256": "51220598f213f676eb53d5a3c264801e5c63463b6ae3734ad6b7151992c17ee8",
+  "note": "Descriptive supplementary endpoints from frozen per-query rows; pooled seed rates are not independent-seed inference."
+}

@@ -1,0 +1,38 @@
+{
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 771934,
+  "cell_count": 120,
+  "code_sha256": "437baea441bd0370862d05a96fa8473717127ef8005711b1fe1bdb0c0c57217b",
+  "contexts": [
+    "wuhan"
+  ],
+  "input_sha256": {
+    "outputs/final/recovery/wuhan/perquery_near021_bpe.csv": "16d7a33ecf022c343fa4133fbc50e17afecc4bca69b21b44630a138bfaa76c83",
+    "outputs/final/recovery/wuhan/perquery_near021_closed_syncmer.csv": "99b4d2595d026b0d833504b9753340a9e6c74bc67630f2950626d90772ee34ae",
+    "outputs/final/recovery/wuhan/perquery_near021_minimizer_k11.csv": "c595ef2935f12f8ff03bf05405c937dff1d48cd4239fa8a5c205c41e44b27ee7",
+    "outputs/final/recovery/wuhan/perquery_near021_minimizer_k21.csv": "373cd63105bb5310cc258d2e3d781ab7f7891bba00a7404f9f7e2b871e1a8fdb",
+    "outputs/final/recovery/wuhan/perquery_near021_minimizer_k5.csv": "b82a5db27fdb551b9f48c86b053c0b40e18701a99c872470fb0b607474e49efc",
+    "outputs/final/recovery/wuhan/perquery_near021_minimizer_k7.csv": "ddbb47edf5a797d04c202bdf22876ae7ef279bebd6a847a25877386a2dc2edd5",
+    "outputs/final/recovery/wuhan/perquery_near021_minimizer_k9.csv": "98fe662a0280161939fbad07ed518fc6f3bf7a4ab3dec0f166c0d5068ee4964f",
+    "outputs/final/recovery/wuhan/perquery_near021_open_syncmer.csv": "5dc944a3153f0bcee3ba9b5cbb450fb0f4eeb7e4f920082eaaf3fc08096d1384"
+  },
+  "output_sha256": {
+    "aggregate.csv": "5b81391838df14cec461e24b069ae9c02ad35e824d6d1c2826b45e17afb55f6f",
+    "paired.csv": "789c42b452407d988a7e31150d9c78eb6c033d56945cffaf9be4905ed187050a",
+    "statistical_validation.md": "9dacf38f74db0251a002f1e2bfac2c3060574a4d75b7a8ed11ee2374aab01443"
+  },
+  "paired_comparison_count": 105,
+  "plan_sha256": "827d6e0277dc76b3122e90eae88f736b9915ec79116ea65e2a81a61d2ec8b452",
+  "query_config_rows": 120000,
+  "skipped_nonquery_csv": [
+    "outputs/final/recovery/wuhan/lengths_near021_bpe.csv",
+    "outputs/final/recovery/wuhan/lengths_near021_closed_syncmer.csv",
+    "outputs/final/recovery/wuhan/lengths_near021_minimizer_k11.csv",
+    "outputs/final/recovery/wuhan/lengths_near021_minimizer_k21.csv",
+    "outputs/final/recovery/wuhan/lengths_near021_minimizer_k5.csv",
+    "outputs/final/recovery/wuhan/lengths_near021_minimizer_k7.csv",
+    "outputs/final/recovery/wuhan/lengths_near021_minimizer_k9.csv",
+    "outputs/final/recovery/wuhan/lengths_near021_open_syncmer.csv"
+  ],
+  "status": "ANALYZED"
+}

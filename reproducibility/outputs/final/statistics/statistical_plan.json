@@ -1,0 +1,28 @@
+{
+  "ars_guide": "experiment-agent/references/statistical_interpretation_guide.md, inspected; scientific interpretation takes precedence over generic effect-size/significance templates",
+  "bootstrap_coupling": "one multinomial family-weight matrix per context reused across every cell; stable SHA256 context-derived seed; no cross-reference pairing",
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 771934,
+  "cell": [
+    "context",
+    "budget",
+    "config_id",
+    "method",
+    "training_regime",
+    "query_length",
+    "p"
+  ],
+  "multiplicity": "no formal hypothesis tests or significance/superiority/equivalence decisions; reported intervals are per-estimand and are not simultaneous across the full experiment grid",
+  "no_equivalence": "near-equal observed recovery is not evidence of equivalence or noninferiority",
+  "paired_interval": "Conservative exact bound on p10-p01: [L10-U01,U10-L01]. Each discordant marginal uses a two-sided 97.5% Clopper-Pearson interval (each tail 0.0125); Bonferroni gives at least 95% simultaneous coverage for the two discordant marginals within a comparison. Handles zero discordances without zero-width intervals.",
+  "recovery_denominator": "all eligible families, including no-seed, no-hit, ties and incorrect recovery",
+  "recovery_difference": "Reference-adapted BPE minus every prespecified fixed-length control; no equivalence or superiority claim from descriptive estimates",
+  "recovery_individual": "Wilson two-sided 95% interval, one binary outcome per family per cell",
+  "scope": "conditional simulation sampling uncertainty; two reference contexts do not constitute biological-population replication",
+  "status": "prospectively specified before final outcome analysis",
+  "undefined_ratio": "ratio undefined if control mean zero; bootstrap ratio CI undefined if any denominator draw is zero, with valid-draw count reported; no removal of draws",
+  "unit": "entire independently sampled query family, conditional on the reference and sampling region",
+  "validation": "reject duplicate family/cell rows, unequal family sets, invalid category partitions, missing metrics and impossible workload counts",
+  "workload_point": "unconditional arithmetic mean, median and linear-interpolated 95th percentile",
+  "workload_uncertainty": "family bootstrap percentile 95% intervals for means, paired mean differences, and ratios of means; no tail-quantile interval claimed"
+}

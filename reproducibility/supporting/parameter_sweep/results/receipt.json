@@ -1,0 +1,32 @@
+{
+  "argv": [
+    "supporting/parameter_sweep/run_sweep.py",
+    "run"
+  ],
+  "completed_utc": "2026-12-08T04:11:36.653443+00:00",
+  "configurations": 59,
+  "cwd": "/Users/kurtisyoon/Desktop/Desktop - \u110b\u1172\u11ab\u110c\u116e\u1109\u1165\u11a8\u110b\u1174 MacBook\u00a0Air/CG/Project/CGSProject/FINAL_DRAFT",
+  "elapsed_seconds": 365.81062704103533,
+  "evidence_scope": "New parameter-grid selections and full-span natural survival from fixed model/maps; no training replication",
+  "implementation_sha256": "b19e53c49cc1a3bbd64ff712c7a8752339fc103516dad01a1f3c6bc964d38544",
+  "interpreter": "/private/tmp/cgs-independent-reproduction/.venv/bin/python",
+  "limitations": "Alignment-conditioned conservation, no independent homology truth; cohort descriptive; same implementation as final study",
+  "native_certification": "NOT_RUN; bounded local route",
+  "numpy": "2.4.4",
+  "output_hashes": {
+    "query_seeds.csv.gz": "1cfd2fdfcbedf9332101af23666e4262ba423bd8f1833663b945875b20d52e6f",
+    "reference_metrics.csv": "4a8a08a83eaa62fc3d7f4b10dd75589a1fabe84a3fd997cba50703319e0ee611",
+    "reference_seeds.csv.gz": "711ca938c8cc1f25840bf6b5eb5be37e5d479e214873db1a376a9b9a30125d97",
+    "retention.csv": "65fdc0b127279c0f3fa21a290f53e1f84d519332012c50d3f0c367b510936fd8",
+    "seed_status.csv.gz": "9bb4c1295c1870823d41c2fe018f290307e19296ee6ef2a246f438d6529511f6"
+  },
+  "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+  "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+  "query_occurrences": 6573562,
+  "reference_occurrences": 387934,
+  "retention_rows": 3009,
+  "started_from_manifest_sha256": "cacafa42db9064bd4f71f58de08af7e046330ff117aea6ac1f2fb89ef84e75cc",
+  "status": "COMPLETE",
+  "status_records": 6594878,
+  "targets": 17
+}

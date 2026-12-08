@@ -1,0 +1,121 @@
+{
+  "configurations": 14,
+  "context": "wuhan",
+  "conventions": {
+    "empty": "Blank CSV values mean undefined, not zero",
+    "frequency_scope": "Full index only; f_R all overlapping forward-reference substrings, f_I selected-index occurrences",
+    "gaps": "Consecutive selected starts within a callable ACGT run; population CV, no cross-ambiguity gaps",
+    "quantiles": "NumPy linear quantiles of occurrence-weighted lengths",
+    "storage": "Same validated compact index serialization; BPE model JSON bytes reported separately",
+    "training_region": "Complete reference-adapted training; no held-out vocabulary claim"
+  },
+  "elapsed_seconds": 5.008268916979432,
+  "indexes": [
+    {
+      "config_id": "near021_minimizer_k5",
+      "index_build_or_load_seconds": 0.010743249906226993,
+      "index_bytes": 30082,
+      "index_path": "outputs/final/indexes/wuhan/d0392a3350d47d7b12cb91751dc65ae79c590984c9db27623aef2e71814f04f5.idx",
+      "index_sha256": "316119151cae6730614fb5e3839b37bd45214a1db078efd38396d0005a30aaca"
+    },
+    {
+      "config_id": "near021_minimizer_k7",
+      "index_build_or_load_seconds": 0.04535616608336568,
+      "index_bytes": 71040,
+      "index_path": "outputs/final/indexes/wuhan/d4f7948aeb4380e6af92b1c0fdda9b0b165ca1794d4f28f42529fe6bd1eba2d0.idx",
+      "index_sha256": "13e0e09be7fbaf93b53228010b15988fd101da0c1f117a7b4450f67c261b3b5b"
+    },
+    {
+      "config_id": "near021_minimizer_k9",
+      "index_build_or_load_seconds": 0.08138966606929898,
+      "index_bytes": 123222,
+      "index_path": "outputs/final/indexes/wuhan/f0f907866c17f8f57e5315faef5c58930423a141b8c37aa82cbc8bb5cdc8f30d.idx",
+      "index_sha256": "18654cccd60068a3a7c98995ce29b291c9318eea302709aea2a9144830ee31a3"
+    },
+    {
+      "config_id": "near021_minimizer_k11",
+      "index_build_or_load_seconds": 0.08522704103961587,
+      "index_bytes": 139280,
+      "index_path": "outputs/final/indexes/wuhan/02ace113bde05f8de4a6ad61d8a191b28375414f74af7a2cb71b8d71f1492649.idx",
+      "index_sha256": "2985b9cff5bd9201d17744ca40dc959d4c57dbfe79692cc56e6fa812a3951e00"
+    },
+    {
+      "config_id": "near021_minimizer_k21",
+      "index_build_or_load_seconds": 0.0873802499845624,
+      "index_bytes": 196083,
+      "index_path": "outputs/final/indexes/wuhan/0fb77f0a1a35b37a731586f17dc2e9ea6c522dbbdd88cadcd6555e5dda688c0f.idx",
+      "index_sha256": "7abf2b1f1974b9725a5848a155dfc011bc7b17663316348844656e22d95fa64f"
+    },
+    {
+      "config_id": "near021_open_syncmer",
+      "index_build_or_load_seconds": 0.08669045893475413,
+      "index_bytes": 197189,
+      "index_path": "outputs/final/indexes/wuhan/6a630c229f1dd0fc00cfffce24d99a2128a0fb5fbf9e199d27f2d33786898d16.idx",
+      "index_sha256": "bf475eeb9e11b69a0b6e14cab53178b3c1a788efc1aa71561f53d34c723b2556"
+    },
+    {
+      "config_id": "near021_closed_syncmer",
+      "index_build_or_load_seconds": 0.08740479196421802,
+      "index_bytes": 201923,
+      "index_path": "outputs/final/indexes/wuhan/a05ba226167a4fbd0c09607dcabfc5b9b4b8fdd2942f4058c87f6fd4c603a642.idx",
+      "index_sha256": "671284f46b2ea3973e9510190c0463e1451393dd2f563b92643736c015f516a3"
+    },
+    {
+      "config_id": "near021_bpe",
+      "index_build_or_load_seconds": 0.032456250046379864,
+      "index_bytes": 38643,
+      "index_path": "outputs/final/indexes/wuhan/64cd3105ddae7b513afc69b5134ca7fc106af33ed657ee457ec78234060d5cc1.idx",
+      "index_sha256": "feb8cc2a2df7fb9522cc1dd987b390ba324f201fa1cc2967f5d2d99eb8340c36"
+    },
+    {
+      "config_id": "near018_minimizer_k21",
+      "index_build_or_load_seconds": 0.09024529193993658,
+      "index_bytes": 178061,
+      "index_path": "outputs/final/indexes/wuhan/5a57406a5d5c47bf1962230b0f425667b093c204d56b9ae06f1f68ce9471b939.idx",
+      "index_sha256": "63dfe71997a0ac62ec09581f62397036271bc5fc8f8c5e83eacf923648a83918"
+    },
+    {
+      "config_id": "near018_open_syncmer",
+      "index_build_or_load_seconds": 0.09508437500335276,
+      "index_bytes": 164057,
+      "index_path": "outputs/final/indexes/wuhan/2feff22baf60f7a1bda2bad7ed07b2800c4293e280f9b01cfa944e23f57907ee.idx",
+      "index_sha256": "a56bb759701e7c802b46205b6268824c4a54682ca3102406acfb4a9261d8bc5c"
+    },
+    {
+      "config_id": "near018_closed_syncmer",
+      "index_build_or_load_seconds": 0.13345587509684265,
+      "index_bytes": 176546,
+      "index_path": "outputs/final/indexes/wuhan/3fe6b431b1fe14297c61d890c856209e7001dc1095353dab3dc4baaed814db11.idx",
+      "index_sha256": "ad494456b113593ddcc7b087d52c5630173b5946d89c60f5c117da736e1d4c37"
+    },
+    {
+      "config_id": "near010_minimizer_k21",
+      "index_build_or_load_seconds": 0.09783129103016108,
+      "index_bytes": 98882,
+      "index_path": "outputs/final/indexes/wuhan/b4611d5623496206858f40929f5edc5a270aa49938acb5030b789e9878f882b4.idx",
+      "index_sha256": "34e5fe28488c1e310b354ea68632678c1f4721ca131069e9bfc7c3a0d9cbbe75"
+    },
+    {
+      "config_id": "near010_open_syncmer",
+      "index_build_or_load_seconds": 0.07103179104160517,
+      "index_bytes": 98750,
+      "index_path": "outputs/final/indexes/wuhan/b4259683b9b2c601962ecd9ce9babddd626375153bf44d60f8d64de9eed7edda.idx",
+      "index_sha256": "4acd2d877aa186a0ee683a3695deef279c3498e84fc555a8919b304f445ef570"
+    },
+    {
+      "config_id": "near010_closed_syncmer",
+      "index_build_or_load_seconds": 0.11095470795407891,
+      "index_bytes": 110513,
+      "index_path": "outputs/final/indexes/wuhan/7ca5e277da1ff12c84c2cd7a49345841a9f3921c52e9a436eabc3881c38bd0f0.idx",
+      "index_sha256": "b9b47b36b593a6b7a4269cf8538123bb4adba44300d9af668f543e32759d76ba"
+    }
+  ],
+  "output_hashes": {
+    "frequency_histogram.csv": "5021ed71551e25a328138055154a2502753b436c6ffb62707fc88bcc3fe76c67",
+    "representation.csv": "03bd5e1ba7a579cff940b659547ffbfd25327d1b78f2dfb3814e9560f104c8fd",
+    "seed_length_histogram.csv": "bf970801a8aa01c43d201a83f7768421b0622044fec346878509774be3817265"
+  },
+  "protocol_sha256": "7a8c18b6bfb5efcf3d466fa2917c34f60ca34c5ecad5ae21a4ae41a4f469ab0b",
+  "rows": 56,
+  "status": "completed"
+}

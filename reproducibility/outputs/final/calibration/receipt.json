@@ -1,0 +1,56 @@
+{
+  "budgets": [
+    {
+      "accepted": true,
+      "budget": "near021",
+      "density_objective": 0.21104905862288065,
+      "initial_independent_nearest_ratio": 1.1118178774690324,
+      "max_density": 0.21104905862288065,
+      "max_min_ratio": 1.0617429340511442,
+      "min_density": 0.19877604253753803,
+      "target": 0.21
+    },
+    {
+      "accepted": true,
+      "budget": "near018",
+      "density_objective": 0.18,
+      "initial_independent_nearest_ratio": 1.0859154929577464,
+      "max_density": 0.18048356352205464,
+      "max_min_ratio": 1.0859154929577464,
+      "min_density": 0.16620405979333178,
+      "target": 0.18
+    },
+    {
+      "accepted": false,
+      "budget": "near010",
+      "density_objective": 0.1,
+      "initial_independent_nearest_ratio": 1.122701437646272,
+      "max_density": 0.11229642510784871,
+      "max_min_ratio": 1.122701437646272,
+      "min_density": 0.1000234090225061,
+      "target": 0.1
+    }
+  ],
+  "calibration_region": [
+    0,
+    29903
+  ],
+  "elapsed_seconds": 13.674049665918574,
+  "evaluation_region": [
+    0,
+    29903
+  ],
+  "full_reference_sha256": "7d5621cd3b3e498d0c27fcca9d3d3c5168c7f3d3f9776f3005c7011bd90068ca",
+  "learned_merges": 950,
+  "merge_hash": "f7dfc0dcf90f21e56509b38087a745b11850daffffd8aa3e2c3481212c2aae8a",
+  "orientation": "forward",
+  "outcomes_used": false,
+  "reference": "outputs/final/data/reference.fasta",
+  "tolerance": "each within10%nominaltarget and max/min<=1.10; failed groups reported unmatched",
+  "training": "complete indexed reference",
+  "training_region": [
+    0,
+    29903
+  ],
+  "used_merges": 950
+}

@@ -1,0 +1,23 @@
+{
+  "figure01_natural_retention": {
+    "font_sizes_pt": [
+      11.0
+    ],
+    "outside_canvas": [],
+    "text_count": 26
+  },
+  "figure02_recovery_workload": {
+    "font_sizes_pt": [
+      11.0
+    ],
+    "outside_canvas": [],
+    "text_count": 36
+  },
+  "figure03_paired_map": {
+    "font_sizes_pt": [
+      11.0
+    ],
+    "outside_canvas": [],
+    "text_count": 21
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "renamed_from": "legacy_v2",
+  "renamed_to": "seed_algorithms",
+  "preserved_algorithm_and_helper_files": 95,
+  "source_changes": {
+    "final_study/methods.py": {
+      "before": "8af25ae872f38c5ece2914abcfede1154b9dba2735c6a4e6a4275195522403b9",
+      "after": "1fe6262ed3404d94f00732298220dc92e1a0876196468bc735dcfe2d71ad27f1",
+      "diff": "--- \n+++ \n@@ -1,11 +1,11 @@\n \"\"\"Adapters preserving the group's forward selection and ranked BPE semantics.\n \n-AI-assisted extension. Historical implementations remain unmodified in legacy_v2.\n+AI-assisted extension. Historical implementations remain unmodified in seed_algorithms.\n \"\"\"\n from pathlib import Path\n import sys\n import numpy as np\n-sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'legacy_v2'))\n+sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'seed_algorithms'))\n import bpe\n from minimizer import minimizers\n from syncmer import syncmers\n"
+    },
+    "final_study/freeze.py": {
+      "before": "b518c054c41eac434a9c238a3c30203b8dd55df4f8eaed03451516c8838f8f75",
+      "after": "255e87c4c8788154c4a30cf9c441017fa24c030eb8434edb33bea71c82c2ed7d",
+      "diff": "--- \n+++ \n@@ -29,7 +29,7 @@\n       n_families=1000,seed=9412073101,max_source_length=250,query_lengths=[50,150,250],primary_query_length=150,\n       substitution_rates=[0,.005,.04,.10,.20],families_path=family_path,expected_per_config_rows=15000)}\n  paths=[p for p in (ROOT/'final_study').glob('*.py') if not p.name.startswith('test')]\n- paths += [ROOT/'legacy_v2'/n for n in ['minimizer.py','syncmer.py','bpe.py','experiment_core.py','study.py']]\n+ paths += [ROOT/'seed_algorithms'/n for n in ['minimizer.py','syncmer.py','bpe.py','experiment_core.py','study.py']]\n  for d in ['outputs/final/calibration','outputs/final/data','outputs/final/query_families','outputs/final/alignment','maps']:\n   paths += [p for p in (ROOT/d).rglob('*') if p.is_file()]\n  paths += [ROOT/'covid_genomes/ncbi_dataset/data/genomic.fna',ROOT/'divergence.tsv',ROOT/'research/final/protocol.md',ROOT/'outputs/final/statistics/statistical_plan.json']\n"
+    },
+    "final_study/natural.py": {
+      "before": "8193a6ada9c442cbd65b3e676823cbac23239ecc2f8603c31eaaf1e44ba8b926",
+      "after": "41c22ec9dbbfc6b615fa4b0039725ac6d04fb73b55fea46caf353e3f031ae1e8",
+      "diff": "--- \n+++ \n@@ -256,7 +256,7 @@\n         receipt_path = recent / \"receipt.json\"\n         status = \"artifact validation PASS; completed native run\"\n     else:\n-        old = ROOT / \"legacy_v2/research/evidence/alignment_preflight\"\n+        old = ROOT / \"seed_algorithms/research/evidence/alignment_preflight\"\n         manifest = json.loads((old / \"manifest.json\").read_text())\n         validation = json.loads((old / \"alignment_validation.json\").read_text())\n         if not validation[\"all_structural_checks_pass\"] or not validation[\"all_maps_identical_to_historical\"]:\n"
+    },
+    "final_study/run.py": {
+      "before": "ce2f06e7f3ad1af8df039a66286e786b5f1912d54eb9b23d103284d2949cb439",
+      "after": "879ba76a8779bcda032cd60c55cc1f52931097a93c8aa9db4069a4d38c49c723",
+      "diff": "--- \n+++ \n@@ -23,7 +23,7 @@\n  # Bind cache to the actual selector implementation and merge model, not just\n  # a method label. Old pilot caches remain historical and are not reused after\n  # substantive selector changes.\n- selector_files=[ROOT/'final_study/methods.py']+[ROOT/'legacy_v2'/name for name in ['minimizer.py','syncmer.py','bpe.py']]\n+ selector_files=[ROOT/'final_study/methods.py']+[ROOT/'seed_algorithms'/name for name in ['minimizer.py','syncmer.py','bpe.py']]\n  model=get_model(cal,cfg)\n  identity=dict(config=cfg,reference=hashlib.sha256(ref.encode()).hexdigest(),\n                selector_hashes={p.name:digest(p) for p in selector_files},model=model)\n"
+    },
+    "final_study/batch.py": {
+      "before": "c0888ec26c836aa63019caecee32e37e8564dfc6972061723c04b65b12ef2c19",
+      "after": "1700c6e02d3ef51e4301099562713162e7dcc580ba0ae5ad895bba0a3a6d7474",
+      "diff": "--- \n+++ \n@@ -5,7 +5,7 @@\n \n def main():\n  p=argparse.ArgumentParser();p.add_argument('--context',required=True);p.add_argument('--jobs',type=int,default=1);p.add_argument('--output',required=True);a=p.parse_args()\n- protocol=ROOT/'outputs/final/protocol.json';cfgs=read(protocol)['contexts'][a.context]['config_ids']\n+ protocol=ROOT/'config/reproduction_protocol.json';cfgs=read(protocol)['contexts'][a.context]['config_ids']\n  out=ROOT/a.output;out.mkdir(parents=True,exist_ok=True);logs=out/'logs';logs.mkdir(exist_ok=True)\n  def worker(cfg):\n   cmd=[sys.executable,'-m','final_study.run','run','--protocol',str(protocol),'--context',a.context,'--config',cfg,'--output',str(out)]\n"
+    },
+    "final_study/package.py": {
+      "before": "4756faeab213ace75dc5aed57782ca2195b8df319004087acbe5b4a15c208020",
+      "after": "dfce62d9b459584c65eb5679508cfe17b3b028ff083d39712522ad9cb57fbfc4",
+      "diff": "--- \n+++ \n@@ -26,7 +26,7 @@\n  with zipfile.ZipFile(dest) as z:\n   assert z.testzip() is None\n   for rel,meta in files.items():assert hashlib.sha256(z.read(rel)).hexdigest()==meta['sha256'],rel\n-  protocol=json.loads(z.read('outputs/final/protocol.json'))\n+  protocol=json.loads(z.read('config/reproduction_protocol.json'))\n   for rel,h in protocol['input_hashes'].items():assert hashlib.sha256(z.read(rel)).hexdigest()==h,rel\n   for required in ['README.md','requirements-final.txt','manuscript/final_paper.tex','manuscript/final_paper.pdf','manuscript/references.bib','final_study/run.py','final_study/offsets.py','final_study/figures.py','research/final/ai_usage.md']:\n    assert required in z.namelist(),required\n"
+    }
+  },
+  "original_protocol_unchanged_sha256": "7a8c18b6bfb5efcf3d466fa2917c34f60ca34c5ecad5ae21a4ae41a4f469ab0b",
+  "reproduction_manifest": "config/reproduction_protocol.json",
+  "parameters_and_outcomes_changed": false,
+  "note": "Historical receipts retain original names. Original source copies retained locally.",
+  "validation": {
+    "current_framework_tests": 81,
+    "algorithm_regression_tests": 100,
+    "all_passed": true,
+    "new_experiments": false
+  }
+}

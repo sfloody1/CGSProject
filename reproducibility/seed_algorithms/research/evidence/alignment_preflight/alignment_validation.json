@@ -1,0 +1,9 @@
+{
+  "genomes": 13,
+  "all_structural_checks_pass": true,
+  "all_maps_identical_to_historical": true,
+  "all_divergence_rows_identical": true,
+  "internal_gap_blocks": 91,
+  "distant_gap_examples": 52,
+  "validation_script_sha256": "1396a158366b6179f87b3710d01469231899a1cf256fe078f07bcd7288ea67bc"
+}

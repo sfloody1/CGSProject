@@ -1,0 +1,31 @@
+{
+  "config": {
+    "budget": "near021",
+    "density": 0.21104905862288065,
+    "id": "near021_bpe",
+    "matched": true,
+    "mean_length": 4.738234828077959,
+    "merges": 950,
+    "method": "bpe",
+    "model_hash": "f7dfc0dcf90f21e56509b38087a745b11850daffffd8aa3e2c3481212c2aae8a",
+    "primary": true,
+    "requested_merges": 1024,
+    "seed_count": 6311,
+    "target": 0.21,
+    "training": "reference_adapted"
+  },
+  "context": "wuhan",
+  "elapsed_seconds": 42.79706783394795,
+  "expected_families": 1000,
+  "expected_rows": 15000,
+  "index_build_or_load_seconds": 0.05131479201372713,
+  "index_bytes": 38643,
+  "index_path": "outputs/final/indexes/wuhan/64cd3105ddae7b513afc69b5134ca7fc106af33ed657ee457ec78234060d5cc1.idx",
+  "index_sha256": "feb8cc2a2df7fb9522cc1dd987b390ba324f201fa1cc2967f5d2d99eb8340c36",
+  "output_sha256": "16d7a33ecf022c343fa4133fbc50e17afecc4bca69b21b44630a138bfaa76c83",
+  "peak_rss_bytes": 67403776,
+  "protocol_sha256": "7a8c18b6bfb5efcf3d466fa2917c34f60ca34c5ecad5ae21a4ae41a4f469ab0b",
+  "query_families": 1000,
+  "rows": 15000,
+  "status": "completed"
+}

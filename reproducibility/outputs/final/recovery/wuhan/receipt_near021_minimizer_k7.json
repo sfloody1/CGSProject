@@ -1,0 +1,29 @@
+{
+  "config": {
+    "budget": "near021",
+    "density": 0.20890880513660837,
+    "id": "near021_minimizer_k7",
+    "k": 7,
+    "matched": true,
+    "mean_length": 7,
+    "method": "minimizer",
+    "primary": true,
+    "seed_count": 6247,
+    "target": 0.21,
+    "w": 9
+  },
+  "context": "wuhan",
+  "elapsed_seconds": 17.041173749952577,
+  "expected_families": 1000,
+  "expected_rows": 15000,
+  "index_build_or_load_seconds": 0.0743321250192821,
+  "index_bytes": 71040,
+  "index_path": "outputs/final/indexes/wuhan/d4f7948aeb4380e6af92b1c0fdda9b0b165ca1794d4f28f42529fe6bd1eba2d0.idx",
+  "index_sha256": "13e0e09be7fbaf93b53228010b15988fd101da0c1f117a7b4450f67c261b3b5b",
+  "output_sha256": "ddbb47edf5a797d04c202bdf22876ae7ef279bebd6a847a25877386a2dc2edd5",
+  "peak_rss_bytes": 66027520,
+  "protocol_sha256": "7a8c18b6bfb5efcf3d466fa2917c34f60ca34c5ecad5ae21a4ae41a4f469ab0b",
+  "query_families": 1000,
+  "rows": 15000,
+  "status": "completed"
+}

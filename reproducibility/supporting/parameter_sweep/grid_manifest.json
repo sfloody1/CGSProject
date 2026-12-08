@@ -1,0 +1,863 @@
+{
+  "accessions": [
+    "PQ964503.1",
+    "PP708573.1",
+    "OR363635.1",
+    "BS016086.1",
+    "OR363637.1",
+    "OR363638.1",
+    "BS016095.1",
+    "BS016099.1",
+    "PQ966789.1",
+    "PZ765866.1",
+    "PZ765867.1",
+    "MZ937000.1",
+    "MN996532.2",
+    "MZ081381.1",
+    "MT121216.1",
+    "MG772933.1",
+    "NC_004718.3"
+  ],
+  "authority": "User explicitly authorized complete original grid with corrected methods; no new training/alignment",
+  "bpe_model": "outputs/final/calibration/bpe_merges.json",
+  "cohort_fasta": "covid_genomes/ncbi_dataset/data/genomic.fna",
+  "configs": [
+    {
+      "family": "minimizer_k21",
+      "historical_method": "Minimizers",
+      "id": "min21_w2",
+      "k": 21,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 2,
+      "w": 2
+    },
+    {
+      "family": "minimizer_k21",
+      "historical_method": "Minimizers",
+      "id": "min21_w3",
+      "k": 21,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 3,
+      "w": 3
+    },
+    {
+      "family": "minimizer_k21",
+      "historical_method": "Minimizers",
+      "id": "min21_w4",
+      "k": 21,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 4,
+      "w": 4
+    },
+    {
+      "family": "minimizer_k21",
+      "historical_method": "Minimizers",
+      "id": "min21_w5",
+      "k": 21,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 5,
+      "w": 5
+    },
+    {
+      "family": "minimizer_k21",
+      "historical_method": "Minimizers",
+      "id": "min21_w6",
+      "k": 21,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 6,
+      "w": 6
+    },
+    {
+      "family": "minimizer_k21",
+      "historical_method": "Minimizers",
+      "id": "min21_w8",
+      "k": 21,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 8,
+      "w": 8
+    },
+    {
+      "family": "minimizer_k21",
+      "historical_method": "Minimizers",
+      "id": "min21_w10",
+      "k": 21,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 10,
+      "w": 10
+    },
+    {
+      "family": "minimizer_k21",
+      "historical_method": "Minimizers",
+      "id": "min21_w12",
+      "k": 21,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 12,
+      "w": 12
+    },
+    {
+      "family": "minimizer_k21",
+      "historical_method": "Minimizers",
+      "id": "min21_w15",
+      "k": 21,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 15,
+      "w": 15
+    },
+    {
+      "family": "minimizer_k21",
+      "historical_method": "Minimizers",
+      "id": "min21_w19",
+      "k": 21,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 19,
+      "w": 19
+    },
+    {
+      "family": "minimizer_k21",
+      "historical_method": "Minimizers",
+      "id": "min21_w25",
+      "k": 21,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 25,
+      "w": 25
+    },
+    {
+      "family": "closed_syncmer",
+      "historical_method": "Closed syncmers",
+      "id": "closed21_s2",
+      "k": 21,
+      "method": "closed_syncmer",
+      "parameter": "s",
+      "s": 2,
+      "value": 2
+    },
+    {
+      "family": "closed_syncmer",
+      "historical_method": "Closed syncmers",
+      "id": "closed21_s3",
+      "k": 21,
+      "method": "closed_syncmer",
+      "parameter": "s",
+      "s": 3,
+      "value": 3
+    },
+    {
+      "family": "closed_syncmer",
+      "historical_method": "Closed syncmers",
+      "id": "closed21_s4",
+      "k": 21,
+      "method": "closed_syncmer",
+      "parameter": "s",
+      "s": 4,
+      "value": 4
+    },
+    {
+      "family": "closed_syncmer",
+      "historical_method": "Closed syncmers",
+      "id": "closed21_s5",
+      "k": 21,
+      "method": "closed_syncmer",
+      "parameter": "s",
+      "s": 5,
+      "value": 5
+    },
+    {
+      "family": "closed_syncmer",
+      "historical_method": "Closed syncmers",
+      "id": "closed21_s6",
+      "k": 21,
+      "method": "closed_syncmer",
+      "parameter": "s",
+      "s": 6,
+      "value": 6
+    },
+    {
+      "family": "closed_syncmer",
+      "historical_method": "Closed syncmers",
+      "id": "closed21_s7",
+      "k": 21,
+      "method": "closed_syncmer",
+      "parameter": "s",
+      "s": 7,
+      "value": 7
+    },
+    {
+      "family": "closed_syncmer",
+      "historical_method": "Closed syncmers",
+      "id": "closed21_s8",
+      "k": 21,
+      "method": "closed_syncmer",
+      "parameter": "s",
+      "s": 8,
+      "value": 8
+    },
+    {
+      "family": "closed_syncmer",
+      "historical_method": "Closed syncmers",
+      "id": "closed21_s9",
+      "k": 21,
+      "method": "closed_syncmer",
+      "parameter": "s",
+      "s": 9,
+      "value": 9
+    },
+    {
+      "family": "closed_syncmer",
+      "historical_method": "Closed syncmers",
+      "id": "closed21_s10",
+      "k": 21,
+      "method": "closed_syncmer",
+      "parameter": "s",
+      "s": 10,
+      "value": 10
+    },
+    {
+      "family": "closed_syncmer",
+      "historical_method": "Closed syncmers",
+      "id": "closed21_s11",
+      "k": 21,
+      "method": "closed_syncmer",
+      "parameter": "s",
+      "s": 11,
+      "value": 11
+    },
+    {
+      "family": "closed_syncmer",
+      "historical_method": "Closed syncmers",
+      "id": "closed21_s12",
+      "k": 21,
+      "method": "closed_syncmer",
+      "parameter": "s",
+      "s": 12,
+      "value": 12
+    },
+    {
+      "family": "closed_syncmer",
+      "historical_method": "Closed syncmers",
+      "id": "closed21_s13",
+      "k": 21,
+      "method": "closed_syncmer",
+      "parameter": "s",
+      "s": 13,
+      "value": 13
+    },
+    {
+      "family": "closed_syncmer",
+      "historical_method": "Closed syncmers",
+      "id": "closed21_s14",
+      "k": 21,
+      "method": "closed_syncmer",
+      "parameter": "s",
+      "s": 14,
+      "value": 14
+    },
+    {
+      "family": "closed_syncmer",
+      "historical_method": "Closed syncmers",
+      "id": "closed21_s15",
+      "k": 21,
+      "method": "closed_syncmer",
+      "parameter": "s",
+      "s": 15,
+      "value": 15
+    },
+    {
+      "family": "closed_syncmer",
+      "historical_method": "Closed syncmers",
+      "id": "closed21_s16",
+      "k": 21,
+      "method": "closed_syncmer",
+      "parameter": "s",
+      "s": 16,
+      "value": 16
+    },
+    {
+      "family": "closed_syncmer",
+      "historical_method": "Closed syncmers",
+      "id": "closed21_s17",
+      "k": 21,
+      "method": "closed_syncmer",
+      "parameter": "s",
+      "s": 17,
+      "value": 17
+    },
+    {
+      "family": "closed_syncmer",
+      "historical_method": "Closed syncmers",
+      "id": "closed21_s18",
+      "k": 21,
+      "method": "closed_syncmer",
+      "parameter": "s",
+      "s": 18,
+      "value": 18
+    },
+    {
+      "family": "open_syncmer",
+      "historical_method": "Open syncmers",
+      "id": "open21_s5",
+      "k": 21,
+      "method": "syncmer",
+      "parameter": "s",
+      "s": 5,
+      "t": 8,
+      "value": 5
+    },
+    {
+      "family": "open_syncmer",
+      "historical_method": "Open syncmers",
+      "id": "open21_s6",
+      "k": 21,
+      "method": "syncmer",
+      "parameter": "s",
+      "s": 6,
+      "t": 7,
+      "value": 6
+    },
+    {
+      "family": "open_syncmer",
+      "historical_method": "Open syncmers",
+      "id": "open21_s7",
+      "k": 21,
+      "method": "syncmer",
+      "parameter": "s",
+      "s": 7,
+      "t": 7,
+      "value": 7
+    },
+    {
+      "family": "open_syncmer",
+      "historical_method": "Open syncmers",
+      "id": "open21_s8",
+      "k": 21,
+      "method": "syncmer",
+      "parameter": "s",
+      "s": 8,
+      "t": 6,
+      "value": 8
+    },
+    {
+      "family": "open_syncmer",
+      "historical_method": "Open syncmers",
+      "id": "open21_s9",
+      "k": 21,
+      "method": "syncmer",
+      "parameter": "s",
+      "s": 9,
+      "t": 6,
+      "value": 9
+    },
+    {
+      "family": "open_syncmer",
+      "historical_method": "Open syncmers",
+      "id": "open21_s10",
+      "k": 21,
+      "method": "syncmer",
+      "parameter": "s",
+      "s": 10,
+      "t": 5,
+      "value": 10
+    },
+    {
+      "family": "open_syncmer",
+      "historical_method": "Open syncmers",
+      "id": "open21_s11",
+      "k": 21,
+      "method": "syncmer",
+      "parameter": "s",
+      "s": 11,
+      "t": 5,
+      "value": 11
+    },
+    {
+      "family": "open_syncmer",
+      "historical_method": "Open syncmers",
+      "id": "open21_s12",
+      "k": 21,
+      "method": "syncmer",
+      "parameter": "s",
+      "s": 12,
+      "t": 4,
+      "value": 12
+    },
+    {
+      "family": "open_syncmer",
+      "historical_method": "Open syncmers",
+      "id": "open21_s13",
+      "k": 21,
+      "method": "syncmer",
+      "parameter": "s",
+      "s": 13,
+      "t": 4,
+      "value": 13
+    },
+    {
+      "family": "open_syncmer",
+      "historical_method": "Open syncmers",
+      "id": "open21_s14",
+      "k": 21,
+      "method": "syncmer",
+      "parameter": "s",
+      "s": 14,
+      "t": 3,
+      "value": 14
+    },
+    {
+      "family": "open_syncmer",
+      "historical_method": "Open syncmers",
+      "id": "open21_s15",
+      "k": 21,
+      "method": "syncmer",
+      "parameter": "s",
+      "s": 15,
+      "t": 3,
+      "value": 15
+    },
+    {
+      "family": "open_syncmer",
+      "historical_method": "Open syncmers",
+      "id": "open21_s16",
+      "k": 21,
+      "method": "syncmer",
+      "parameter": "s",
+      "s": 16,
+      "t": 2,
+      "value": 16
+    },
+    {
+      "family": "open_syncmer",
+      "historical_method": "Open syncmers",
+      "id": "open21_s17",
+      "k": 21,
+      "method": "syncmer",
+      "parameter": "s",
+      "s": 17,
+      "t": 2,
+      "value": 17
+    },
+    {
+      "family": "open_syncmer",
+      "historical_method": "Open syncmers",
+      "id": "open21_s18",
+      "k": 21,
+      "method": "syncmer",
+      "parameter": "s",
+      "s": 18,
+      "t": 1,
+      "value": 18
+    },
+    {
+      "family": "open_syncmer",
+      "historical_method": "Open syncmers",
+      "id": "open21_s19",
+      "k": 21,
+      "method": "syncmer",
+      "parameter": "s",
+      "s": 19,
+      "t": 1,
+      "value": 19
+    },
+    {
+      "family": "open_syncmer",
+      "historical_method": "Open syncmers",
+      "id": "open21_s20",
+      "k": 21,
+      "method": "syncmer",
+      "parameter": "s",
+      "s": 20,
+      "t": 0,
+      "value": 20
+    },
+    {
+      "effective_merges": 64,
+      "family": "bpe",
+      "historical_method": "BPE",
+      "id": "bpe_m64",
+      "merges": 64,
+      "method": "bpe",
+      "parameter": "merges",
+      "value": 64
+    },
+    {
+      "effective_merges": 128,
+      "family": "bpe",
+      "historical_method": "BPE",
+      "id": "bpe_m128",
+      "merges": 128,
+      "method": "bpe",
+      "parameter": "merges",
+      "value": 128
+    },
+    {
+      "effective_merges": 256,
+      "family": "bpe",
+      "historical_method": "BPE",
+      "id": "bpe_m256",
+      "merges": 256,
+      "method": "bpe",
+      "parameter": "merges",
+      "value": 256
+    },
+    {
+      "effective_merges": 512,
+      "family": "bpe",
+      "historical_method": "BPE",
+      "id": "bpe_m512",
+      "merges": 512,
+      "method": "bpe",
+      "parameter": "merges",
+      "value": 512
+    },
+    {
+      "effective_merges": 950,
+      "family": "bpe",
+      "historical_method": "BPE",
+      "id": "bpe_m1024",
+      "merges": 1024,
+      "method": "bpe",
+      "parameter": "merges",
+      "value": 1024
+    },
+    {
+      "effective_merges": 950,
+      "family": "bpe",
+      "historical_method": "BPE",
+      "id": "bpe_m2048",
+      "merges": 2048,
+      "method": "bpe",
+      "parameter": "merges",
+      "value": 2048
+    },
+    {
+      "effective_merges": 950,
+      "family": "bpe",
+      "historical_method": "BPE",
+      "id": "bpe_m4096",
+      "merges": 4096,
+      "method": "bpe",
+      "parameter": "merges",
+      "value": 4096
+    },
+    {
+      "family": "minimizer_k5",
+      "historical_method": "Minimizers k=5",
+      "id": "min5_w4",
+      "k": 5,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 4,
+      "w": 4
+    },
+    {
+      "family": "minimizer_k5",
+      "historical_method": "Minimizers k=5",
+      "id": "min5_w5",
+      "k": 5,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 5,
+      "w": 5
+    },
+    {
+      "family": "minimizer_k5",
+      "historical_method": "Minimizers k=5",
+      "id": "min5_w6",
+      "k": 5,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 6,
+      "w": 6
+    },
+    {
+      "family": "minimizer_k5",
+      "historical_method": "Minimizers k=5",
+      "id": "min5_w7",
+      "k": 5,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 7,
+      "w": 7
+    },
+    {
+      "family": "minimizer_k5",
+      "historical_method": "Minimizers k=5",
+      "id": "min5_w8",
+      "k": 5,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 8,
+      "w": 8
+    },
+    {
+      "family": "minimizer_k5",
+      "historical_method": "Minimizers k=5",
+      "id": "min5_w9",
+      "k": 5,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 9,
+      "w": 9
+    },
+    {
+      "family": "minimizer_k5",
+      "historical_method": "Minimizers k=5",
+      "id": "min5_w10",
+      "k": 5,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 10,
+      "w": 10
+    },
+    {
+      "family": "minimizer_k5",
+      "historical_method": "Minimizers k=5",
+      "id": "min5_w12",
+      "k": 5,
+      "method": "minimizer",
+      "parameter": "w",
+      "value": 12,
+      "w": 12
+    }
+  ],
+  "conventions": {
+    "bpe": "prefixes of fixed frozen reference-trained model; requested count retained even above learned count",
+    "content": "whole seed maps consecutively and query text equals forward reference string",
+    "density": "all reference selected occurrences divided by full reference length",
+    "frequencies": "f_R all overlapping forward full-reference substrings; f_I selected reference index occurrences",
+    "grouping": "accessions separate; any group means descriptive equal-accession means",
+    "matched_selection": "none; full grid retained; no outcome-based parameter selection",
+    "orientation": "forward; ACGT-only exact occurrences; invalid bases are boundaries",
+    "primary_denominator": "whole reference seeds inside first-to-last aligned base span, including internal gaps",
+    "reselection": "selected_surviving/content_surviving; undefined ratios NaN",
+    "selected": "content survival and exact (mapped query start, text) independently selected in whole target",
+    "uniqueness": "occurrence-weighted fraction with frequency exactly one; full-reference baseline"
+  },
+  "divergence_tsv": "divergence.tsv",
+  "expected_configurations": 59,
+  "expected_target_configuration_pairs": 1003,
+  "frozen_utc": "2026-12-08T04:05:22.262679+00:00",
+  "implementation_sha256": "b19e53c49cc1a3bbd64ff712c7a8752339fc103516dad01a1f3c6bc964d38544",
+  "input_hashes": {
+    "config/reproduction_protocol.json": "010d941fbe335edd0dabdde3b7cbca1ffbf07730167ff7af47c14485ed49676e",
+    "covid_genomes/ncbi_dataset/data/genomic.fna": "b55501311585092068d421da984b6081318918d3d70a2e3b951652608c7f3ae2",
+    "divergence.tsv": "c86f940240c10bf2951c8bd1a8b5e569e7c36efb3faf13b4e61b2f1d61c9988f",
+    "final_study/methods.py": "1fe6262ed3404d94f00732298220dc92e1a0876196468bc735dcfe2d71ad27f1",
+    "final_study/natural.py": "41c22ec9dbbfc6b615fa4b0039725ac6d04fb73b55fea46caf353e3f031ae1e8",
+    "final_study/offsets.py": "7c0701014e05f47a7ae1a4ddaa9e419ca9095d6f8401c4fe48cbfa69819fb2d4",
+    "outputs/final/alignment/MG772933.1.npz": "58de1cd1f56719035091ae88ee94a2e5fa6cd721ac3409194cf017a30df590eb",
+    "outputs/final/alignment/MT121216.1.npz": "c1db19ae3a837504b48675aec1cd15b066f355c4daa4d7a2b8037784c02d405b",
+    "outputs/final/alignment/MZ081381.1.npz": "df5b24226a0f7b1b3127bfec06cb7d1ca848c1e77d05c8f8cb44df0caf4c07c1",
+    "outputs/final/alignment/MZ937000.1.npz": "a78178409725b999f5c57c233a66c05f6b8930b380dd3c2b2df818234bc78a90",
+    "outputs/final/alignment/receipt.json": "86061846e61c9f72d39b80ffceaa05edfb41eac547e358fa1b7f192b53dc46f6",
+    "outputs/final/calibration/bpe_merges.json": "cbeff5067c527e7c805468ff3d229c29a77cc31e5ba1c93c627bae69389123f1",
+    "outputs/final/calibration/receipt.json": "6378e6766dd9b0be1f2c70f7e08f19bc337dae2573a129099338043b7f188f77",
+    "outputs/final/data/reference.fasta": "2bd7481891f73a04a1cba6bb33c68fb7c5ff4c975efc7015c2faaed123e0dcab",
+    "seed_algorithms/bpe.py": "f2e5657441d6880320210468f338c157188290458434b97e65bd6a813200884c",
+    "seed_algorithms/minimizer.py": "cde4faf903044301d48a4f40c7ca3f72465671ef0352fc8fa43bf6e8dbe49c75",
+    "seed_algorithms/research/evidence/alignment_preflight/alignment_validation.json": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+    "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/BS016086.1.npz": "5dac69335ab483b9954d079ffc4200021770848dc7a2e7a1ec756f0e39d6142f",
+    "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/BS016095.1.npz": "5dac69335ab483b9954d079ffc4200021770848dc7a2e7a1ec756f0e39d6142f",
+    "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/BS016099.1.npz": "5dac69335ab483b9954d079ffc4200021770848dc7a2e7a1ec756f0e39d6142f",
+    "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/MN996532.2.npz": "df5a6303a2ed9ad8a865cb5c5144d115e743ba8cfed9a5ed2d53e8989c13ee32",
+    "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/NC_004718.3.npz": "0d8b5a12d7b057a8f0459f9ce23de6cb2a443eb048fbf3127b71e8f39161e0d5",
+    "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/OR363635.1.npz": "9b595f156cf98443d2dccaf36ee41eeb6958e13de4c01a190b578aaf7fcc50e1",
+    "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/OR363637.1.npz": "a3d6c82b7b8b6aee4ab34b1d63df5f0f738047791745ef6c22b61a11e3dcc829",
+    "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/OR363638.1.npz": "74e7fd2c688e88c952d63f9838f3be717b376f91e88de087b14efec3fb2037a2",
+    "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/PP708573.1.npz": "05b0405ac0dc50331f66f12bfb4e5ebac979d9f670cfe2eaee0d5dcdc36ccf34",
+    "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/PQ964503.1.npz": "254a9a8fe03ccb847401998b0f1ffd6b6b00785ca15f0fe73e7a720049eba0dc",
+    "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/PQ966789.1.npz": "39253c3d8ea02d777d13feaf9bfa2b756777b406628aac9f21f3dfd9f9669c60",
+    "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/PZ765866.1.npz": "ce4efb2e5169e2f5a721387daecfe80dac3f752920e5bb5a8cf01c6ac196d132",
+    "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/PZ765867.1.npz": "ce4efb2e5169e2f5a721387daecfe80dac3f752920e5bb5a8cf01c6ac196d132",
+    "seed_algorithms/syncmer.py": "a958ac2806e76b53ef162ba654d883ab805fc3834c10c03dd5833b91449aa12e"
+  },
+  "learned_merges": 950,
+  "maps": [
+    {
+      "accession": "PQ964503.1",
+      "aligned_support_bases": 29770,
+      "map_path": "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/PQ964503.1.npz",
+      "map_sha256": "254a9a8fe03ccb847401998b0f1ffd6b6b00785ca15f0fe73e7a720049eba0dc",
+      "provenance_receipt": "seed_algorithms/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "PP708573.1",
+      "aligned_support_bases": 29714,
+      "map_path": "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/PP708573.1.npz",
+      "map_sha256": "05b0405ac0dc50331f66f12bfb4e5ebac979d9f670cfe2eaee0d5dcdc36ccf34",
+      "provenance_receipt": "seed_algorithms/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "OR363635.1",
+      "aligned_support_bases": 29804,
+      "map_path": "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/OR363635.1.npz",
+      "map_sha256": "9b595f156cf98443d2dccaf36ee41eeb6958e13de4c01a190b578aaf7fcc50e1",
+      "provenance_receipt": "seed_algorithms/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "BS016086.1",
+      "aligned_support_bases": 29782,
+      "map_path": "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/BS016086.1.npz",
+      "map_sha256": "5dac69335ab483b9954d079ffc4200021770848dc7a2e7a1ec756f0e39d6142f",
+      "provenance_receipt": "seed_algorithms/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "OR363637.1",
+      "aligned_support_bases": 29819,
+      "map_path": "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/OR363637.1.npz",
+      "map_sha256": "a3d6c82b7b8b6aee4ab34b1d63df5f0f738047791745ef6c22b61a11e3dcc829",
+      "provenance_receipt": "seed_algorithms/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "OR363638.1",
+      "aligned_support_bases": 29811,
+      "map_path": "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/OR363638.1.npz",
+      "map_sha256": "74e7fd2c688e88c952d63f9838f3be717b376f91e88de087b14efec3fb2037a2",
+      "provenance_receipt": "seed_algorithms/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "BS016095.1",
+      "aligned_support_bases": 29782,
+      "map_path": "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/BS016095.1.npz",
+      "map_sha256": "5dac69335ab483b9954d079ffc4200021770848dc7a2e7a1ec756f0e39d6142f",
+      "provenance_receipt": "seed_algorithms/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "BS016099.1",
+      "aligned_support_bases": 29782,
+      "map_path": "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/BS016099.1.npz",
+      "map_sha256": "5dac69335ab483b9954d079ffc4200021770848dc7a2e7a1ec756f0e39d6142f",
+      "provenance_receipt": "seed_algorithms/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "PQ966789.1",
+      "aligned_support_bases": 29803,
+      "map_path": "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/PQ966789.1.npz",
+      "map_sha256": "39253c3d8ea02d777d13feaf9bfa2b756777b406628aac9f21f3dfd9f9669c60",
+      "provenance_receipt": "seed_algorithms/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "PZ765866.1",
+      "aligned_support_bases": 29777,
+      "map_path": "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/PZ765866.1.npz",
+      "map_sha256": "ce4efb2e5169e2f5a721387daecfe80dac3f752920e5bb5a8cf01c6ac196d132",
+      "provenance_receipt": "seed_algorithms/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "PZ765867.1",
+      "aligned_support_bases": 29777,
+      "map_path": "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/PZ765867.1.npz",
+      "map_sha256": "ce4efb2e5169e2f5a721387daecfe80dac3f752920e5bb5a8cf01c6ac196d132",
+      "provenance_receipt": "seed_algorithms/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "MZ937000.1",
+      "aligned_support_bases": 29877,
+      "map_path": "outputs/final/alignment/MZ937000.1.npz",
+      "map_sha256": "a78178409725b999f5c57c233a66c05f6b8930b380dd3c2b2df818234bc78a90",
+      "provenance_receipt": "outputs/final/alignment/receipt.json",
+      "provenance_receipt_sha256": "86061846e61c9f72d39b80ffceaa05edfb41eac547e358fa1b7f192b53dc46f6",
+      "validation": "artifact validation PASS; completed native run"
+    },
+    {
+      "accession": "MN996532.2",
+      "aligned_support_bases": 29875,
+      "map_path": "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/MN996532.2.npz",
+      "map_sha256": "df5a6303a2ed9ad8a865cb5c5144d115e743ba8cfed9a5ed2d53e8989c13ee32",
+      "provenance_receipt": "seed_algorithms/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    },
+    {
+      "accession": "MZ081381.1",
+      "aligned_support_bases": 29881,
+      "map_path": "outputs/final/alignment/MZ081381.1.npz",
+      "map_sha256": "df5b24226a0f7b1b3127bfec06cb7d1ca848c1e77d05c8f8cb44df0caf4c07c1",
+      "provenance_receipt": "outputs/final/alignment/receipt.json",
+      "provenance_receipt_sha256": "86061846e61c9f72d39b80ffceaa05edfb41eac547e358fa1b7f192b53dc46f6",
+      "validation": "artifact validation PASS; completed native run"
+    },
+    {
+      "accession": "MT121216.1",
+      "aligned_support_bases": 29615,
+      "map_path": "outputs/final/alignment/MT121216.1.npz",
+      "map_sha256": "c1db19ae3a837504b48675aec1cd15b066f355c4daa4d7a2b8037784c02d405b",
+      "provenance_receipt": "outputs/final/alignment/receipt.json",
+      "provenance_receipt_sha256": "86061846e61c9f72d39b80ffceaa05edfb41eac547e358fa1b7f192b53dc46f6",
+      "validation": "artifact validation PASS; completed native run"
+    },
+    {
+      "accession": "MG772933.1",
+      "aligned_support_bases": 29899,
+      "map_path": "outputs/final/alignment/MG772933.1.npz",
+      "map_sha256": "58de1cd1f56719035091ae88ee94a2e5fa6cd721ac3409194cf017a30df590eb",
+      "provenance_receipt": "outputs/final/alignment/receipt.json",
+      "provenance_receipt_sha256": "86061846e61c9f72d39b80ffceaa05edfb41eac547e358fa1b7f192b53dc46f6",
+      "validation": "artifact validation PASS; completed native run"
+    },
+    {
+      "accession": "NC_004718.3",
+      "aligned_support_bases": 29894,
+      "map_path": "seed_algorithms/research/evidence/alignment_preflight/regenerated/maps/NC_004718.3.npz",
+      "map_sha256": "0d8b5a12d7b057a8f0459f9ce23de6cb2a443eb048fbf3127b71e8f39161e0d5",
+      "provenance_receipt": "seed_algorithms/research/evidence/alignment_preflight/alignment_validation.json",
+      "provenance_receipt_sha256": "aa3eced977bb62119986a6e290e566c06ca218e862def5a633cb4a7235b627ab",
+      "validation": "artifact validation PASS; original native process monitoring incomplete"
+    }
+  ],
+  "original_grid_source": [
+    {
+      "original_path": "archive/local_cleanup_2026-12-08/version1_history/version1/evaluate_matched_density.py",
+      "preserved_copy": "original_sources/evaluate_matched_density.py",
+      "sha256": "8e18f259dfcc1072ef14f6825d67146a658106608010a10c7951174e928d8954"
+    },
+    {
+      "original_path": "archive/local_cleanup_2026-12-08/version1_history/version1/results/calibration.csv",
+      "preserved_copy": "original_sources/calibration.csv",
+      "sha256": "bb6aa571a6fe3c7b2666887ee1790082631e88503a43b71913dfe51fb9c282df"
+    }
+  ],
+  "primary_view": "aligned_support",
+  "reference": "outputs/final/data/reference.fasta",
+  "reference_accession": "NC_045512.2",
+  "root_base": "FINAL_DRAFT",
+  "scope": "local bounded empirical extension; not native research certification or manuscript submission",
+  "status": "FROZEN before new parameter-sweep outcomes",
+  "version": "parameter-sweep-1.0",
+  "views": [
+    "all_reference",
+    "aligned_support",
+    "outside_gap32"
+  ]
+}

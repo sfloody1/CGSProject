@@ -1,0 +1,40 @@
+{
+  "annotation_basis": "GenBank gene/CDS coordinates and exact translated sequences; deletion coordinates from frozen mutation_tracks checked against saved independent MAFFT replay alignment",
+  "deleted_bases": 6,
+  "deleted_reference_sequence": "TACATG",
+  "genbank_explicit_deletion_feature": false,
+  "limitation": "Descriptive sequence/alignment correspondence only; no assay, clinical, causal, or mapping-failure conclusion",
+  "protein_correspondence": "Reference H69/V70 are absent between matched I68 and S71; A67V also occurs. Nucleotide gap crosses codon boundaries and is not the same interval as complete H69/V70 codons.",
+  "query_accession": "PZ765866.1",
+  "query_aligned_context": "TGTTACTTGGTTCCATGTTA------TCTCTGGGACCAATGGTACT",
+  "query_context_0based_halfopen": [
+    21682,
+    21722
+  ],
+  "query_gene_location_1based_inclusive": "21501..25313",
+  "query_junction_0based": 21702,
+  "query_left_flank_0based": 21701,
+  "query_protein_residues_61_83": "NVTWFHVISGTNGTKRFDNPVLP",
+  "reference_H69_V70_codon_interval_0based_halfopen": [
+    21766,
+    21772
+  ],
+  "reference_H69_V70_codon_sequence": "CATGTC",
+  "reference_accession": "NC_045512.2",
+  "reference_aligned_context": "TGTTACTTGGTTCCATGCTATACATGTCTCTGGGACCAATGGTACT",
+  "reference_context_interval_0based_halfopen": [
+    21744,
+    21790
+  ],
+  "reference_gene_location_1based_inclusive": "21563..25384",
+  "reference_interval_0based_halfopen": [
+    21764,
+    21770
+  ],
+  "reference_interval_1based_inclusive": [
+    21765,
+    21770
+  ],
+  "reference_protein_residues_61_85": "NVTWFHAIHVSGTNGTKRFDNPVLP",
+  "status": "verified deletion overlapping reference S H69/V70 codons"
+}

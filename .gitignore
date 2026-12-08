@@ -1,22 +1,38 @@
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-.pytest_cache/
-.ipynb_checkpoints/
-
-# Virtual environments
+# Local environments, caches and operating-system files
 .venv/
 venv/
-env/
-
-# Intermediate MAFFT output from align_to_reference.py (not used by other scripts)
-alignments/
-
-# Raw NCBI download 
-# covid_genomes/
-
-# OS / editor
+__pycache__/
+*.py[cod]
+.pytest_cache/
 .DS_Store
 .vscode/
 .idea/
+# Local builds, exports, and fresh reproduction outputs
+/build/
+/dist/
+*.zip
+/reproducibility/outputs/reproduction*/
+# Manuscript build intermediates (paper.pdf is intentionally included)
+/manuscript/*.aux
+/manuscript/*.bbl
+/manuscript/*.blg
+/manuscript/*.log
+/manuscript/*.out
+/manuscript/*.fls
+/manuscript/*.fdb_latexmk
+/manuscript/*.synctex.gz
+
+# Local writing and submission files
+/manuscript/
+/tables/
+*.tex
+*.bib
+*.bbl
+*.log
+/tools/compile_paper.py
+/tools/package_draft.py
+/tools/validate_layout.py
+/tools/check_compact_claims.py
+/documentation/*
+!/documentation/reproduction.md
+!/documentation/attribution.md

@@ -1,0 +1,41 @@
+{
+  "source": "NCBI nuccore EFetch",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=BS016086.1,BS016095.1,BS016099.1,MG772933.1,MN996532.2,MT121216.1,MZ081381.1,MZ937000.1,NC_004718.3,NC_045512.2,OR363635.1,OR363637.1,OR363638.1,PP708573.1,PQ964503.1,PQ966789.1,PZ765866.1,PZ765867.1&rettype=gb&retmode=text",
+  "requested_accession_versions": [
+    "BS016086.1",
+    "BS016095.1",
+    "BS016099.1",
+    "MG772933.1",
+    "MN996532.2",
+    "MT121216.1",
+    "MZ081381.1",
+    "MZ937000.1",
+    "NC_004718.3",
+    "NC_045512.2",
+    "OR363635.1",
+    "OR363637.1",
+    "OR363638.1",
+    "PP708573.1",
+    "PQ964503.1",
+    "PQ966789.1",
+    "PZ765866.1",
+    "PZ765867.1"
+  ],
+  "retrieved_file": "source_records/ncbi_exact_versions.gb",
+  "sha256": "925700e4873f6c22cf5d9e8b459a24369e36bf5f43e0547ae2134a15c29bf5eb",
+  "retrieval_completed_utc_from_file_mtime": "2026-12-08T03:28:58.806278+00:00",
+  "attempts": [
+    {
+      "sandbox": "workspace restricted",
+      "exit_code": 6,
+      "error": "Could not resolve host: eutils.ncbi.nlm.nih.gov",
+      "result": "no successful retrieval"
+    },
+    {
+      "sandbox": "approved escalation",
+      "exit_code": 0,
+      "result": "18 GenBank records saved; exact VERSION set validated"
+    }
+  ],
+  "scope": "Public accession records only; no manuscript uploaded."
+}

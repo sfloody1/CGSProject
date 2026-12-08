@@ -1,0 +1,1549 @@
+[
+  {
+    "density": 0.6763201016620406,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 20224,
+    "w": 2
+  },
+  {
+    "density": 0.5066381299535164,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 15150,
+    "w": 3
+  },
+  {
+    "density": 0.4055111527271511,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 12126,
+    "w": 4
+  },
+  {
+    "density": 0.3364210948734241,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 10060,
+    "w": 5
+  },
+  {
+    "density": 0.2876968866000067,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 8603,
+    "w": 6
+  },
+  {
+    "density": 0.2511119285690399,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 7509,
+    "w": 7
+  },
+  {
+    "density": 0.22211818212219508,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 6642,
+    "w": 8
+  },
+  {
+    "density": 0.1999130522021202,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 5978,
+    "w": 9
+  },
+  {
+    "density": 0.1816540146473598,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 5432,
+    "w": 10
+  },
+  {
+    "density": 0.16780924990803597,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 5018,
+    "w": 11
+  },
+  {
+    "density": 0.15533558505835535,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 4645,
+    "w": 12
+  },
+  {
+    "density": 0.145002173694947,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 4336,
+    "w": 13
+  },
+  {
+    "density": 0.13617362806407385,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 4072,
+    "w": 14
+  },
+  {
+    "density": 0.12764605557970773,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 3817,
+    "w": 15
+  },
+  {
+    "density": 0.12048958298498479,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 3603,
+    "w": 16
+  },
+  {
+    "density": 0.11406882252616794,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 3411,
+    "w": 17
+  },
+  {
+    "density": 0.10804935959602716,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 3231,
+    "w": 18
+  },
+  {
+    "density": 0.10283249172323847,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 3075,
+    "w": 19
+  },
+  {
+    "density": 0.09825101160418687,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 2938,
+    "w": 20
+  },
+  {
+    "density": 0.09410427047453433,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 2814,
+    "w": 21
+  },
+  {
+    "density": 0.08972343911982075,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 2683,
+    "w": 22
+  },
+  {
+    "density": 0.08571046383306023,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 2563,
+    "w": 23
+  },
+  {
+    "density": 0.08229943483931378,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 2461,
+    "w": 24
+  },
+  {
+    "density": 0.07888840584556733,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 2359,
+    "w": 25
+  },
+  {
+    "density": 0.07601244022338896,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 2273,
+    "w": 26
+  },
+  {
+    "density": 0.07383874527639367,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 2208,
+    "w": 27
+  },
+  {
+    "density": 0.07092933819349229,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 2121,
+    "w": 28
+  },
+  {
+    "density": 0.06845467009998997,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 2047,
+    "w": 29
+  },
+  {
+    "density": 0.06618065077082567,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 1979,
+    "w": 30
+  },
+  {
+    "density": 0.06447513627395245,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 1928,
+    "w": 31
+  },
+  {
+    "density": 0.06216767548406514,
+    "k": 5,
+    "mean_length": 5,
+    "method": "minimizer",
+    "seed_count": 1859,
+    "w": 32
+  },
+  {
+    "density": 0.6813028793097683,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 20373,
+    "w": 2
+  },
+  {
+    "density": 0.5125238270407652,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 15326,
+    "w": 3
+  },
+  {
+    "density": 0.4104939303748788,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 12275,
+    "w": 4
+  },
+  {
+    "density": 0.343510684546701,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 10272,
+    "w": 5
+  },
+  {
+    "density": 0.2954553054877437,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 8835,
+    "w": 6
+  },
+  {
+    "density": 0.25967294251412903,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 7765,
+    "w": 7
+  },
+  {
+    "density": 0.2305454302243922,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 6894,
+    "w": 8
+  },
+  {
+    "density": 0.20890880513660837,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 6247,
+    "w": 9
+  },
+  {
+    "density": 0.19038223589606393,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 5693,
+    "w": 10
+  },
+  {
+    "density": 0.1747985151991439,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 5227,
+    "w": 11
+  },
+  {
+    "density": 0.1611209577634351,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 4818,
+    "w": 12
+  },
+  {
+    "density": 0.14991806842122865,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 4483,
+    "w": 13
+  },
+  {
+    "density": 0.1396515399792663,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 4176,
+    "w": 14
+  },
+  {
+    "density": 0.13075611142694712,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 3910,
+    "w": 15
+  },
+  {
+    "density": 0.12309801692137913,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 3681,
+    "w": 16
+  },
+  {
+    "density": 0.11574089556231816,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 3461,
+    "w": 17
+  },
+  {
+    "density": 0.10948734240711634,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 3274,
+    "w": 18
+  },
+  {
+    "density": 0.10430391599505066,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 3119,
+    "w": 19
+  },
+  {
+    "density": 0.09881951643647795,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 2955,
+    "w": 20
+  },
+  {
+    "density": 0.09383673878875029,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 2806,
+    "w": 21
+  },
+  {
+    "density": 0.09042570979500385,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 2704,
+    "w": 22
+  },
+  {
+    "density": 0.08641273450824331,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 2584,
+    "w": 23
+  },
+  {
+    "density": 0.08326923720028091,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 2490,
+    "w": 24
+  },
+  {
+    "density": 0.08002541551014948,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 2393,
+    "w": 25
+  },
+  {
+    "density": 0.07758418887737016,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 2320,
+    "w": 26
+  },
+  {
+    "density": 0.07470822325519179,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 2234,
+    "w": 27
+  },
+  {
+    "density": 0.07209978931879744,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 2156,
+    "w": 28
+  },
+  {
+    "density": 0.06995953583252516,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 2092,
+    "w": 29
+  },
+  {
+    "density": 0.0679196067284219,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 2031,
+    "w": 30
+  },
+  {
+    "density": 0.06587967762431864,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 1970,
+    "w": 31
+  },
+  {
+    "density": 0.06370598267732334,
+    "k": 7,
+    "mean_length": 7,
+    "method": "minimizer",
+    "seed_count": 1905,
+    "w": 32
+  },
+  {
+    "density": 0.6999297729324817,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 20930,
+    "w": 2
+  },
+  {
+    "density": 0.5256997625656289,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 15720,
+    "w": 3
+  },
+  {
+    "density": 0.4230679196067284,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 12651,
+    "w": 4
+  },
+  {
+    "density": 0.3519044911881751,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 10523,
+    "w": 5
+  },
+  {
+    "density": 0.30104002942848546,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 9002,
+    "w": 6
+  },
+  {
+    "density": 0.2638865665652276,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 7891,
+    "w": 7
+  },
+  {
+    "density": 0.23479249573621375,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 7021,
+    "w": 8
+  },
+  {
+    "density": 0.2107146440156506,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 6301,
+    "w": 9
+  },
+  {
+    "density": 0.19121827241413905,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 5718,
+    "w": 10
+  },
+  {
+    "density": 0.17453098351335986,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 5219,
+    "w": 11
+  },
+  {
+    "density": 0.1618901113600642,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 4841,
+    "w": 12
+  },
+  {
+    "density": 0.14901514898170753,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 4456,
+    "w": 13
+  },
+  {
+    "density": 0.13854797177540715,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 4143,
+    "w": 14
+  },
+  {
+    "density": 0.12968598468381098,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 3878,
+    "w": 15
+  },
+  {
+    "density": 0.12182724141390495,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 3643,
+    "w": 16
+  },
+  {
+    "density": 0.11460388589773601,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 3427,
+    "w": 17
+  },
+  {
+    "density": 0.10855098150687222,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 3246,
+    "w": 18
+  },
+  {
+    "density": 0.1030331404875765,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 3081,
+    "w": 19
+  },
+  {
+    "density": 0.09808380430057186,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 2933,
+    "w": 20
+  },
+  {
+    "density": 0.09343544126007423,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 2794,
+    "w": 21
+  },
+  {
+    "density": 0.08958967327692874,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 2679,
+    "w": 22
+  },
+  {
+    "density": 0.08574390529378323,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 2564,
+    "w": 23
+  },
+  {
+    "density": 0.08260040798582081,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 2470,
+    "w": 24
+  },
+  {
+    "density": 0.07989164966725747,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 2389,
+    "w": 25
+  },
+  {
+    "density": 0.07668126943784905,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 2293,
+    "w": 26
+  },
+  {
+    "density": 0.07387218673711668,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 2209,
+    "w": 27
+  },
+  {
+    "density": 0.07133063572216834,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 2133,
+    "w": 28
+  },
+  {
+    "density": 0.06909005785372706,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 2066,
+    "w": 29
+  },
+  {
+    "density": 0.06688292144600876,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 2000,
+    "w": 30
+  },
+  {
+    "density": 0.06504364110624353,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 1945,
+    "w": 31
+  },
+  {
+    "density": 0.06260241447346421,
+    "k": 9,
+    "mean_length": 9,
+    "method": "minimizer",
+    "seed_count": 1872,
+    "w": 32
+  },
+  {
+    "density": 0.6749490017723975,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 20183,
+    "w": 2
+  },
+  {
+    "density": 0.5072066347858074,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 15167,
+    "w": 3
+  },
+  {
+    "density": 0.40658127947028727,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 12158,
+    "w": 4
+  },
+  {
+    "density": 0.3397652409457245,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 10160,
+    "w": 5
+  },
+  {
+    "density": 0.2917767448082132,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 8725,
+    "w": 6
+  },
+  {
+    "density": 0.2549911380129084,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 7625,
+    "w": 7
+  },
+  {
+    "density": 0.2265324549376317,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 6774,
+    "w": 8
+  },
+  {
+    "density": 0.20412667625321873,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 6104,
+    "w": 9
+  },
+  {
+    "density": 0.18590108015918136,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 5559,
+    "w": 10
+  },
+  {
+    "density": 0.1717553422733505,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 5136,
+    "w": 11
+  },
+  {
+    "density": 0.15821155068053372,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 4731,
+    "w": 12
+  },
+  {
+    "density": 0.14623950774169817,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 4373,
+    "w": 13
+  },
+  {
+    "density": 0.13684245727853392,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 4092,
+    "w": 14
+  },
+  {
+    "density": 0.12861585794067484,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 3846,
+    "w": 15
+  },
+  {
+    "density": 0.12112497073872187,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 3622,
+    "w": 16
+  },
+  {
+    "density": 0.11436979567267498,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 3420,
+    "w": 17
+  },
+  {
+    "density": 0.10851754004614922,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 3245,
+    "w": 18
+  },
+  {
+    "density": 0.10323378925191452,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 3087,
+    "w": 19
+  },
+  {
+    "density": 0.0983847774470789,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 2942,
+    "w": 20
+  },
+  {
+    "density": 0.09350232418152025,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 2796,
+    "w": 21
+  },
+  {
+    "density": 0.08925525866969869,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 2669,
+    "w": 22
+  },
+  {
+    "density": 0.08587767113667524,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 2568,
+    "w": 23
+  },
+  {
+    "density": 0.08219911045714477,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 2458,
+    "w": 24
+  },
+  {
+    "density": 0.07892184730629034,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 2360,
+    "w": 25
+  },
+  {
+    "density": 0.07617964752700399,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 2278,
+    "w": 26
+  },
+  {
+    "density": 0.0740393940407317,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 2214,
+    "w": 27
+  },
+  {
+    "density": 0.07163160886867538,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 2142,
+    "w": 28
+  },
+  {
+    "density": 0.06922382369661907,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 2070,
+    "w": 29
+  },
+  {
+    "density": 0.06678259706383975,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 1997,
+    "w": 30
+  },
+  {
+    "density": 0.06470922649901348,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 1935,
+    "w": 31
+  },
+  {
+    "density": 0.06300371200214025,
+    "k": 11,
+    "mean_length": 11,
+    "method": "minimizer",
+    "seed_count": 1884,
+    "w": 32
+  },
+  {
+    "density": 0.6647159147911581,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 19877,
+    "w": 2
+  },
+  {
+    "density": 0.49717419656890616,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 14867,
+    "w": 3
+  },
+  {
+    "density": 0.39581312911747984,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 11836,
+    "w": 4
+  },
+  {
+    "density": 0.33030130756111425,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 9877,
+    "w": 5
+  },
+  {
+    "density": 0.28428585760626024,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 8501,
+    "w": 6
+  },
+  {
+    "density": 0.24937297261144367,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 7457,
+    "w": 7
+  },
+  {
+    "density": 0.221516235829181,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 6624,
+    "w": 8
+  },
+  {
+    "density": 0.19877604253753803,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 5944,
+    "w": 9
+  },
+  {
+    "density": 0.18048356352205464,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 5397,
+    "w": 10
+  },
+  {
+    "density": 0.16596996956827073,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 4963,
+    "w": 11
+  },
+  {
+    "density": 0.15282747550413003,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 4570,
+    "w": 12
+  },
+  {
+    "density": 0.14249406414072166,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 4261,
+    "w": 13
+  },
+  {
+    "density": 0.13309701367755744,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 3980,
+    "w": 14
+  },
+  {
+    "density": 0.12547236063271244,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 3752,
+    "w": 15
+  },
+  {
+    "density": 0.1175801759020834,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 3516,
+    "w": 16
+  },
+  {
+    "density": 0.11062435207169849,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 3308,
+    "w": 17
+  },
+  {
+    "density": 0.10507306959167977,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 3142,
+    "w": 18
+  },
+  {
+    "density": 0.10015717486539812,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 2995,
+    "w": 19
+  },
+  {
+    "density": 0.0953750459820085,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 2852,
+    "w": 20
+  },
+  {
+    "density": 0.09072668294151089,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 2713,
+    "w": 21
+  },
+  {
+    "density": 0.08678059057619637,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 2595,
+    "w": 22
+  },
+  {
+    "density": 0.08360365180751095,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 2500,
+    "w": 23
+  },
+  {
+    "density": 0.08002541551014948,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 2393,
+    "w": 24
+  },
+  {
+    "density": 0.07728321573086312,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 2311,
+    "w": 25
+  },
+  {
+    "density": 0.0740393940407317,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 2214,
+    "w": 26
+  },
+  {
+    "density": 0.0717988161722904,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 2147,
+    "w": 27
+  },
+  {
+    "density": 0.06898973347155804,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 2063,
+    "w": 28
+  },
+  {
+    "density": 0.0664481824566097,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 1987,
+    "w": 29
+  },
+  {
+    "density": 0.06417416312744541,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 1919,
+    "w": 30
+  },
+  {
+    "density": 0.06230144132695716,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 1863,
+    "w": 31
+  },
+  {
+    "density": 0.06056248536936094,
+    "k": 21,
+    "mean_length": 21,
+    "method": "minimizer",
+    "seed_count": 1811,
+    "w": 32
+  },
+  {
+    "density": 0.057887168511520586,
+    "k": 21,
+    "mean_length": 21,
+    "method": "syncmer",
+    "s": 5,
+    "seed_count": 1731,
+    "t": 8
+  },
+  {
+    "density": 0.0618667023375581,
+    "k": 21,
+    "mean_length": 21,
+    "method": "syncmer",
+    "s": 6,
+    "seed_count": 1850,
+    "t": 7
+  },
+  {
+    "density": 0.0655787044778116,
+    "k": 21,
+    "mean_length": 21,
+    "method": "syncmer",
+    "s": 7,
+    "seed_count": 1961,
+    "t": 7
+  },
+  {
+    "density": 0.07072868942915427,
+    "k": 21,
+    "mean_length": 21,
+    "method": "syncmer",
+    "s": 8,
+    "seed_count": 2115,
+    "t": 6
+  },
+  {
+    "density": 0.07490887201952981,
+    "k": 21,
+    "mean_length": 21,
+    "method": "syncmer",
+    "s": 9,
+    "seed_count": 2240,
+    "t": 6
+  },
+  {
+    "density": 0.08149683978196168,
+    "k": 21,
+    "mean_length": 21,
+    "method": "syncmer",
+    "s": 10,
+    "seed_count": 2437,
+    "t": 5
+  },
+  {
+    "density": 0.09042570979500385,
+    "k": 21,
+    "mean_length": 21,
+    "method": "syncmer",
+    "s": 11,
+    "seed_count": 2704,
+    "t": 5
+  },
+  {
+    "density": 0.1000234090225061,
+    "k": 21,
+    "mean_length": 21,
+    "method": "syncmer",
+    "s": 12,
+    "seed_count": 2991,
+    "t": 4
+  },
+  {
+    "density": 0.10895227903554827,
+    "k": 21,
+    "mean_length": 21,
+    "method": "syncmer",
+    "s": 13,
+    "seed_count": 3258,
+    "t": 4
+  },
+  {
+    "density": 0.12466976557536033,
+    "k": 21,
+    "mean_length": 21,
+    "method": "syncmer",
+    "s": 14,
+    "seed_count": 3728,
+    "t": 3
+  },
+  {
+    "density": 0.14132361301541652,
+    "k": 21,
+    "mean_length": 21,
+    "method": "syncmer",
+    "s": 15,
+    "seed_count": 4226,
+    "t": 3
+  },
+  {
+    "density": 0.16620405979333178,
+    "k": 21,
+    "mean_length": 21,
+    "method": "syncmer",
+    "s": 16,
+    "seed_count": 4970,
+    "t": 2
+  },
+  {
+    "density": 0.19977928635922818,
+    "k": 21,
+    "mean_length": 21,
+    "method": "syncmer",
+    "s": 17,
+    "seed_count": 5974,
+    "t": 2
+  },
+  {
+    "density": 0.2471323947430024,
+    "k": 21,
+    "mean_length": 21,
+    "method": "syncmer",
+    "s": 18,
+    "seed_count": 7390,
+    "t": 1
+  },
+  {
+    "density": 0.33157208306858843,
+    "k": 21,
+    "mean_length": 21,
+    "method": "syncmer",
+    "s": 19,
+    "seed_count": 9915,
+    "t": 1
+  },
+  {
+    "density": 0.4978430257833662,
+    "k": 21,
+    "mean_length": 21,
+    "method": "syncmer",
+    "s": 20,
+    "seed_count": 14887,
+    "t": 0
+  },
+  {
+    "density": 0.13948433267565127,
+    "k": 21,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "s": 2,
+    "seed_count": 4171,
+    "t": 0
+  },
+  {
+    "density": 0.11931913185967963,
+    "k": 21,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "s": 3,
+    "seed_count": 3568,
+    "t": 0
+  },
+  {
+    "density": 0.11229642510784871,
+    "k": 21,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "s": 4,
+    "seed_count": 3358,
+    "t": 0
+  },
+  {
+    "density": 0.12045614152426178,
+    "k": 21,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "s": 5,
+    "seed_count": 3602,
+    "t": 0
+  },
+  {
+    "density": 0.12854897501922885,
+    "k": 21,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "s": 6,
+    "seed_count": 3844,
+    "t": 0
+  },
+  {
+    "density": 0.1396180985185433,
+    "k": 21,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "s": 7,
+    "seed_count": 4175,
+    "t": 0
+  },
+  {
+    "density": 0.14366451526602683,
+    "k": 21,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "s": 8,
+    "seed_count": 4296,
+    "t": 0
+  },
+  {
+    "density": 0.1618566698993412,
+    "k": 21,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "s": 9,
+    "seed_count": 4840,
+    "t": 0
+  },
+  {
+    "density": 0.1792127880145805,
+    "k": 21,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "s": 10,
+    "seed_count": 5359,
+    "t": 0
+  },
+  {
+    "density": 0.18586763869845835,
+    "k": 21,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "s": 11,
+    "seed_count": 5558,
+    "t": 0
+  },
+  {
+    "density": 0.20492927131057084,
+    "k": 21,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "s": 12,
+    "seed_count": 6128,
+    "t": 0
+  },
+  {
+    "density": 0.23385613483596965,
+    "k": 21,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "s": 13,
+    "seed_count": 6993,
+    "t": 0
+  },
+  {
+    "density": 0.2535197137410962,
+    "k": 21,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "s": 14,
+    "seed_count": 7581,
+    "t": 0
+  },
+  {
+    "density": 0.2943517372838846,
+    "k": 21,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "s": 15,
+    "seed_count": 8802,
+    "t": 0
+  },
+  {
+    "density": 0.3367889509413771,
+    "k": 21,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "s": 16,
+    "seed_count": 10071,
+    "t": 0
+  },
+  {
+    "density": 0.4009631140688225,
+    "k": 21,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "s": 17,
+    "seed_count": 11990,
+    "t": 0
+  },
+  {
+    "density": 0.5031602180383239,
+    "k": 21,
+    "mean_length": 21,
+    "method": "closed_syncmer",
+    "s": 18,
+    "seed_count": 15046,
+    "t": 0
+  },
+  {
+    "density": 0.21104905862288065,
+    "mean_length": 4.738234828077959,
+    "merges": 950,
+    "method": "bpe",
+    "model_hash": "f7dfc0dcf90f21e56509b38087a745b11850daffffd8aa3e2c3481212c2aae8a",
+    "requested_merges": 1024,
+    "seed_count": 6311,
+    "training": "reference_adapted"
+  }
+]
