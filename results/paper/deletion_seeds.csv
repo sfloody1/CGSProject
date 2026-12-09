@@ -1,0 +1,82 @@
+method,start,end,status
+Min. 21,21721,21742,selected
+Min. 21,21730,21751,selected
+Min. 21,21731,21752,selected
+Min. 21,21740,21761,selected
+Min. 21,21746,21767,content lost
+Min. 21,21751,21772,content lost
+Min. 21,21754,21775,content lost
+Min. 21,21756,21777,content lost
+Min. 21,21761,21782,content lost
+Min. 21,21770,21791,content only
+Min. 21,21778,21799,selected
+Min. 21,21784,21805,selected
+Min. 21,21788,21809,selected
+Min. 21,21794,21815,selected
+Min. 21,21798,21819,selected
+Open 21,21719,21740,selected
+Open 21,21728,21749,selected
+Open 21,21732,21753,selected
+Open 21,21739,21760,selected
+Open 21,21747,21768,content lost
+Open 21,21751,21772,content lost
+Open 21,21755,21776,content lost
+Open 21,21760,21781,content lost
+Open 21,21767,21788,content lost
+Open 21,21772,21793,selected
+Open 21,21776,21797,selected
+Open 21,21779,21800,selected
+Open 21,21782,21803,selected
+Open 21,21790,21811,selected
+Open 21,21793,21814,selected
+Open 21,21797,21818,selected
+Closed 21,21720,21741,selected
+Closed 21,21724,21745,selected
+Closed 21,21731,21752,selected
+Closed 21,21740,21761,selected
+Closed 21,21748,21769,content lost
+Closed 21,21750,21771,content lost
+Closed 21,21754,21775,content lost
+Closed 21,21763,21784,content lost
+Closed 21,21767,21788,content lost
+Closed 21,21768,21789,content lost
+Closed 21,21777,21798,selected
+Closed 21,21779,21800,selected
+Closed 21,21780,21801,selected
+Closed 21,21781,21802,selected
+Closed 21,21790,21811,selected
+Closed 21,21791,21812,selected
+Closed 21,21795,21816,selected
+Closed 21,21797,21818,selected
+BPE,21732,21736,selected
+BPE,21736,21742,selected
+BPE,21742,21748,selected
+BPE,21748,21750,selected
+BPE,21750,21754,selected
+BPE,21754,21758,selected
+BPE,21758,21762,content lost
+BPE,21762,21767,content lost
+BPE,21767,21770,content lost
+BPE,21770,21774,content only
+BPE,21774,21778,selected
+BPE,21778,21781,selected
+BPE,21781,21786,selected
+BPE,21786,21789,selected
+BPE,21789,21796,selected
+BPE,21796,21804,selected
+Min. 5,21739,21744,selected
+Min. 5,21744,21749,selected
+Min. 5,21745,21750,selected
+Min. 5,21746,21751,selected
+Min. 5,21747,21752,selected
+Min. 5,21756,21761,selected
+Min. 5,21758,21763,content lost
+Min. 5,21759,21764,content lost
+Min. 5,21760,21765,content lost
+Min. 5,21769,21774,content lost
+Min. 5,21775,21780,selected
+Min. 5,21783,21788,selected
+Min. 5,21788,21793,selected
+Min. 5,21796,21801,selected
+Min. 5,21797,21802,selected
+Min. 5,21799,21804,selected
