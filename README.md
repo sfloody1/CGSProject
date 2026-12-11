@@ -74,7 +74,6 @@ pip install numpy matplotlib
 
 python align_to_reference.py          # writes maps/ and divergence.tsv; needs MAFFT
 python evaluate.py                    # fixed-parameter metrics
-python plot_results.py                # plots/
 python evaluate_matched_density.py    # results/ tables and matched-density figures
 python seed_map.py                    # results/seed_map.png
 python -m unittest -v                 # syncmer checks
