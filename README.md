@@ -57,9 +57,13 @@ Group labels (Alpha, Beta, Delta, Omicron, and the more distant coronaviruses) a
 Robustness is the fraction of reference seeds that reappear at the aligned position with the same k-mer or token. Density is seeds per reference base.
 
 - `evaluate.py` runs one setting of each method: minimizers `k=21 w=10`, open syncmers `k=21 s=11 t=5`, and BPE with 512 merges. It prints density, gap coefficient of variation, maximum gap, and robustness on every other genome.
-- `plot_results.py` reruns that comparison and writes one robustness bar chart per method to `plots/`.
 - `evaluate_matched_density.py` sweeps the density parameter of each method (window `w`, syncmer `s`, or merge count), including closed syncmers and `k=5` minimizers. For target densities 0.21, 0.18, and 0.10 it keeps the setting whose reference density is closest, within 10%. It also records specificity, the fraction of reference seeds whose sequence occurs once. Outputs in `results/`: `calibration.csv`, `matched.csv`, `matched_robustness_<density>.png`, and `tradeoff.png`.
 - `seed_map.py` uses the matched-density settings and plots where seeds are lost along the genome, by default on the first Omicron genome. `python seed_map.py --genome MN996532.2` selects another accession. The figure is `results/seed_map.png`.
+- `paper_common_settings.py` holds the matched configurations and helpers shared by the paper scripts. Seeds are selected on the forward strand only (`canonical=False`), BPE is trained once on the reference (950 merge rules), and a reference seed counts toward retention only if it lies between the first and last aligned base of the other genome. Retention is split into **content** (the seed's sequence survives unchanged at the aligned position) and **selected** (the method also picks that seed again).
+- `natural_genome.py` computes Table 1 (`table1_configurations.csv`), Table 2 (`table2_robustness.tex`), and the data for Figures 1–2 (`retention_all_genomes.csv`, `density_sweep.csv`).
+- `spatial_experiments.py` bins seed losses along the genome for Omicron and RaTG13 and records seeds around the Omicron spike deletion (`spatial_bins.csv`, `spatial_events.csv`, `deletion_seeds.csv`). It prints the spike-versus-elsewhere numbers.
+- `fragment_recovery.py` cuts 1,000 fragments from known positions in Wuhan-Hu-1, substitutes bases at 0–20%, and places each fragment back by seed voting. A fragment is recovered when its true start gets the most votes with no tie; candidates are the starts that get any vote. Output is `fragment_recovery.csv`.
+- `plot_results.py` draws Figures 1–4 from the saved CSVs: `coronavirus_conservation`, `density_sweep`, `spatial_conservation`, and `fragment_recovery`. All paper outputs are in `results/paper/`.
 
 ## Reproduce
 
@@ -74,6 +78,10 @@ python plot_results.py                # plots/
 python evaluate_matched_density.py    # results/ tables and matched-density figures
 python seed_map.py                    # results/seed_map.png
 python -m unittest -v                 # syncmer checks
+python natural_genome.py              # paper: Tables 1-2, data for Figures 1-2
+python spatial_experiments.py         # paper: data for Figure 3
+python fragment_recovery.py           # paper: data for Figure 4
+python plot_results.py                # paper: Figures 1-4 in results/paper/
 ```
 
-`maps/` and `divergence.tsv` are already in the repository, so the MAFFT step is only needed to rebuild them. The matched-density sweep is the long step: it trains BPE once (up to 4096 merges) and reruns every method across the parameter grid.
+`maps/` and `divergence.tsv` are already in the repository, so the MAFFT step is only needed to rebuild them. The matched-density sweep is the long step: it trains BPE once (up to 4096 merges) and reruns every method across the parameter grid. `paper_common_settings.py` is not run directly; three scripts import it for their shared settings.
